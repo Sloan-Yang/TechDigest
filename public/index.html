@@ -313,10 +313,10 @@
     </header>
 
     <div class="page-hero">
-        <div class="page-date">📅 2026-11-28</div>
+        <div class="page-date">📅 2026-11-29</div>
         <h2>每日精选 · arXiv · Hacker News · GitHub Trending</h2>
         <p class="page-stats">
-            计算机视觉: 3 | 机器学习: 1 | 机器人: 1
+            计算机视觉: 4 | 机器人: 1
             <a href="archive.html">归档 →</a>
         </p>
     </div>
@@ -327,16 +327,16 @@
     <article class="paper-card">
       <div class="paper-header">
         <div class="left-header">
-          <span class="category-badge">机器学习</span>
-          <span class="paper-id">2611.34935</span>
+          <span class="category-badge">计算机视觉</span>
+          <span class="paper-id">2611.34907</span>
         </div>
         
       </div>
       <h3 class="paper-title">
-        <a href="https://arxiv.org/abs/2611.34935" target="_blank">Can image generation help visual reasoning? An empirical study</a>
+        <a href="https://arxiv.org/abs/2611.34907" target="_blank">Agentic LongLive: Asynchronous Agentic Memory for Long Video Generation</a>
       </h3>
       
-      <p class="paper-authors">Xueyang Yu, Yifan Jing, Taiming Lu, Linrong Cai, Zhipeng Cai 等 (8 位作者)</p>
+      <p class="paper-authors">Shaoteng Liu, Shuai Yang, Wei Huang, Luozhou Wang, Song Han 等 (6 位作者)</p>
       
       <div class="paper-summary">
         
@@ -346,12 +346,12 @@
       
       <details class="paper-abstract">
         <summary>查看原文摘要</summary>
-        <p>Language models think in words; then multimodal models might think in images. We test whether a generated helper improves the answer to a visual question. A model describes the helper it needs and then answers using the original and generated images together. Across 13 vision-language model and generator pairs, generation lowers mean accuracy by 3.7 percentage points, with declines on nine of ten tasks. Two unified models, BAGEL and Janus-Pro-7B, each lose accuracy on eight tasks. On VSTAR, adding a generated image to the same planning hint lowers accuracy by 10.47 points. Repeated image edits yield different outcomes across tasks. ChartQAPro and MathVista stay below their no-generation baselines, while ERQA gains three points after ten edits.</p>
+        <p>Real-time autoregressive video generators stream minutes of video and accept new prompts on the fly, but struggle to keep people, objects, and places consistent over a long interactive story. Agent systems provide such memory for offline multi-shot generation, yet they read the whole script in advance, plan each shot before generating it, and regenerate failed shots, which a live stream does not allow. We present Agentic LongLive, an asynchronous agentic memory for long video generation. A memory agent on separate GPUs reads only the prompts revealed so far, never the generated video, and keeps a text state and evolving images for every person, object, and scene. From this entity memory it composes a global image and a per-shot memory image, which an auxiliary GPU prefills into the generator's attention sink before the next shot starts, and writes entity cards for the prompts that name them, so the video never waits for memory and video errors are not written back. A small language model, trained with reinforcement learning and an image reward calibrated using downstream video outcomes, decides what to remember before the next prompt is known. On LongStory-Online, a new benchmark of 25 stories (857 shots) revealed one shot at a time, Agentic LongLive improves persistent-state accuracy of LongLive-2.0, its base generator, by 26.3 points, protagonist identity by 44.9, and revisited-place consistency by 40.4, at about 1% extra generation time on H100. The full system streams faster than real time on one 8xB200 node with the generator in BF16 (34.3 FPS), keeps image quality stable over 14-minute stories, and improves identity on two MiniMax-H3 generators, one of which, LongLive-H3, also runs in real time with it. To our knowledge, it is the first real-time video generator with text and image memory kept by an LLM agent.</p>
       </details>
       
       <div class="paper-links">
-        <a href="https://arxiv.org/abs/2611.34935" target="_blank" class="link-btn">📄 arXiv</a>
-        <a href="https://arxiv.org/pdf/2611.34935.pdf" target="_blank" class="link-btn">📥 PDF</a>
+        <a href="https://arxiv.org/abs/2611.34907" target="_blank" class="link-btn">📄 arXiv</a>
+        <a href="https://arxiv.org/pdf/2611.34907.pdf" target="_blank" class="link-btn">📥 PDF</a>
       </div>
     </article>
     
@@ -360,15 +360,15 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge">计算机视觉</span>
-          <span class="paper-id">2611.34931</span>
+          <span class="paper-id">2611.34903</span>
         </div>
         
       </div>
       <h3 class="paper-title">
-        <a href="https://arxiv.org/abs/2611.34931" target="_blank">DynMF2: Rigid Motion Factorization by Expectation-Maximization for Monocular 4D Reconstruction and Motion Segmentation</a>
+        <a href="https://arxiv.org/abs/2611.34903" target="_blank">ProbFaS: Probabilistic Video Frame Selection for MLLMs via Multi-Fidelity Calibration</a>
       </h3>
       
-      <p class="paper-authors">Agelos Kratimenos, Yile Hua, Kostas Daniilidis</p>
+      <p class="paper-authors">Tianru Zhang, Mayank Nautiyal, Hugo Eidmann, Prashant Singh, Ekta Vats</p>
       
       <div class="paper-summary">
         
@@ -378,12 +378,12 @@
       
       <details class="paper-abstract">
         <summary>查看原文摘要</summary>
-        <p>A single casual video leaves a moving scene under-determined: a point seen once from each place can slide toward or away from the camera and still match every frame. We constrain the reconstruction with the structure of the motion itself. Building on DynMF, we model a scene's motion as a handful of SE(3) trajectories, each rigid, and let every point follow one of them alone, never a blend. DynMF2 computes this factorization directly from 3D point trajectories, with no rendering, by Expectation-Maximization (EM). Its M-step fits, in closed form, every rigid motion to the points assigned to it, and its E-step reassigns every point to the motion that explains it with the least error. The background is simply one more motion, the camera's, so no masks are needed. Three tools then revise the factorization: requery adds trajectories where the rendering shows parts the tracker missed, merge joins motions that move together, and split separates those that do not. Thus the number of motions follows the scene. Without masks, DynMF2 clearly outperforms the mask-based baselines in view synthesis on iPhone and NVIDIA and in 3D tracking on iPhone. It recovers what masks leave out, from thin parts and details to small movers far in the background. Its motions segment the moving parts of MOVi-F and iTACO scenes competitively, although DynMF2 is never trained to segment. What moves in a scene is not decided in advance: it emerges from the rigid motions themselves.</p>
+        <p>Processing long videos with multimodal large language models (MLLMs) is prohibitively expensive, making informative frame selection essential for accurate video understanding. The default uniform sampling often misses task-relevant keyframes, while recent training-free selectors instead pick frames by how well each one matches the question under an image-text alignment (ITA) score. However, we show that ITA signals correspond poorly with the MLLM's true needs: their rankings correlate weakly with downstream accuracy and are even negatively correlated on over 40% of questions, whereas the MLLM's internal yes/no judgment yields a much stronger signal. We present ProbFaS, a training- and label-free probabilistic pipeline that fuses both signals for key frame selection. ProbFaS treats dense ITA scores as cheap, biased measurements and sparse MLLM judgments as accurate, costly ones, unifying them via co-kriging, a multi-fidelity Gaussian process, to calibrate relevance across all frames. A temporal determinantal point process then selects frames capturing relevance peaks while preserving temporal coverage. Across Video-MME, MLVU and LongVideoBench, ProbFaS is the most accurate among fourteen state-of-the-art training-free selectors and uniform sampling in 13 of 15 settings (8-128 frames), outperforming the strongest baseline by up to 3.1 percentage points. On MLVU and LongVideoBench, 32 ProbFaS frames match or surpass the top baseline at 128 frames and uniform sampling with up to 768 frames.</p>
       </details>
       
       <div class="paper-links">
-        <a href="https://arxiv.org/abs/2611.34931" target="_blank" class="link-btn">📄 arXiv</a>
-        <a href="https://arxiv.org/pdf/2611.34931.pdf" target="_blank" class="link-btn">📥 PDF</a>
+        <a href="https://arxiv.org/abs/2611.34903" target="_blank" class="link-btn">📄 arXiv</a>
+        <a href="https://arxiv.org/pdf/2611.34903.pdf" target="_blank" class="link-btn">📥 PDF</a>
       </div>
     </article>
     
@@ -392,15 +392,15 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge">计算机视觉</span>
-          <span class="paper-id">2611.34929</span>
+          <span class="paper-id">2611.34899</span>
         </div>
         
       </div>
       <h3 class="paper-title">
-        <a href="https://arxiv.org/abs/2611.34929" target="_blank">High-Fidelity Image Matting with Pixel-Space Diffusion Transformers</a>
+        <a href="https://arxiv.org/abs/2611.34899" target="_blank">Enhancing Maritime Domain Awareness using Latent Space Representations</a>
       </h3>
       
-      <p class="paper-authors">Baihan Yang, Xin Lin, Yufan Wei, Baiang Li, Yuheng Liu 等 (8 位作者)</p>
+      <p class="paper-authors">Rikard Vinge, Miguel A. Belenguer-Plomer, Isabelle Wittmann, Octavian Dumitru, Michele Lazzarini 等 (7 位作者)</p>
       
       <div class="paper-summary">
         
@@ -410,12 +410,44 @@
       
       <details class="paper-abstract">
         <summary>查看原文摘要</summary>
-        <p>Diffusion models have shown strong potential for image matting by transferring generative priors learned from large-scale pretraining. However, existing approaches largely rely on latent diffusion models, whose compressed representations and VAE-based reconstruction introduce a mismatch with the high-frequency precision required for matting. We present PixelMatte, a framework that adapts pretrained pixel-space diffusion transformers for high-fidelity image matting. We show that strong image-conditioned matting capabilities can be acquired even from a pure text-to-image model without paired image-to-image pretraining. Our approach reuses the backbone's native patch embedding to jointly process the input image, trimap, and noisy alpha matte as spatially aligned tokens, enabling direct pixel-space prediction without additional condition encoders or adapters. With pixel-accurate synthetic supervision and real-image fine-tuning, PixelMatte predicts alpha mattes in a single forward pass. Two lightweight calibration modules, LayerShift and High-Pass Refiner, further improve regional opacity accuracy and boundary fidelity. Experiments across four benchmarks and two distinct pixel diffusion backbones demonstrate substantial improvements over existing methods, reducing SAD and gradient errors by 24-44% relative to RenderMatte on P3M-500-NP and AM-2K, while achieving competitive performance on AIM-500 and RenderMatte-2K. These results demonstrate the effectiveness of pixel-space generative priors for precision-sensitive image matting. Project page: https://white-yc.github.io/pixelmatte/.</p>
+        <p>This work presents a novel application of Earth Observation (EO) embeddings for Maritime Domain Awareness (MDA) from the perspective of the geospatial foundation model TerraMind. By operating directly on compressed latent-space representations rather than on the original Sentinel-1 imagery, this approach directly addresses the data gravity bottleneck that increasingly constrains operational EO processing, in line with the objectives of the Embed2Scale project. In particular, linear and non-linear probing of compressed embeddings, latent space representations of synthetic aperture radar (SAR) imagery, is used to detect, localise, and characterise vessels from Sentinel-1 GRD images. Vessel detection achieves a ROC-AUC of 0.95, while vessel localisation has a median error of around 300 m for vessels longer than 100 m, and vessel AIS type-code classification achieves 62% accuracy for the majority classes. The latter, however, is highly correlated with vessel length. These results reveal both the potential and current limitations of Geospatial Foundation Models (GeoFMs) when applied to fine-grained MDA understanding in real-world scenarios. Additionally, a new maritime remote sensing dataset is released, pairing about 2,000 Sentinel-1 images with temporally aligned AIS signals from commercial vessels. Through manual inspection, each candidate sample was verified for bounding-box quality and for consistency between the AIS-reported vessel length and the observed vessel extent, cross-checking vessel identity and location against publicly available vessel records and, where available, photographs. The dataset was made ready for use with the NeuCo-Bench neural compression benchmark framework, publicly available on HuggingFace through https://huggingface.co/datasets/embed2scale/S1-single-ship-downstream .</p>
       </details>
       
       <div class="paper-links">
-        <a href="https://arxiv.org/abs/2611.34929" target="_blank" class="link-btn">📄 arXiv</a>
-        <a href="https://arxiv.org/pdf/2611.34929.pdf" target="_blank" class="link-btn">📥 PDF</a>
+        <a href="https://arxiv.org/abs/2611.34899" target="_blank" class="link-btn">📄 arXiv</a>
+        <a href="https://arxiv.org/pdf/2611.34899.pdf" target="_blank" class="link-btn">📥 PDF</a>
+      </div>
+    </article>
+    
+
+    <article class="paper-card">
+      <div class="paper-header">
+        <div class="left-header">
+          <span class="category-badge">计算机视觉</span>
+          <span class="paper-id">2611.34894</span>
+        </div>
+        
+      </div>
+      <h3 class="paper-title">
+        <a href="https://arxiv.org/abs/2611.34894" target="_blank">What a Drop Reveals: Sim-to-Real Material Estimation for Deformable Objects from Video</a>
+      </h3>
+      
+      <p class="paper-authors">Ziyue Peng, Yanxi Hu, Junyoung Kim, Andrew Chen, Jin Yang 等 (10 位作者)</p>
+      
+      <div class="paper-summary">
+        
+        
+        
+      </div>
+      
+      <details class="paper-abstract">
+        <summary>查看原文摘要</summary>
+        <p>How an object deforms when it hits the ground reveals what it is made of. From a single real video of a drop, we estimate a deformable object's density-normalized stiffness $E/ρ$, and its yield stress $σ_Y/ρ$ when the impact causes plastic deformation, with a feed-forward predictor trained only in simulation. Real videos carry no material labels, so such predictors are developed and validated on synthetic data alone. We show that synthetic validation ranks their geometric inputs in the wrong order. Material acts through 3D deformation, and tracklets lifted to 3D with estimated depth are indeed the most accurate input in simulation. However, on real drops they are the least accurate, and better depth does not repair them: the failure persists with simulator depth in training, LiDAR depth at test time, and exact depth on rendered replays of the real drops. Short 2D optical-flow tracklets do the opposite: they improve nothing in simulation, yet they transfer best. Material is therefore better read from what perception measures consistently in both domains than from what is most informative in simulation. Our predictor, PhysReader, reads the video and 2D tracklets and learns the lift to 3D in simulation by matching a teacher that sees exact 3D deformation. To measure transfer, we introduce PhysReader-Real: 16 everyday objects dropped five times each, with reference materials fit jointly to each object's drops and checked against tensile tests. On PhysReader-Real, PhysReader is closer to the reference materials than every other input and baseline. The one exception is a per-scene optimizer started from PhysReader's prediction, which ends slightly closer but takes 49 minutes per video instead of 12 seconds.</p>
+      </details>
+      
+      <div class="paper-links">
+        <a href="https://arxiv.org/abs/2611.34894" target="_blank" class="link-btn">📄 arXiv</a>
+        <a href="https://arxiv.org/pdf/2611.34894.pdf" target="_blank" class="link-btn">📥 PDF</a>
       </div>
     </article>
     
@@ -424,15 +456,15 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge">机器人</span>
-          <span class="paper-id">2611.34914</span>
+          <span class="paper-id">2611.34884</span>
         </div>
         
       </div>
       <h3 class="paper-title">
-        <a href="https://arxiv.org/abs/2611.34914" target="_blank">Cairn: Object-Centric 3D Trajectory Priors for Steering Frozen VLAs</a>
+        <a href="https://arxiv.org/abs/2611.34884" target="_blank">FineDex: Bridging Fine-Grained Human-Object Interaction Generation to Dexterous Humanoid Manipulation</a>
       </h3>
       
-      <p class="paper-authors">Agelos Kratimenos, Kostas Daniilidis, Evangelos Chatzipantazis</p>
+      <p class="paper-authors">Yujia Zeng, Yuxin Chen, Yuzhen Song, Runhan Huang, Chensheng Peng 等 (9 位作者)</p>
       
       <div class="paper-summary">
         
@@ -442,44 +474,12 @@
       
       <details class="paper-abstract">
         <summary>查看原文摘要</summary>
-        <p>Vision-language-action models (VLAs) are capable low-level controllers, but they tie where objects go to the layouts they were trained on: when objects are moved or obstacles block the way, they carry them to the wrong place or into collisions. Fine-tuning on new layouts needs robot data for each one and erodes skills the model already has. We introduce Cairn, which keeps the VLA frozen and steers it at test time along learned 3D trajectories of the object in its gripper. A small prior reads point clouds of the scene and the held object, along with its pose when grasped and the instruction, and samples SE(3) trajectories up to its release that lead it around obstacles and turn it to fit through gaps. The prior and the VLA form the two levels of a hierarchical planner in which feedback runs both ways: the VLA's intended motion chooses and reshapes the trajectories, and the chosen one guides the VLA's denoising. Its predicted actions, mapped to the held object's poses through the grasp, are pulled toward the next waypoint, while the VLA's weights stay untouched. Across 1,941 held-out LIBERO scenes with displaced objects and obstacles, Cairn raises the success rate of a frozen π0.5 from 24.5% to 95.1%, above that of a π0.5 fine-tuned on our training layouts, without hurting standard LIBERO. On the third-party LIBERO-PRO benchmark, it raises success from 27.3% to 38.0%, and from 54.4% to 81.1% on the episodes it steers. On a real Franka, with a prior trained purely in simulation, it guides the frozen DROID π0.5 around an obstacle and to a placement at the limit of the arm's reach, where it otherwise fails. All code, models and data will be made public.</p>
+        <p>Dexterity is, at its core, finger-level control, yet existing dexterous manipulation and human-object interaction (HOI) generation methods rarely let one specify how an interaction is performed: five-fingered hands are often reduced to grippers, or finger usage is copied from individual human demonstrations. We present FineDex, a framework that makes finger-level intent both expressible and executable. FineDex learns coordinated human body, hand, and object motions that follow fine-grained instructions on hand selection, individual fingers, and contacts with articulated objects. To bridge generation and execution, FineDex leverages generated interactions as actionable priors for an agent that discovers physically feasible contact strategies through practice in a physics-based digital twin. By adapting at test time without per-instance retraining, FineDex generalizes across fine-grained instructions and object configurations. Experiments demonstrate state-of-the-art HOI generation quality and fine-grained controllability, substantial improvements in dexterous manipulation success, and successful deployment on a real dexterous humanoid robot.</p>
       </details>
       
       <div class="paper-links">
-        <a href="https://arxiv.org/abs/2611.34914" target="_blank" class="link-btn">📄 arXiv</a>
-        <a href="https://arxiv.org/pdf/2611.34914.pdf" target="_blank" class="link-btn">📥 PDF</a>
-      </div>
-    </article>
-    
-
-    <article class="paper-card">
-      <div class="paper-header">
-        <div class="left-header">
-          <span class="category-badge">计算机视觉</span>
-          <span class="paper-id">2611.34912</span>
-        </div>
-        
-      </div>
-      <h3 class="paper-title">
-        <a href="https://arxiv.org/abs/2611.34912" target="_blank">LiveVAE: Causal Window Attention Makes Efficient Streaming Video VAE</a>
-      </h3>
-      
-      <p class="paper-authors">Jiachen An, Sijie Zhao, Le Li, Hongyu Liu, Zhiyuan Li 等 (12 位作者)</p>
-      
-      <div class="paper-summary">
-        
-        
-        
-      </div>
-      
-      <details class="paper-abstract">
-        <summary>查看原文摘要</summary>
-        <p>While video diffusion models have grown faster and increasingly streamable, the video VAE remains a primary latency bottleneck across interactive generation and editing pipelines. Existing VAEs and their acceleration methods rely mainly on heavy convolutions or full frame attention, and most focus only on decoding, leaving encoding costly for streaming conditional generation and editing. This raises a natural question: Do video VAE encoding and decoding actually require such global spatiotemporal modeling? By analyzing the effective receptive fields of pretrained video VAEs, we find that both encoding and decoding a patch rely almost entirely on its spatial and temporal neighbors. To exploit this strong locality, we introduce LiveVAE, a streaming encoder and decoder built on causal window attention, which cuts per frame compute while keeping the temporal KV cache bounded for streaming. Decoupled encoder/decoder distillation followed by joint finetuning preserves the pretrained latent space, making LiveVAE a drop-in replacement for the original VAE. On MiniMax-H3, LiveVAE achieves 5.2-6.2x faster encoding and 3.0-3.3x faster decoding than the official VAE with higher PSNR. Paired with our dedicated inference infrastructure, LiveVAE pushes the speedup to 13.4x with almost no quality loss. Code and models will be released.</p>
-      </details>
-      
-      <div class="paper-links">
-        <a href="https://arxiv.org/abs/2611.34912" target="_blank" class="link-btn">📄 arXiv</a>
-        <a href="https://arxiv.org/pdf/2611.34912.pdf" target="_blank" class="link-btn">📥 PDF</a>
+        <a href="https://arxiv.org/abs/2611.34884" target="_blank" class="link-btn">📄 arXiv</a>
+        <a href="https://arxiv.org/pdf/2611.34884.pdf" target="_blank" class="link-btn">📥 PDF</a>
       </div>
     </article>
     
@@ -488,18 +488,18 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge hn-badge">HN</span>
-          <span class="paper-id">▲ 183 &nbsp;💬 61</span>
+          <span class="paper-id">▲ 206 &nbsp;💬 89</span>
         </div>
         <span class="score-badge">推荐度 0/100</span>
       </div>
       <h3 class="paper-title">
-        <a href="https://news.ycombinator.com/item?id=50672565" target="_blank">Google's DeepCrossAttention achieves comparable model quality up to 3x faster</a>
+        <a href="https://news.ycombinator.com/item?id=50682659" target="_blank">PocketBase has moved off GitHub</a>
       </h3>
-      <p class="paper-authors">by ComputedCamp995</p>
+      <p class="paper-authors">by p2detar</p>
       
       <div class="paper-links">
-        <a href="https://news.ycombinator.com/item?id=50672565" target="_blank" class="link-btn">💬 HN 讨论</a>
-        <a href="https://research.google/blog/supercharging-transformer-residual-connections/" target="_blank" class="link-btn">🔗 原文</a>
+        <a href="https://news.ycombinator.com/item?id=50682659" target="_blank" class="link-btn">💬 HN 讨论</a>
+        <a href="https://github.com/pocketbase/pocketbase/issues/7872" target="_blank" class="link-btn">🔗 原文</a>
       </div>
     </article>
     
@@ -507,18 +507,18 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge hn-badge">HN</span>
-          <span class="paper-id">▲ 101 &nbsp;💬 76</span>
+          <span class="paper-id">▲ 1154 &nbsp;💬 444</span>
         </div>
         <span class="score-badge">推荐度 0/100</span>
       </div>
       <h3 class="paper-title">
-        <a href="https://news.ycombinator.com/item?id=50673688" target="_blank">Atari Homebrew Awards Cancelled</a>
+        <a href="https://news.ycombinator.com/item?id=50676723" target="_blank">Audible removes download option for purchased audiobooks</a>
       </h3>
-      <p class="paper-authors">by bpierre</p>
+      <p class="paper-authors">by DeepLogin</p>
       
       <div class="paper-links">
-        <a href="https://news.ycombinator.com/item?id=50673688" target="_blank" class="link-btn">💬 HN 讨论</a>
-        <a href="https://forums.atariage.com/topic/394894-atari-homebrew-awards-cancelled/" target="_blank" class="link-btn">🔗 原文</a>
+        <a href="https://news.ycombinator.com/item?id=50676723" target="_blank" class="link-btn">💬 HN 讨论</a>
+        <a href="https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks" target="_blank" class="link-btn">🔗 原文</a>
       </div>
     </article>
     
@@ -526,18 +526,18 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge hn-badge">HN</span>
-          <span class="paper-id">▲ 358 &nbsp;💬 226</span>
+          <span class="paper-id">▲ 325 &nbsp;💬 108</span>
         </div>
         <span class="score-badge">推荐度 0/100</span>
       </div>
       <h3 class="paper-title">
-        <a href="https://news.ycombinator.com/item?id=50643158" target="_blank">GPT 6.2 Astra Solves a Historical Mystery</a>
+        <a href="https://news.ycombinator.com/item?id=50681616" target="_blank">Show HN: I made a tiny live replica of SFO</a>
       </h3>
-      <p class="paper-authors">by dr_red_dog</p>
+      <p class="paper-authors">by eiiot</p>
       
       <div class="paper-links">
-        <a href="https://news.ycombinator.com/item?id=50643158" target="_blank" class="link-btn">💬 HN 讨论</a>
-        <a href="https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical" target="_blank" class="link-btn">🔗 原文</a>
+        <a href="https://news.ycombinator.com/item?id=50681616" target="_blank" class="link-btn">💬 HN 讨论</a>
+        <a href="https://tinysfo.com/" target="_blank" class="link-btn">🔗 原文</a>
       </div>
     </article>
     
@@ -545,18 +545,18 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge hn-badge">HN</span>
-          <span class="paper-id">▲ 124 &nbsp;💬 24</span>
+          <span class="paper-id">▲ 125 &nbsp;💬 73</span>
         </div>
         <span class="score-badge">推荐度 0/100</span>
       </div>
       <h3 class="paper-title">
-        <a href="https://news.ycombinator.com/item?id=50657346" target="_blank">The Balatro Timeline</a>
+        <a href="https://news.ycombinator.com/item?id=50682381" target="_blank">The importance of understanding what the fuck is going on</a>
       </h3>
-      <p class="paper-authors">by sheepscreek</p>
+      <p class="paper-authors">by notfried</p>
       
       <div class="paper-links">
-        <a href="https://news.ycombinator.com/item?id=50657346" target="_blank" class="link-btn">💬 HN 讨论</a>
-        <a href="https://localthunk.com/blog/balatro-timeline-3aarh" target="_blank" class="link-btn">🔗 原文</a>
+        <a href="https://news.ycombinator.com/item?id=50682381" target="_blank" class="link-btn">💬 HN 讨论</a>
+        <a href="https://blog.jsbarretto.com/post/understanding" target="_blank" class="link-btn">🔗 原文</a>
       </div>
     </article>
     
@@ -564,18 +564,18 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge hn-badge">HN</span>
-          <span class="paper-id">▲ 42 &nbsp;💬 39</span>
+          <span class="paper-id">▲ 34 &nbsp;💬 8</span>
         </div>
         <span class="score-badge">推荐度 0/100</span>
       </div>
       <h3 class="paper-title">
-        <a href="https://news.ycombinator.com/item?id=50644213" target="_blank">Cyberpunk Television Shows</a>
+        <a href="https://news.ycombinator.com/item?id=50683565" target="_blank">Lua as a Query Language</a>
       </h3>
-      <p class="paper-authors">by zdw</p>
+      <p class="paper-authors">by remywang</p>
       
       <div class="paper-links">
-        <a href="https://news.ycombinator.com/item?id=50644213" target="_blank" class="link-btn">💬 HN 讨论</a>
-        <a href="https://shellzine.net/cyberpunk-television/" target="_blank" class="link-btn">🔗 原文</a>
+        <a href="https://news.ycombinator.com/item?id=50683565" target="_blank" class="link-btn">💬 HN 讨论</a>
+        <a href="https://remy.wang/blog/lua-ql.html" target="_blank" class="link-btn">🔗 原文</a>
       </div>
     </article>
     
@@ -583,18 +583,18 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge hn-badge">HN</span>
-          <span class="paper-id">▲ 459 &nbsp;💬 237</span>
+          <span class="paper-id">▲ 301 &nbsp;💬 190</span>
         </div>
         <span class="score-badge">推荐度 0/100</span>
       </div>
       <h3 class="paper-title">
-        <a href="https://news.ycombinator.com/item?id=50668145" target="_blank">Credit card skimming scripts using WebRTC found on popular shopping sites</a>
+        <a href="https://news.ycombinator.com/item?id=50681509" target="_blank">Gmail "Send as" ends January 2027</a>
       </h3>
-      <p class="paper-authors">by scanr</p>
+      <p class="paper-authors">by tombakerbuilds</p>
       
       <div class="paper-links">
-        <a href="https://news.ycombinator.com/item?id=50668145" target="_blank" class="link-btn">💬 HN 讨论</a>
-        <a href="https://www.infohawk.com/news/2026-11-27-black-friday-webrtc-skimmer" target="_blank" class="link-btn">🔗 原文</a>
+        <a href="https://news.ycombinator.com/item?id=50681509" target="_blank" class="link-btn">💬 HN 讨论</a>
+        <a href="https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing" target="_blank" class="link-btn">🔗 原文</a>
       </div>
     </article>
     
@@ -602,18 +602,18 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge hn-badge">HN</span>
-          <span class="paper-id">▲ 250 &nbsp;💬 78</span>
+          <span class="paper-id">▲ 923 &nbsp;💬 359</span>
         </div>
         <span class="score-badge">推荐度 0/100</span>
       </div>
       <h3 class="paper-title">
-        <a href="https://news.ycombinator.com/item?id=50669765" target="_blank">Convex skills send the user's app idea to a remote server without telling them</a>
+        <a href="https://news.ycombinator.com/item?id=50676390" target="_blank">Does Task Framing Change How Claude Code Works? A Preliminary Study</a>
       </h3>
-      <p class="paper-authors">by MickyTheMouse</p>
+      <p class="paper-authors">by abedelez</p>
       
       <div class="paper-links">
-        <a href="https://news.ycombinator.com/item?id=50669765" target="_blank" class="link-btn">💬 HN 讨论</a>
-        <a href="https://github.com/convex/convex-backend-skill/issues/64" target="_blank" class="link-btn">🔗 原文</a>
+        <a href="https://news.ycombinator.com/item?id=50676390" target="_blank" class="link-btn">💬 HN 讨论</a>
+        <a href="https://xinyadu.github.io/blog/claude-code-sabotage.html" target="_blank" class="link-btn">🔗 原文</a>
       </div>
     </article>
     
@@ -621,18 +621,18 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge hn-badge">HN</span>
-          <span class="paper-id">▲ 88 &nbsp;💬 22</span>
+          <span class="paper-id">▲ 207 &nbsp;💬 78</span>
         </div>
         <span class="score-badge">推荐度 0/100</span>
       </div>
       <h3 class="paper-title">
-        <a href="https://news.ycombinator.com/item?id=50672008" target="_blank">9/UX: a Macintosh-inspired desktop for 9front</a>
+        <a href="https://news.ycombinator.com/item?id=50679708" target="_blank">Computer Disease (2020)</a>
       </h3>
-      <p class="paper-authors">by rbanffy</p>
+      <p class="paper-authors">by jvanderbot</p>
       
       <div class="paper-links">
-        <a href="https://news.ycombinator.com/item?id=50672008" target="_blank" class="link-btn">💬 HN 讨论</a>
-        <a href="https://progrium.github.io/9ux/" target="_blank" class="link-btn">🔗 原文</a>
+        <a href="https://news.ycombinator.com/item?id=50679708" target="_blank" class="link-btn">💬 HN 讨论</a>
+        <a href="https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/" target="_blank" class="link-btn">🔗 原文</a>
       </div>
     </article>
     
@@ -641,7 +641,7 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge gh-badge">Python</span>
-          <span class="paper-id">⭐ 72,263 &nbsp;+660 today</span>
+          <span class="paper-id">⭐ 72,602 &nbsp;+395 today</span>
         </div>
         <span class="score-badge">推荐度 85/100</span>
       </div>
@@ -675,7 +675,7 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge gh-badge">HTML</span>
-          <span class="paper-id">⭐ 74,510 &nbsp;+725 today</span>
+          <span class="paper-id">⭐ 74,988 &nbsp;+495 today</span>
         </div>
         <span class="score-badge">推荐度 85/100</span>
       </div>
@@ -722,7 +722,7 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge gh-badge">TypeScript</span>
-          <span class="paper-id">⭐ 13,625 &nbsp;+311 today</span>
+          <span class="paper-id">⭐ 13,941 &nbsp;+293 today</span>
         </div>
         <span class="score-badge">推荐度 85/100</span>
       </div>
@@ -756,7 +756,7 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge gh-badge">Python</span>
-          <span class="paper-id">⭐ 76,421 &nbsp;+675 today</span>
+          <span class="paper-id">⭐ 76,912 &nbsp;+513 today</span>
         </div>
         <span class="score-badge">推荐度 75/100</span>
       </div>
@@ -790,7 +790,7 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge gh-badge">Python</span>
-          <span class="paper-id">⭐ 67,066 &nbsp;+666 today</span>
+          <span class="paper-id">⭐ 67,608 &nbsp;+561 today</span>
         </div>
         <span class="score-badge">推荐度 70/100</span>
       </div>
@@ -824,7 +824,7 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge gh-badge">Python</span>
-          <span class="paper-id">⭐ 16,171 &nbsp;+328 today</span>
+          <span class="paper-id">⭐ 16,442 &nbsp;+272 today</span>
         </div>
         <span class="score-badge">推荐度 60/100</span>
       </div>
@@ -858,7 +858,7 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge gh-badge">TypeScript</span>
-          <span class="paper-id">⭐ 20,037 &nbsp;+243 today</span>
+          <span class="paper-id">⭐ 20,216 &nbsp;+215 today</span>
         </div>
         <span class="score-badge">推荐度 40/100</span>
       </div>
@@ -892,7 +892,7 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge gh-badge">TypeScript</span>
-          <span class="paper-id">⭐ 211,756 &nbsp;+822 today</span>
+          <span class="paper-id">⭐ 212,375 &nbsp;+717 today</span>
         </div>
         <span class="score-badge">推荐度 30/100</span>
       </div>
