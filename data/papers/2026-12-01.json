@@ -1,0 +1,113 @@
+[
+  {
+    "id": "2611.41909",
+    "title": "Semantic Forcing: Unfolding Semantic Evolution for Streaming Interactive Video Generation",
+    "abstract": "Streaming interactive video generation enables users to dynamically guide evolving video narratives through successive text instructions. However, existing causal video diffusion models often struggle with implausible cross-event transitions and repetitive within-event behaviors, lacking explicit semantic reasoning and long-horizon planning. We introduce Semantic Forcing, a streaming framework that integrates high-level semantic evolution modeling into causal video synthesis. An autoregressive language model planner continuously predicts spatiotemporally aligned visual semantic tokens, with context-aware chain-of-thought reasoning to bridge incoming instructions with evolving visual context. In parallel, a causal diffusion transformer renderer synthesizes video chunks from streaming semantics, leveraging semantic-guided memory retrieval for long-range consistency. To support training, we construct EventVid, an event-centric dataset comprising 2.5M single-event and 245K multi-event videos with fine-grained annotations. Experiments demonstrate superior semantic coherence, instruction following, and visual quality over existing streaming approaches.",
+    "authors": [
+      "Xu He",
+      "Runqi Wang",
+      "Hejia Chen",
+      "Jiaming Zhang",
+      "Haoxian Zhang",
+      "Songlin Tang",
+      "Changyuan Zheng",
+      "Yifan Xu",
+      "Minghong Cai",
+      "Liyang Chen",
+      "Yiran Qiao",
+      "Pengfei Wan",
+      "Zhiyong Wu"
+    ],
+    "published": "2026-11-30",
+    "updated": "2026-11-30",
+    "categories": [
+      "cs.CV"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2611.41909.pdf",
+    "abs_url": "https://arxiv.org/abs/2611.41909",
+    "primary_category": "cs.CV"
+  },
+  {
+    "id": "2611.41908",
+    "title": "RoboPSer: Reliable and Diverse Robotic Pen Spinning via Guided Model-to-Policy Refinement",
+    "abstract": "Simulation-trained policies can fail entirely on real robots when dexterous manipulation requires precisely timed forces and contact transitions, even after actuator, delay, and contact calibration. We present a three-stage framework that advances such policies from zero success to reliable execution across ten pen-spinning tasks spanning rapid motion, changing frictional contacts, and geometrically constrained finger gaiting. The framework uses real-world experience to improve both the training simulator and the deployed controller. Offline human guidance and coarse-physics-guided analysis identify targeted corrections, which we optimize through physical trials to establish initial success. The resulting trajectories support learning a hybrid simulator with shared per-contact neural compensation, reducing contact-model mismatch and enabling policy refinement in simulation. The refined controller provides a stronger high-frequency feedback base, while its rollouts define a structured action representation for learning coordinated residual sequences through real-world reinforcement learning. This enables direct real-world optimization without further dynamics-model refinement. Across six dynamic and four slower tasks on two hand embodiments, mean success rises from 0% to 98% over 50 trials per task (all $\\geq 90\\%$, nine $\\geq 96\\%$, six 100%). Sustained rotation exceeds 20 minutes on selected tasks and 30 minutes ($268π$ radians) beyond pen spinning. Selected policies partially generalize zero-shot to new objects; 250-500 additional real-world rollouts yield 96-100% success on seven variants and 16+ minutes of continuous rotation on an eighth. These results suggest a practical sim-to-real path from zero success under direct transfer to reliable real-world execution of challenging, dynamic, contact-sensitive dexterous skills. Website: https://robopser.pages.dev/",
+    "authors": [
+      "Xueyi Liu",
+      "Haozhe Cui",
+      "Xizhe Feng",
+      "He Wang",
+      "Li Yi"
+    ],
+    "published": "2026-11-30",
+    "updated": "2026-11-30",
+    "categories": [
+      "cs.RO",
+      "cs.AI",
+      "cs.CV"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2611.41908.pdf",
+    "abs_url": "https://arxiv.org/abs/2611.41908",
+    "primary_category": "cs.RO"
+  },
+  {
+    "id": "2611.41907",
+    "title": "DiffRAC: Repetitive Action Counting with Video Diffusion Motion Priors",
+    "abstract": "Repetitive action counting (RAC) requires identifying complete cycles in continuous motion, but visual similarity is an unreliable cue for this: a pose can recur within a single cycle, and pauses or static backgrounds produce high similarity without any repetition. We argue that video diffusion models, which must capture how content evolves across frames in order to generate coherent motion, provide a better source of cross-frame relations. We present DiffRAC, which uses a Wan video diffusion transformer, adapted with LoRA and then frozen, as the motion encoder of a counting model. For each video window, DiffRAC reads the query--key attention affinities between time steps of the input clip from several denoiser layers and averages them along temporal lags. Regularly spaced lag responses, summarized by learned lag features, a periodogram, and period templates, yield a posterior over the cycle length. Conditioned on this posterior, a query-based decoder predicts whether the window is repeating (activity) and how fast it repeats (frequency); their product is a local counting rate. Rates from overlapping windows are averaged on the original timeline by coverage normalization, integrated into a count, and calibrated, and an optional evidence-gated refinement step can further update the count. DiffRAC reaches 74.3% off-by-one accuracy (OBO) on RepCount-A and 87.6% on UCFRep. Trained only on RepCount-A, it transfers to UCFRep and Countix with 82.4% and 73.9% OBO.",
+    "authors": [
+      "Junyuan Xiao",
+      "Guangmo Yi",
+      "Jingqi Tian",
+      "Cheng Chen",
+      "Lionel Z. Wang",
+      "Wenming Yang",
+      "Xinjie Li"
+    ],
+    "published": "2026-11-30",
+    "updated": "2026-11-30",
+    "categories": [
+      "cs.CV"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2611.41907.pdf",
+    "abs_url": "https://arxiv.org/abs/2611.41907",
+    "primary_category": "cs.CV"
+  },
+  {
+    "id": "2611.41905",
+    "title": "Scaffold3D: SfM-Conditioned Pointmap Prediction for Multi-View 3D Reconstruction",
+    "abstract": "Feed-forward models make multi-view 3D reconstruction fast and robust, but their predictions often remain locally inaccurate and geometrically inconsistent across views. Structure-from-motion (SfM) offers a complementary geometric signal through camera poses and 3D points estimated by correspondence filtering and optimization. To propagate this globally consistent SfM scaffold into dense geometry, we introduce Scaffold3D, an SfM-conditioned reconstruction framework that injects image patch-aligned SfM point tokens into a pairwise feed-forward pointmap predictor. Our approach preserves image-token reasoning while using explicit SfM structure to condition dense prediction. Because Scaffold3D predicts pairwise pointmaps in local frames, we fuse them with global alignment and an SfM anchoring term. Scaffold3D achieves stronger overall performance than feed-forward reconstruction models, point-token propagation, depth-completion baselines, and recent geometry-conditioned models on standard benchmarks (ScanNet++, ETH3D, and Tanks&Temples) and out-of-domain MV-dVRK, and is competitive on 4D-DRESS. On standard benchmarks, gains over point-token propagation are especially clear in low- and no-overlap regions. Our pipeline, built around a two-view SfM-conditioned pointmap predictor, outperforms several off-the-shelf multi-view geometry-conditioned baselines. Together, these results establish SfM-scaffold conditioning as a practical interface between learned pointmap prediction and classical geometric optimization. Project page available at https://ethz-vlg.github.io/scaffold3d.",
+    "authors": [
+      "Frano Rajič",
+      "Yutong Chen",
+      "Haofei Xu",
+      "Zador Pataki",
+      "Marc Pollefeys",
+      "Siyu Tang"
+    ],
+    "published": "2026-11-30",
+    "updated": "2026-11-30",
+    "categories": [
+      "cs.CV"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2611.41905.pdf",
+    "abs_url": "https://arxiv.org/abs/2611.41905",
+    "primary_category": "cs.CV"
+  },
+  {
+    "id": "2611.41904",
+    "title": "DesignOrbit: Exploring the Unseen Sides of a Design in Context from a Single Image",
+    "abstract": "Rapid prototyping and pre-visualization are critical in architectural design. Generative models have potential to help with these tasks by letting architects turn simple image and text prompts into pre-visualizations of a design concept rendered in the context of its intended environment from different views. However, the objectives of architectural visualization (ArchVis) are more specific than those used to train video models. As a result, current video models fall short on multiple fronts for ArchVis applications in practice. In this paper, we start by identifying requirements for useful ArchVis outputs, then develop a novel training pipeline based on those requirements, which we use to train DesignOrbit, a model for generating $360^\\circ$ orbital videos of building rendered in-context with an intended environment based on inputs that are well-suited for the iterative design processes used by real architects. DesignOrbit generates videos revealing unseen sides with consistent geometry, completing $360^\\circ$ orbits over 3 times as often as the strongest baseline in SfM-based evaluations of the identified geometric requirements, and in a user study with real architects we find a preference for DesignOrbit over baseline models in >90% of comparisons.",
+    "authors": [
+      "I-Ting Tsai",
+      "Abe Davis",
+      "Bharath Hariharan"
+    ],
+    "published": "2026-11-30",
+    "updated": "2026-11-30",
+    "categories": [
+      "cs.CV"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2611.41904.pdf",
+    "abs_url": "https://arxiv.org/abs/2611.41904",
+    "primary_category": "cs.CV"
+  }
+]

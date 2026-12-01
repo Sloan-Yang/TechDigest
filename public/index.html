@@ -313,10 +313,10 @@
     </header>
 
     <div class="page-hero">
-        <div class="page-date">📅 2026-11-30</div>
+        <div class="page-date">📅 2026-12-01</div>
         <h2>每日精选 · arXiv · Hacker News · GitHub Trending</h2>
         <p class="page-stats">
-            计算机视觉: 5
+            计算机视觉: 4 | 机器人: 1
             <a href="archive.html">归档 →</a>
         </p>
     </div>
@@ -328,15 +328,15 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge">计算机视觉</span>
-          <span class="paper-id">2611.36088</span>
+          <span class="paper-id">2611.41909</span>
         </div>
         
       </div>
       <h3 class="paper-title">
-        <a href="https://arxiv.org/abs/2611.36088" target="_blank">LongWM-Bench: Benchmarking Persistent and Navigable Worlds over Long-Horizon Interaction</a>
+        <a href="https://arxiv.org/abs/2611.41909" target="_blank">Semantic Forcing: Unfolding Semantic Evolution for Streaming Interactive Video Generation</a>
       </h3>
       
-      <p class="paper-authors">Jiaming Wang, Yufei Chen, Jiangtao Wu, Zhiqi Bai, Ziming Pan 等 (14 位作者)</p>
+      <p class="paper-authors">Xu He, Runqi Wang, Hejia Chen, Jiaming Zhang, Haoxian Zhang 等 (13 位作者)</p>
       
       <div class="paper-summary">
         
@@ -346,12 +346,44 @@
       
       <details class="paper-abstract">
         <summary>查看原文摘要</summary>
-        <p>Short-term visual quality and action following offer limited evidence of whether an interactive world model remains reliable during extended use. We introduce LongWM-Bench, a benchmark of 300 tasks with target rollout durations of 60-180 seconds. Two task suites evaluate sustained control and revisit memory through combined inputs, repeated changes in control, and six families of trajectories with delayed and repeated revisits. We combine automatic visual and motion measurements with checklists tailored to each scene to assess visual quality, temporal consistency, revisit retention, physical and causal validity, and camera responses to actions. Evaluating 12 interactive world models reveals distinct capability profiles: models with similar appearance consistency differ substantially in revisit retention, while accurate camera responses can coexist with weak physical and causal validity. Coherent scene evolution remains a common weakness in our evaluation. These findings highlight the need to evaluate whether generated worlds remain controllable, retain previously observed content, and evolve coherently throughout interaction.</p>
+        <p>Streaming interactive video generation enables users to dynamically guide evolving video narratives through successive text instructions. However, existing causal video diffusion models often struggle with implausible cross-event transitions and repetitive within-event behaviors, lacking explicit semantic reasoning and long-horizon planning. We introduce Semantic Forcing, a streaming framework that integrates high-level semantic evolution modeling into causal video synthesis. An autoregressive language model planner continuously predicts spatiotemporally aligned visual semantic tokens, with context-aware chain-of-thought reasoning to bridge incoming instructions with evolving visual context. In parallel, a causal diffusion transformer renderer synthesizes video chunks from streaming semantics, leveraging semantic-guided memory retrieval for long-range consistency. To support training, we construct EventVid, an event-centric dataset comprising 2.5M single-event and 245K multi-event videos with fine-grained annotations. Experiments demonstrate superior semantic coherence, instruction following, and visual quality over existing streaming approaches.</p>
       </details>
       
       <div class="paper-links">
-        <a href="https://arxiv.org/abs/2611.36088" target="_blank" class="link-btn">📄 arXiv</a>
-        <a href="https://arxiv.org/pdf/2611.36088.pdf" target="_blank" class="link-btn">📥 PDF</a>
+        <a href="https://arxiv.org/abs/2611.41909" target="_blank" class="link-btn">📄 arXiv</a>
+        <a href="https://arxiv.org/pdf/2611.41909.pdf" target="_blank" class="link-btn">📥 PDF</a>
+      </div>
+    </article>
+    
+
+    <article class="paper-card">
+      <div class="paper-header">
+        <div class="left-header">
+          <span class="category-badge">机器人</span>
+          <span class="paper-id">2611.41908</span>
+        </div>
+        
+      </div>
+      <h3 class="paper-title">
+        <a href="https://arxiv.org/abs/2611.41908" target="_blank">RoboPSer: Reliable and Diverse Robotic Pen Spinning via Guided Model-to-Policy Refinement</a>
+      </h3>
+      
+      <p class="paper-authors">Xueyi Liu, Haozhe Cui, Xizhe Feng, He Wang, Li Yi</p>
+      
+      <div class="paper-summary">
+        
+        
+        
+      </div>
+      
+      <details class="paper-abstract">
+        <summary>查看原文摘要</summary>
+        <p>Simulation-trained policies can fail entirely on real robots when dexterous manipulation requires precisely timed forces and contact transitions, even after actuator, delay, and contact calibration. We present a three-stage framework that advances such policies from zero success to reliable execution across ten pen-spinning tasks spanning rapid motion, changing frictional contacts, and geometrically constrained finger gaiting. The framework uses real-world experience to improve both the training simulator and the deployed controller. Offline human guidance and coarse-physics-guided analysis identify targeted corrections, which we optimize through physical trials to establish initial success. The resulting trajectories support learning a hybrid simulator with shared per-contact neural compensation, reducing contact-model mismatch and enabling policy refinement in simulation. The refined controller provides a stronger high-frequency feedback base, while its rollouts define a structured action representation for learning coordinated residual sequences through real-world reinforcement learning. This enables direct real-world optimization without further dynamics-model refinement. Across six dynamic and four slower tasks on two hand embodiments, mean success rises from 0% to 98% over 50 trials per task (all $\geq 90\%$, nine $\geq 96\%$, six 100%). Sustained rotation exceeds 20 minutes on selected tasks and 30 minutes ($268π$ radians) beyond pen spinning. Selected policies partially generalize zero-shot to new objects; 250-500 additional real-world rollouts yield 96-100% success on seven variants and 16+ minutes of continuous rotation on an eighth. These results suggest a practical sim-to-real path from zero success under direct transfer to reliable real-world execution of challenging, dynamic, contact-sensitive dexterous skills. Website: https://robopser.pages.dev/</p>
+      </details>
+      
+      <div class="paper-links">
+        <a href="https://arxiv.org/abs/2611.41908" target="_blank" class="link-btn">📄 arXiv</a>
+        <a href="https://arxiv.org/pdf/2611.41908.pdf" target="_blank" class="link-btn">📥 PDF</a>
       </div>
     </article>
     
@@ -360,15 +392,15 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge">计算机视觉</span>
-          <span class="paper-id">2611.36084</span>
+          <span class="paper-id">2611.41907</span>
         </div>
         
       </div>
       <h3 class="paper-title">
-        <a href="https://arxiv.org/abs/2611.36084" target="_blank">QuoRem: One Quotient-Remainder Parent for Temporal Precision Switching in Diffusion Transformers</a>
+        <a href="https://arxiv.org/abs/2611.41907" target="_blank">DiffRAC: Repetitive Action Counting with Video Diffusion Motion Priors</a>
       </h3>
       
-      <p class="paper-authors">Junzhao Huang, Tai Yu, Yiming Zhou, Zhenhua Xu, Yunyang Lu 等 (7 位作者)</p>
+      <p class="paper-authors">Junyuan Xiao, Guangmo Yi, Jingqi Tian, Cheng Chen, Lionel Z. Wang 等 (7 位作者)</p>
       
       <div class="paper-summary">
         
@@ -378,12 +410,12 @@
       
       <details class="paper-abstract">
         <summary>查看原文摘要</summary>
-        <p>Diffusion transformers (DiTs) process thousands of image tokens per step, so speedup requires quantizing both weights and activations for integer Tensor Cores. Static W8A8 caps speedup, while static W4A4 degrades layout and detail. Switching between W8A8 and W4A4 across steps combines 8-bit fidelity with 4-bit speed, yet existing methods hold two separate models in memory, shift 4-bit weights negative via naive bit-slicing, leave token-shared activation shifts uncentered, or use rigid one-way schedules. We present QuoRem, a single-parent framework that runs W8A8 and adapter-free W4A4 from one checkpoint at 1.00 byte per weight (B/w). Offline, an offset quotient-remainder decomposition splits each 8-bit weight losslessly into a nearly unbiased 4-bit quotient plane ($\mathbf{Q}$) and a 4-bit remainder plane ($\mathbf{R}$). Online, 4-bit steps subtract the shared token mean before quantization and restore it via one vector-matrix product across $(\mathbf{Q}, \mathbf{R})$ without low-rank branches. Along the trajectory, a one-pass Waterline profiler models early layout drift and late detail loss to unify one-switch and multi-phase schedules, while PlaneFold folds weight planes in place only at switches with negligible overhead. Across four DiT backbones, QuoRem halves the GPU memory of dual-checkpoint baselines, reaches up to $2.18\times$ speedup over BF16 with half the steps in 4-bit, and sets the best Pareto frontier of speed and fidelity.</p>
+        <p>Repetitive action counting (RAC) requires identifying complete cycles in continuous motion, but visual similarity is an unreliable cue for this: a pose can recur within a single cycle, and pauses or static backgrounds produce high similarity without any repetition. We argue that video diffusion models, which must capture how content evolves across frames in order to generate coherent motion, provide a better source of cross-frame relations. We present DiffRAC, which uses a Wan video diffusion transformer, adapted with LoRA and then frozen, as the motion encoder of a counting model. For each video window, DiffRAC reads the query--key attention affinities between time steps of the input clip from several denoiser layers and averages them along temporal lags. Regularly spaced lag responses, summarized by learned lag features, a periodogram, and period templates, yield a posterior over the cycle length. Conditioned on this posterior, a query-based decoder predicts whether the window is repeating (activity) and how fast it repeats (frequency); their product is a local counting rate. Rates from overlapping windows are averaged on the original timeline by coverage normalization, integrated into a count, and calibrated, and an optional evidence-gated refinement step can further update the count. DiffRAC reaches 74.3% off-by-one accuracy (OBO) on RepCount-A and 87.6% on UCFRep. Trained only on RepCount-A, it transfers to UCFRep and Countix with 82.4% and 73.9% OBO.</p>
       </details>
       
       <div class="paper-links">
-        <a href="https://arxiv.org/abs/2611.36084" target="_blank" class="link-btn">📄 arXiv</a>
-        <a href="https://arxiv.org/pdf/2611.36084.pdf" target="_blank" class="link-btn">📥 PDF</a>
+        <a href="https://arxiv.org/abs/2611.41907" target="_blank" class="link-btn">📄 arXiv</a>
+        <a href="https://arxiv.org/pdf/2611.41907.pdf" target="_blank" class="link-btn">📥 PDF</a>
       </div>
     </article>
     
@@ -392,15 +424,15 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge">计算机视觉</span>
-          <span class="paper-id">2611.36077</span>
+          <span class="paper-id">2611.41905</span>
         </div>
         
       </div>
       <h3 class="paper-title">
-        <a href="https://arxiv.org/abs/2611.36077" target="_blank">From Source Bias to Target Evidence: Progressive Context Refinement for Vision-Language Models</a>
+        <a href="https://arxiv.org/abs/2611.41905" target="_blank">Scaffold3D: SfM-Conditioned Pointmap Prediction for Multi-View 3D Reconstruction</a>
       </h3>
       
-      <p class="paper-authors">Dingyu Zhang, Jiaxin Qi, Yan Cui, Jinli Ou, Yuhua Zheng 等 (6 位作者)</p>
+      <p class="paper-authors">Frano Rajič, Yutong Chen, Haofei Xu, Zador Pataki, Marc Pollefeys 等 (6 位作者)</p>
       
       <div class="paper-summary">
         
@@ -410,12 +442,12 @@
       
       <details class="paper-abstract">
         <summary>查看原文摘要</summary>
-        <p>Large Vision-Language Models (LVLMs) have demonstrated strong reasoning capabilities through In-Context Learning (ICL), performing novel tasks via few-shot demonstrations without parameter updates. However, the success of current ICL heavily relies on the independent and identically distributed (IID) assumption, requiring fully annotated support sets that share the same distribution as the test queries. In open-world applications, this ideal condition is frequently violated, leading to a critical yet underexplored challenge: the inherent ``imperfection'' of available support data. To bridge this gap, we formalize a novel and practical ICL setting termed Hybrid-Context ICL (HC-ICL), which constructs a heterogeneous support set by integrating data from two realistic but suboptimal scenarios: (1) labeled out-of-distribution support sets, which suffer from severe domain shifts, and (2) unlabeled in-distribution support sets, which contain test samples without ground-truth annotations. Under this paradigm, we investigate whether and how effectively combining these sources can overcome the limitations of relying on either source alone. Crucially, our analysis reveals fundamental alignments and contrasts between HC-ICL and traditional ICL mechanisms. Building upon these insights, we propose Progressive Arbitration of Contextual Evidence (PACE), a novel framework explicitly designed to guide robust hybrid-context reasoning. Extensive experiments demonstrate that our method establishes a strong baseline for this challenging setting, paving the way for practical multimodal ICL in the wild.</p>
+        <p>Feed-forward models make multi-view 3D reconstruction fast and robust, but their predictions often remain locally inaccurate and geometrically inconsistent across views. Structure-from-motion (SfM) offers a complementary geometric signal through camera poses and 3D points estimated by correspondence filtering and optimization. To propagate this globally consistent SfM scaffold into dense geometry, we introduce Scaffold3D, an SfM-conditioned reconstruction framework that injects image patch-aligned SfM point tokens into a pairwise feed-forward pointmap predictor. Our approach preserves image-token reasoning while using explicit SfM structure to condition dense prediction. Because Scaffold3D predicts pairwise pointmaps in local frames, we fuse them with global alignment and an SfM anchoring term. Scaffold3D achieves stronger overall performance than feed-forward reconstruction models, point-token propagation, depth-completion baselines, and recent geometry-conditioned models on standard benchmarks (ScanNet++, ETH3D, and Tanks&Temples) and out-of-domain MV-dVRK, and is competitive on 4D-DRESS. On standard benchmarks, gains over point-token propagation are especially clear in low- and no-overlap regions. Our pipeline, built around a two-view SfM-conditioned pointmap predictor, outperforms several off-the-shelf multi-view geometry-conditioned baselines. Together, these results establish SfM-scaffold conditioning as a practical interface between learned pointmap prediction and classical geometric optimization. Project page available at https://ethz-vlg.github.io/scaffold3d.</p>
       </details>
       
       <div class="paper-links">
-        <a href="https://arxiv.org/abs/2611.36077" target="_blank" class="link-btn">📄 arXiv</a>
-        <a href="https://arxiv.org/pdf/2611.36077.pdf" target="_blank" class="link-btn">📥 PDF</a>
+        <a href="https://arxiv.org/abs/2611.41905" target="_blank" class="link-btn">📄 arXiv</a>
+        <a href="https://arxiv.org/pdf/2611.41905.pdf" target="_blank" class="link-btn">📥 PDF</a>
       </div>
     </article>
     
@@ -424,15 +456,15 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge">计算机视觉</span>
-          <span class="paper-id">2611.36075</span>
+          <span class="paper-id">2611.41904</span>
         </div>
         
       </div>
       <h3 class="paper-title">
-        <a href="https://arxiv.org/abs/2611.36075" target="_blank">Underdraw: Curve-Space Completion for Amodal Image Vectorization</a>
+        <a href="https://arxiv.org/abs/2611.41904" target="_blank">DesignOrbit: Exploring the Unseen Sides of a Design in Context from a Single Image</a>
       </h3>
       
-      <p class="paper-authors">Mengnan Jiang, Eva Heckert, Michele Franco Adesso, Antonio Haas, Grace Li Zhang</p>
+      <p class="paper-authors">I-Ting Tsai, Abe Davis, Bharath Hariharan</p>
       
       <div class="paper-summary">
         
@@ -442,44 +474,12 @@
       
       <details class="paper-abstract">
         <summary>查看原文摘要</summary>
-        <p>Image vectorization converts raster images into editable vector graphics, yet conventional methods often reproduce only what is visible: shapes cut by a foreground layer stay cut, and the cut shows as soon as that layer is moved. Some recent approaches recover the hidden content by completing it in pixel space and converting the result back to vectors. We instead complete the occluded shapes in curve space. A large-scale census of published SVGs, whose layers retain what designers drew beneath foreground elements, shows that contour truncation and fragment separation dominate real occlusions, that the geometric heuristics we tested recover only a limited share of the hidden shapes, and that a sizable share of occlusion boundaries hide nothing, so forced completion does harm. We therefore build Underdraw around a small language model over SVG commands: conditioned on the visible curves, it predicts the curve segments that span each gap, or returns KEEP to leave the base reconstruction unchanged. To give the model geometric context of the kind it was trained on, a full-image anchor map, predicted in a single forward pass and supervised by designer-placed anchors and the junctions of the planarized visible geometry, provides global anchor cues; a layered fitter combines these cues with visible contours and estimated layer order to recover compact visible paths and the gap endpoints for completion; and constrained assembly integrates the predicted curves into the layered SVG. Generative inference is thus confined to the missing vector geometry, with no pixel-space synthesis and no subsequent raster-to-vector conversion. Experiments show that Underdraw recovers occluded shapes that visible-only vectorization leaves truncated while preserving the fidelity of the visible reconstruction, all within a lightweight raster-to-vector pipeline.</p>
+        <p>Rapid prototyping and pre-visualization are critical in architectural design. Generative models have potential to help with these tasks by letting architects turn simple image and text prompts into pre-visualizations of a design concept rendered in the context of its intended environment from different views. However, the objectives of architectural visualization (ArchVis) are more specific than those used to train video models. As a result, current video models fall short on multiple fronts for ArchVis applications in practice. In this paper, we start by identifying requirements for useful ArchVis outputs, then develop a novel training pipeline based on those requirements, which we use to train DesignOrbit, a model for generating $360^\circ$ orbital videos of building rendered in-context with an intended environment based on inputs that are well-suited for the iterative design processes used by real architects. DesignOrbit generates videos revealing unseen sides with consistent geometry, completing $360^\circ$ orbits over 3 times as often as the strongest baseline in SfM-based evaluations of the identified geometric requirements, and in a user study with real architects we find a preference for DesignOrbit over baseline models in >90% of comparisons.</p>
       </details>
       
       <div class="paper-links">
-        <a href="https://arxiv.org/abs/2611.36075" target="_blank" class="link-btn">📄 arXiv</a>
-        <a href="https://arxiv.org/pdf/2611.36075.pdf" target="_blank" class="link-btn">📥 PDF</a>
-      </div>
-    </article>
-    
-
-    <article class="paper-card">
-      <div class="paper-header">
-        <div class="left-header">
-          <span class="category-badge">计算机视觉</span>
-          <span class="paper-id">2611.36074</span>
-        </div>
-        
-      </div>
-      <h3 class="paper-title">
-        <a href="https://arxiv.org/abs/2611.36074" target="_blank">SEARS: Semantic Expert Allocation with Retention-guided Synthesis for Multimodal Continual Instruction Tuning</a>
-      </h3>
-      
-      <p class="paper-authors">Huaijie Wang, De Cheng, Jie Li, Nannan Wang, Xinbo Gao</p>
-      
-      <div class="paper-summary">
-        
-        
-        
-      </div>
-      
-      <details class="paper-abstract">
-        <summary>查看原文摘要</summary>
-        <p>Real-world vision--language applications require multimodal large language models to continually adapt to new domains and instruction requirements. Multimodal continual instruction tuning must preserve both visual understanding and adherence to earlier instruction-defined task goals and response requirements. Expert-based adaptation can mitigate inter-task interference by retaining task-specific capabilities in separate modules. Instructions provide a natural cue for selecting these modules. However, we observe that most tasks have distinct instruction semantics, whereas some exhibit substantial overlap, making instruction-based selection between task-specific experts ambiguous. The challenge is therefore to organize experts according to instruction semantics while preserving earlier functions when experts are reused for new tasks. To address this challenge, we propose Semantic Expert Allocation with Retention-guided Synthesis (SEARS), which combines instruction-guided expert allocation with post-training adaptive synthesis. It retains task-specific instruction prototypes while selectively allocating or reusing projector-- Low-Rank Adaptation (LoRA) experts, termed logical roots, based on instruction similarity. For reused roots, Adaptive Retention Synthesis (ARS) combines historical and newly adapted effective LoRA weights, incorporating new-task adaptation while limiting interference with previously learned capabilities. Relative weight amplitudes determine the initial update proportion for each weight, and change confidence adjusts the retained fraction based on the strength of the change relative to an empirical module-wise scale. Truncated SVD restores the prescribed rank, and ARS adds no learnable parameters or stored importance statistics.</p>
-      </details>
-      
-      <div class="paper-links">
-        <a href="https://arxiv.org/abs/2611.36074" target="_blank" class="link-btn">📄 arXiv</a>
-        <a href="https://arxiv.org/pdf/2611.36074.pdf" target="_blank" class="link-btn">📥 PDF</a>
+        <a href="https://arxiv.org/abs/2611.41904" target="_blank" class="link-btn">📄 arXiv</a>
+        <a href="https://arxiv.org/pdf/2611.41904.pdf" target="_blank" class="link-btn">📥 PDF</a>
       </div>
     </article>
     
@@ -488,18 +488,18 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge hn-badge">HN</span>
-          <span class="paper-id">▲ 182 &nbsp;💬 87</span>
+          <span class="paper-id">▲ 657 &nbsp;💬 325</span>
         </div>
         <span class="score-badge">推荐度 0/100</span>
       </div>
       <h3 class="paper-title">
-        <a href="https://news.ycombinator.com/item?id=50693649" target="_blank">Claude and I found a dwarf planet candidate</a>
+        <a href="https://news.ycombinator.com/item?id=50707834" target="_blank">Initial Assessment of Anthropic's Findings on Lattice Cryptography</a>
       </h3>
-      <p class="paper-authors">by nhatcher</p>
+      <p class="paper-authors">by nwcs</p>
       
       <div class="paper-links">
-        <a href="https://news.ycombinator.com/item?id=50693649" target="_blank" class="link-btn">💬 HN 讨论</a>
-        <a href="https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate" target="_blank" class="link-btn">🔗 原文</a>
+        <a href="https://news.ycombinator.com/item?id=50707834" target="_blank" class="link-btn">💬 HN 讨论</a>
+        <a href="https://cirg.org/statements/1/" target="_blank" class="link-btn">🔗 原文</a>
       </div>
     </article>
     
@@ -507,18 +507,18 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge hn-badge">HN</span>
-          <span class="paper-id">▲ 117 &nbsp;💬 45</span>
+          <span class="paper-id">▲ 430 &nbsp;💬 289</span>
         </div>
         <span class="score-badge">推荐度 0/100</span>
       </div>
       <h3 class="paper-title">
-        <a href="https://news.ycombinator.com/item?id=50693569" target="_blank">Post-Quantum Encryption Adoption</a>
+        <a href="https://news.ycombinator.com/item?id=50707866" target="_blank">Best Buy Putting 4K UHD Discs Back on Store Shelves</a>
       </h3>
-      <p class="paper-authors">by mfiguiere</p>
+      <p class="paper-authors">by kartik147</p>
       
       <div class="paper-links">
-        <a href="https://news.ycombinator.com/item?id=50693569" target="_blank" class="link-btn">💬 HN 讨论</a>
-        <a href="https://radar.cloudflare.com/post-quantum" target="_blank" class="link-btn">🔗 原文</a>
+        <a href="https://news.ycombinator.com/item?id=50707866" target="_blank" class="link-btn">💬 HN 讨论</a>
+        <a href="https://www.mediaplaynews.com/the-odyssey-was-not-a-one-off-best-buy-putting-4k-uhd-discs-back-on-store-shelves/" target="_blank" class="link-btn">🔗 原文</a>
       </div>
     </article>
     
@@ -526,18 +526,18 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge hn-badge">HN</span>
-          <span class="paper-id">▲ 272 &nbsp;💬 210</span>
+          <span class="paper-id">▲ 162 &nbsp;💬 36</span>
         </div>
         <span class="score-badge">推荐度 0/100</span>
       </div>
       <h3 class="paper-title">
-        <a href="https://news.ycombinator.com/item?id=50691466" target="_blank">Anthropic has made a major breakthrough in theoretical cryptanalysis</a>
+        <a href="https://news.ycombinator.com/item?id=50710269" target="_blank">Cloudflare Clairic System One Extraction Models Are Now Open-Weight</a>
       </h3>
-      <p class="paper-authors">by bifftastic</p>
+      <p class="paper-authors">by reddmachine</p>
       
       <div class="paper-links">
-        <a href="https://news.ycombinator.com/item?id=50691466" target="_blank" class="link-btn">💬 HN 讨论</a>
-        <a href="https://twitter.com/AndrewCurran_/status/2127127873802911864" target="_blank" class="link-btn">🔗 原文</a>
+        <a href="https://news.ycombinator.com/item?id=50710269" target="_blank" class="link-btn">💬 HN 讨论</a>
+        <a href="https://blog.cloudflare.com/open-clairic/" target="_blank" class="link-btn">🔗 原文</a>
       </div>
     </article>
     
@@ -545,18 +545,18 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge hn-badge">HN</span>
-          <span class="paper-id">▲ 56 &nbsp;💬 16</span>
+          <span class="paper-id">▲ 38 &nbsp;💬 9</span>
         </div>
         <span class="score-badge">推荐度 0/100</span>
       </div>
       <h3 class="paper-title">
-        <a href="https://news.ycombinator.com/item?id=50693623" target="_blank">Cyanobacterium can adapt to simulated Martian conditions</a>
+        <a href="https://news.ycombinator.com/item?id=50712373" target="_blank">Bob's Company</a>
       </h3>
-      <p class="paper-authors">by hackthemack</p>
+      <p class="paper-authors">by BerislavLopac</p>
       
       <div class="paper-links">
-        <a href="https://news.ycombinator.com/item?id=50693623" target="_blank" class="link-btn">💬 HN 讨论</a>
-        <a href="https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/" target="_blank" class="link-btn">🔗 原文</a>
+        <a href="https://news.ycombinator.com/item?id=50712373" target="_blank" class="link-btn">💬 HN 讨论</a>
+        <a href="https://lucumr.pocoo.org/2026/11/28/bob/" target="_blank" class="link-btn">🔗 原文</a>
       </div>
     </article>
     
@@ -564,18 +564,18 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge hn-badge">HN</span>
-          <span class="paper-id">▲ 317 &nbsp;💬 83</span>
+          <span class="paper-id">▲ 130 &nbsp;💬 40</span>
         </div>
         <span class="score-badge">推荐度 0/100</span>
       </div>
       <h3 class="paper-title">
-        <a href="https://news.ycombinator.com/item?id=50689816" target="_blank">If you want failover to work well, use it often</a>
+        <a href="https://news.ycombinator.com/item?id=50712416" target="_blank">Hetzner Inference API</a>
       </h3>
-      <p class="paper-authors">by madflojo</p>
+      <p class="paper-authors">by PaoloBarbolini</p>
       
       <div class="paper-links">
-        <a href="https://news.ycombinator.com/item?id=50689816" target="_blank" class="link-btn">💬 HN 讨论</a>
-        <a href="https://bencane.com/posts/2026-11-25-failover-often/" target="_blank" class="link-btn">🔗 原文</a>
+        <a href="https://news.ycombinator.com/item?id=50712416" target="_blank" class="link-btn">💬 HN 讨论</a>
+        <a href="https://www.hetzner.com/ai/inference-api/" target="_blank" class="link-btn">🔗 原文</a>
       </div>
     </article>
     
@@ -583,18 +583,18 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge hn-badge">HN</span>
-          <span class="paper-id">▲ 20 &nbsp;💬 1</span>
+          <span class="paper-id">▲ 171 &nbsp;💬 99</span>
         </div>
         <span class="score-badge">推荐度 0/100</span>
       </div>
       <h3 class="paper-title">
-        <a href="https://news.ycombinator.com/item?id=50694426" target="_blank">Researchers make AI text generation up to 7.5x faster without changing output</a>
+        <a href="https://news.ycombinator.com/item?id=50709211" target="_blank">Red heads are linked to a mutation that makes them resistant to anesthesia (2024)</a>
       </h3>
-      <p class="paper-authors">by ComputedCamp995</p>
+      <p class="paper-authors">by illidan1000</p>
       
       <div class="paper-links">
-        <a href="https://news.ycombinator.com/item?id=50694426" target="_blank" class="link-btn">💬 HN 讨论</a>
-        <a href="https://arxiv.org/abs/2611.33896" target="_blank" class="link-btn">🔗 原文</a>
+        <a href="https://news.ycombinator.com/item?id=50709211" target="_blank" class="link-btn">💬 HN 讨论</a>
+        <a href="https://health.clevelandclinic.org/why-do-redheads-need-more-anesthesia" target="_blank" class="link-btn">🔗 原文</a>
       </div>
     </article>
     
@@ -602,18 +602,18 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge hn-badge">HN</span>
-          <span class="paper-id">▲ 74 &nbsp;💬 9</span>
+          <span class="paper-id">▲ 270 &nbsp;💬 131</span>
         </div>
         <span class="score-badge">推荐度 0/100</span>
       </div>
       <h3 class="paper-title">
-        <a href="https://news.ycombinator.com/item?id=50671342" target="_blank">So, I rewrote my game in C3</a>
+        <a href="https://news.ycombinator.com/item?id=50707904" target="_blank">Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]</a>
       </h3>
-      <p class="paper-authors">by lerno</p>
+      <p class="paper-authors">by Skrillor</p>
       
       <div class="paper-links">
-        <a href="https://news.ycombinator.com/item?id=50671342" target="_blank" class="link-btn">💬 HN 讨论</a>
-        <a href="https://www.madrigalgames.com/blog/so-i-rewrote-my-game-in-c3/" target="_blank" class="link-btn">🔗 原文</a>
+        <a href="https://news.ycombinator.com/item?id=50707904" target="_blank" class="link-btn">💬 HN 讨论</a>
+        <a href="https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf" target="_blank" class="link-btn">🔗 原文</a>
       </div>
     </article>
     
@@ -621,18 +621,18 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge hn-badge">HN</span>
-          <span class="paper-id">▲ 323 &nbsp;💬 141</span>
+          <span class="paper-id">▲ 465 &nbsp;💬 177</span>
         </div>
         <span class="score-badge">推荐度 0/100</span>
       </div>
       <h3 class="paper-title">
-        <a href="https://news.ycombinator.com/item?id=50693315" target="_blank">Banned from Google?</a>
+        <a href="https://news.ycombinator.com/item?id=50705136" target="_blank">CrowdGPT – A Collaboratively Trained AI</a>
       </h3>
-      <p class="paper-authors">by ondas</p>
+      <p class="paper-authors">by Vxtzq</p>
       
       <div class="paper-links">
-        <a href="https://news.ycombinator.com/item?id=50693315" target="_blank" class="link-btn">💬 HN 讨论</a>
-        <a href="https://bannedfromgoogle.com/" target="_blank" class="link-btn">🔗 原文</a>
+        <a href="https://news.ycombinator.com/item?id=50705136" target="_blank" class="link-btn">💬 HN 讨论</a>
+        <a href="https://www.crowdgpt.net/" target="_blank" class="link-btn">🔗 原文</a>
       </div>
     </article>
     
@@ -641,7 +641,7 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge gh-badge">Python</span>
-          <span class="paper-id">⭐ 73,084 &nbsp;+353 today</span>
+          <span class="paper-id">⭐ 74,045 &nbsp;+681 today</span>
         </div>
         <span class="score-badge">推荐度 85/100</span>
       </div>
@@ -675,7 +675,7 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge gh-badge">HTML</span>
-          <span class="paper-id">⭐ 75,577 &nbsp;+530 today</span>
+          <span class="paper-id">⭐ 76,684 &nbsp;+683 today</span>
         </div>
         <span class="score-badge">推荐度 85/100</span>
       </div>
@@ -722,7 +722,7 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge gh-badge">TypeScript</span>
-          <span class="paper-id">⭐ 14,396 &nbsp;+332 today</span>
+          <span class="paper-id">⭐ 15,052 &nbsp;+571 today</span>
         </div>
         <span class="score-badge">推荐度 85/100</span>
       </div>
@@ -756,7 +756,7 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge gh-badge">Python</span>
-          <span class="paper-id">⭐ 77,589 &nbsp;+552 today</span>
+          <span class="paper-id">⭐ 78,560 &nbsp;+763 today</span>
         </div>
         <span class="score-badge">推荐度 75/100</span>
       </div>
@@ -790,7 +790,7 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge gh-badge">Python</span>
-          <span class="paper-id">⭐ 68,285 &nbsp;+622 today</span>
+          <span class="paper-id">⭐ 69,112 &nbsp;+723 today</span>
         </div>
         <span class="score-badge">推荐度 70/100</span>
       </div>
@@ -824,7 +824,7 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge gh-badge">Python</span>
-          <span class="paper-id">⭐ 16,746 &nbsp;+309 today</span>
+          <span class="paper-id">⭐ 17,155 &nbsp;+320 today</span>
         </div>
         <span class="score-badge">推荐度 60/100</span>
       </div>
@@ -858,7 +858,7 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge gh-badge">TypeScript</span>
-          <span class="paper-id">⭐ 20,415 &nbsp;+175 today</span>
+          <span class="paper-id">⭐ 20,723 &nbsp;+247 today</span>
         </div>
         <span class="score-badge">推荐度 40/100</span>
       </div>
@@ -892,7 +892,7 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge gh-badge">TypeScript</span>
-          <span class="paper-id">⭐ 213,068 &nbsp;+655 today</span>
+          <span class="paper-id">⭐ 214,076 &nbsp;+794 today</span>
         </div>
         <span class="score-badge">推荐度 30/100</span>
       </div>
@@ -915,7 +915,7 @@
       firecrawl  
 
     
-      Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API.</p>
+      Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.</p>
       
       <div class="paper-links">
         <a href="https://github.com/firecrawl/firecrawl" target="_blank" class="link-btn">⭐ GitHub</a>
