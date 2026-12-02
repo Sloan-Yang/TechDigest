@@ -1,0 +1,117 @@
+[
+  {
+    "id": "2612.02457",
+    "title": "MARS: Segment Anything via Correspondence Matching",
+    "abstract": "Promptable segmentation tells a model where the target is but not what it looks like, so even correct point prompts can leak into the background or leave holes. We recast the task as correspondence matching and introduce MARS: each positive point becomes a visual prompt pairing its position with the image feature sampled there, and a ViT matches these prompts against the whole image before a DPT head decodes the mask. Trained on MARSET, a new dataset of high-resolution renders with pixel-accurate masks, MARS outperforms SAM and HQ-SAM in most settings, keeps improving as prompts are added, and transfers to specialized domains and one-shot segmentation.",
+    "authors": [
+      "Yufei Deng",
+      "Youmin Zhang",
+      "Junchao Yuan",
+      "Chenyang Fu",
+      "Yuchen Wan",
+      "Rong Xiao",
+      "Fabio Tosi",
+      "Matteo Poggi"
+    ],
+    "published": "2026-12-01",
+    "updated": "2026-12-01",
+    "categories": [
+      "cs.CV"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.02457.pdf",
+    "abs_url": "https://arxiv.org/abs/2612.02457",
+    "primary_category": "cs.CV"
+  },
+  {
+    "id": "2612.02454",
+    "title": "GaussianDiT: 3D Gaussian Scene Generation with Spatial Latent Diffusion",
+    "abstract": "Structured latent diffusion can now generate high fidelity single 3D object Gaussians, while practical scene-level counterparts remain limited in scope and fidelity. We present GaussianDiT, a framework for fast generation of indoor 3D Gaussian scenes via diffusion. We first learn a compact and structured full scene Gaussian encoder by leveraging a pretrained 3DGS foundation model in our generative architecture. We thus construct the GaussianVAE with a hierarchical adaptive decoder that can produce varying number of Gaussian primitives in hierarchically decoded cells. Consequently, the number of latents remains limited, and generation becomes tractable with a single flow transformer. Despite this simple design, we enable several generative applications with improved performance and a large speedup. On a corpus of more than 7,000 indoor scenes, GaussianDiT improves geometric coverage from 40.6% to 64.1% over the autoregressive baseline and yields better completions. Compared to the state-of-the-art GaussianGPT, sampling a scene takes roughly two seconds, which is 458x faster.",
+    "authors": [
+      "Runyi Yang",
+      "Mengjiao Ma",
+      "Letian Shi",
+      "Deheng Zhang",
+      "Kanzhi Wu",
+      "Lei Sun",
+      "Luc Van Gool",
+      "Ajad Chhatkuli",
+      "Danda Pani Paudel"
+    ],
+    "published": "2026-12-01",
+    "updated": "2026-12-01",
+    "categories": [
+      "cs.CV"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.02454.pdf",
+    "abs_url": "https://arxiv.org/abs/2612.02454",
+    "primary_category": "cs.CV"
+  },
+  {
+    "id": "2612.02452",
+    "title": "CohereWorld: Reinforcing Spatial and Long-Horizon Consistency in Interactive World Models",
+    "abstract": "Interactive video world models often struggle to preserve scene identity and geometry across viewpoint changes and extended exploration. We present CohereWorld, a reinforcement learning post-training framework that introduces two complementary rewards for spatial and long-horizon consistency. The Cross-Action Branch Consistency Reward aligns jointly visible scene content across noise-matched action branches from a shared history, while the Long-Horizon Loop Consistency Reward evaluates scene recovery at pose-matched revisits along closed camera trajectories. Both rewards combine semantic and geometric feedback, with cross-action supervision additionally anchoring information preservation to the last history observation. Together with action-following and visual-quality feedback, they form a three-level reward framework. Stagewise reward training progresses from action-and-quality warm-up to cross-action training and then loop training, with no reward evaluation or optimization at inference. We further introduce CohereBench and the accompanying CohereData to support consistency training and evaluate cross-action scene preservation and single- and repeated-loop consistency over short, medium, and long horizons. Experiments demonstrate leading cross-action and loop consistency on CohereBench and improved subject and background consistency on VBench. Systematic ablations validate the benefits of our consistency rewards and stagewise training.",
+    "authors": [
+      "Junyuan Xiao",
+      "Yawen Shao",
+      "Siyu Ren",
+      "Xin Zhou",
+      "Jingqi Tian",
+      "Cheng Chen",
+      "Kepan Nan",
+      "Chen Zhao",
+      "Zhennan Chen",
+      "Zhehan Kan",
+      "Yanlin Liu",
+      "FengJiao Chen",
+      "Xuezhi Cao",
+      "Wenming Yang",
+      "Dingkang Liang"
+    ],
+    "published": "2026-12-01",
+    "updated": "2026-12-01",
+    "categories": [
+      "cs.CV"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.02452.pdf",
+    "abs_url": "https://arxiv.org/abs/2612.02452",
+    "primary_category": "cs.CV"
+  },
+  {
+    "id": "2612.02451",
+    "title": "Let the Loop Decide: Training-Free Loop-Guided Caching for Looped Diffusion Transformers",
+    "abstract": "Larger diffusion transformers (DiTs) generate higher-quality images at the cost of many more parameters. Looped DiTs avoid this by running a shared group of blocks several times per sampling step. However, their sampling remains slow, since every step runs the full network, including several passes of the shared blocks. Training-free caching methods typically reuse cached results after a warm-up of full steps fixed for all prompts, but on Looped-DiT, we find that different images need different numbers of warm-up steps, so a fixed warm-up wastes full steps on some images and is insufficient for others. We thus propose $LoopCache$, a training-free caching method that lets the loop decide when caching starts. Its adaptive warm-up monitors the loop update, i.e. the total change made by the loop passes, and ends once this update settles. Compared with the output change monitored by existing methods, the loop update better separates images that need a long warm-up from those that need a short one. After the warm-up, a drift-corrected velocity cache reuses the velocity on the skipped steps, which is more accurate than the commonly reused residual, and at each refresh applies a correction that adds back the displacement these steps missed. Neither component requires extra forward passes. At $3.5\\times$ and $4.8\\times$ speed-ups, LoopCache generates images closer to the full model's than existing caching methods and keeps over 99% of the original average score.",
+    "authors": [
+      "Shangye Song",
+      "Yun Sing Koh",
+      "Xinyu Zhang"
+    ],
+    "published": "2026-12-01",
+    "updated": "2026-12-01",
+    "categories": [
+      "cs.CV"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.02451.pdf",
+    "abs_url": "https://arxiv.org/abs/2612.02451",
+    "primary_category": "cs.CV"
+  },
+  {
+    "id": "2612.02450",
+    "title": "RoCoCo: Role-Controllable Co-Generation of Video and 3D Motion for Two-Person Interactions",
+    "abstract": "Animation of human characters and control of humanoid robots both require generative models of interaction. Generated interactions should adhere to input instructions, scene context, social norms and physical plausibility. While recent work has made great progress in human motion generation, generation of interactions remains agnostic to scene context and person-specific instructions. To address this problem, we introduce RoCoCo, a model that jointly generates video and 3D motion for two interacting humans from an image and a caption. Individual prompts specify which human performs each action, while joint processing allows both motions and the video to inform each other. We further improve physical plausibility through post-training based on body contacts and penetration, and reduce motion jitter through smoothing during denoising. Experiments on Inter-X and unseen interactions show improved text alignment and motion quality over motion-only methods and two-stage baselines. Our approach also improves video consistency over the base video model and assigns actions to the intended humans more reliably. We will release code and models.",
+    "authors": [
+      "Maksat Kengeskanov",
+      "Nina Konovalova",
+      "Ramazan Fazylov",
+      "Fabio Pizzati",
+      "Ivan Laptev"
+    ],
+    "published": "2026-12-01",
+    "updated": "2026-12-01",
+    "categories": [
+      "cs.CV"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.02450.pdf",
+    "abs_url": "https://arxiv.org/abs/2612.02450",
+    "primary_category": "cs.CV"
+  }
+]
