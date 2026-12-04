@@ -1,0 +1,98 @@
+[
+  {
+    "id": 50758376,
+    "title": "How I almost found the eMudhra d=4 Private Key",
+    "url": "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html",
+    "text": "",
+    "score": 89,
+    "comments": 21,
+    "by": "hannob",
+    "time": 1796375731,
+    "hn_url": "https://news.ycombinator.com/item?id=50758376",
+    "relevance_score": 0
+  },
+  {
+    "id": 50756729,
+    "title": "Keeping HTTPS Connections Safe in Chrome",
+    "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
+    "text": "",
+    "score": 270,
+    "comments": 146,
+    "by": "arwt",
+    "time": 1796361416,
+    "hn_url": "https://news.ycombinator.com/item?id=50756729",
+    "relevance_score": 0
+  },
+  {
+    "id": 50758542,
+    "title": "An OS with no threads: The Actor Model",
+    "url": "https://www.timdbg.com/posts/dbgos-actor-model/",
+    "text": "",
+    "score": 38,
+    "comments": 10,
+    "by": "ingve",
+    "time": 1796376853,
+    "hn_url": "https://news.ycombinator.com/item?id=50758542",
+    "relevance_score": 0
+  },
+  {
+    "id": 50757548,
+    "title": "Avoiding embarrassment is getting expensive",
+    "url": "https://tornikeo.com/avoiding-embarrassment/",
+    "text": "",
+    "score": 84,
+    "comments": 39,
+    "by": "tornikeo",
+    "time": 1796369358,
+    "hn_url": "https://news.ycombinator.com/item?id=50757548",
+    "relevance_score": 0
+  },
+  {
+    "id": 50754860,
+    "title": "I quit big tech to build with AI",
+    "url": "https://drawsolve.com/blog/building-with-ai",
+    "text": "Author here. I’m a career mechanical&#x2F;product-design engineer (23 years in hardware, first real software build) who left Big Tech in April to build a first-principles engineering physics engine solo with coding agents (LLMs formulate symbolic residual equations R(x) = 0), and an independent deterministic solver handles all the math and goal-seeking.<p>Across 1,000+ sessions, ~300k LOC, and a test suite ~75% the size of the product, the most surprising part was Week 2: newer frontier models obsoleted most of my 5-month, 89-step stateless pipeline, letting me refactor down to 15 steps and delete ~100k LOC while making the engine stronger across new domains.<p>Happy to answer technical questions on preventing architectural drift across 1,000+ agent sessions, solver&#x2F;LLM boundaries, or the 89→15 step rebuild.",
+    "score": 621,
+    "comments": 298,
+    "by": "James_Stryker_D",
+    "time": 1796345748,
+    "hn_url": "https://news.ycombinator.com/item?id=50754860",
+    "relevance_score": 0
+  },
+  {
+    "id": 50756380,
+    "title": "Memtest86+ v9.10 adds NUMA support for multi-socket servers",
+    "url": "https://github.com/memtest86plus/memtest86plus/releases/tag/v9.10",
+    "text": "",
+    "score": 100,
+    "comments": 3,
+    "by": "FiderHi",
+    "time": 1796357826,
+    "hn_url": "https://news.ycombinator.com/item?id=50756380",
+    "relevance_score": 0
+  },
+  {
+    "id": 50757204,
+    "title": "Future of Software Is Open Source",
+    "url": "https://bexx.io/post/future-of-software-is-open-source/",
+    "text": "",
+    "score": 107,
+    "comments": 73,
+    "by": "bexxmodd",
+    "time": 1796366096,
+    "hn_url": "https://news.ycombinator.com/item?id=50757204",
+    "relevance_score": 0
+  },
+  {
+    "id": 50748168,
+    "title": "How far behind are open-weight models?",
+    "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+    "text": "",
+    "score": 682,
+    "comments": 544,
+    "by": "ModelForge",
+    "time": 1796314977,
+    "hn_url": "https://news.ycombinator.com/item?id=50748168",
+    "relevance_score": 0
+  }
+]
