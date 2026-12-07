@@ -1,0 +1,102 @@
+[
+  {
+    "id": "2612.06916",
+    "title": "SMORE: Scene Modeling Regularization for Zero-Shot Video Restoration",
+    "abstract": "The success of image generative models in restoring degraded images has led to heightened interest in the use of generative priors for video restoration. However, video generative models demand a significantly larger scale of data and compute than image models, and applying an image model to each frame independently causes temporal inconsistency in restored videos. We propose SMORE, a zero-shot image-to-video restoration framework, requiring no training on paired videos or target datasets, that restores the scene rather than the frames. We reconstruct the captured scene using a novel view synthesis model and restore a sparse set of keyframes with a pretrained image generative model. A one-step reference-guided network then propagates their appearance into the scene. Finally, we render the restored video from the optimized scene. Hence, temporal consistency is implicitly enforced by shared scene geometry, enabling the use of strong image models without expensive per-frame generation. SMORE offers a modular framework that generalizes across degradation classes, which we demonstrate by performing both low-light video enhancement and video super-resolution. SMORE achieves the best perceptual video quality among zero-shot methods across all benchmarks, and even outperforms supervised methods in low-light enhancement.",
+    "authors": [
+      "Yujin Ham",
+      "Abhinau K. Venkataramanan",
+      "Hamid R. Sheikh",
+      "Seok-Jun Lee"
+    ],
+    "published": "2026-12-04",
+    "updated": "2026-12-04",
+    "categories": [
+      "cs.CV"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.06916.pdf",
+    "abs_url": "https://arxiv.org/abs/2612.06916",
+    "primary_category": "cs.CV"
+  },
+  {
+    "id": "2612.06914",
+    "title": "Frugal-GS: Democratizing Large-Scale 3DGS Training via Locality-Diversity Aware Image Reordering and Attribute-wise Sparse Adam",
+    "abstract": "Although 3D Gaussian Splatting (3DGS) has achieved remarkable success in novel view synthesis, training on large-scale scenes remains challenging due to high GPU memory demands that often exceed single consumer-grade GPU memory. While CPU offloading mitigates this limit, existing systems suffer from severe training slowdowns driven by CPU-GPU communication and CPU optimizer updates. To eliminate these bottlenecks, we present Frugal-GS, a framework built on a frugal design principle: directly reducing redundant CPU-GPU communication and unnecessary CPU optimizer work rather than merely hiding overheads via execution overlap. This makes Frugal-GS orthogonal and complementary to existing overlap-based offloading systems. Specifically, Frugal-GS introduces: (1) Locality-Diversity-Aware Image Reordering, which maximizes Gaussian reuse across views to cut the CPU-GPU communication costs, and (2) Attribute-wise Sparse Adam, which selectively applies sparse updates for opacity and spherical harmonics coefficients to reduce the CPU optimizer computations. Across six large-scale scenes, Frugal-GS achieves geometric mean speedups of 1.57$\\times$ over CLM and 1.26$\\times$ over GS-Scale while preserving rendering quality.",
+    "authors": [
+      "Dawoon Jeong",
+      "Donghyun Lee",
+      "Soonho Kim",
+      "Jaesik Park",
+      "Jae W. Lee",
+      "Hongil Yoon"
+    ],
+    "published": "2026-12-04",
+    "updated": "2026-12-04",
+    "categories": [
+      "cs.CV"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.06914.pdf",
+    "abs_url": "https://arxiv.org/abs/2612.06914",
+    "primary_category": "cs.CV"
+  },
+  {
+    "id": "2612.06901",
+    "title": "Clutch: Reasoning by Consequence with Selective Chain-of-Thought for Driving VLAs",
+    "abstract": "Embodied agents must decide when explicit reasoning improves an action, and then carry out the action the reasoning states. Driving vision-language-action models (VLAs) write their reasoning as a chain of thought (CoT) before they output a trajectory, yet always using CoT yields small gains over never using it and can even degrade driving performance. Across six VLAs, we find that CoT improves driving performance when the car must act, such as passing a stopped car or taking a turn, and degrades it when the car should keep going in its lane. CoT degrades driving performance for two reasons: the CoT can be wrong, or the trajectory can fail to `listen' to a right CoT. We train a router, Clutch, that decides whether to execute the trajectory generated with CoT or the one generated without it, so that the car does not act on a wrong CoT. The trajectory fails to listen because its decoder learns to rely on the high-dimensional sensor input, which predicts the driver's action in most scenes. Counterfactual supervision removes this shortcut: we train the decoder on CoTs that state a different action, each paired with a trajectory that carries it out. Clutch outperforms always and never using CoT for every VLA in every evaluation and achieves over $7\\times$ the gain of a prior router. With counterfactual supervision, CoT improves driving performance over $4\\times$ more when the car must act, and Clutch achieves its largest closed-loop gain. These findings echo a lesson from human cognition: the value of reasoning depends on both its influence on action and the judgment to use it selectively.",
+    "authors": [
+      "Jacob Yeung",
+      "Wenyuan Zhang",
+      "Nadine Chang",
+      "Michael J. Tarr",
+      "Deva Ramanan",
+      "Jose M. Alvarez",
+      "Pichao Wang",
+      "Ke Chen"
+    ],
+    "published": "2026-12-04",
+    "updated": "2026-12-04",
+    "categories": [
+      "cs.CV"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.06901.pdf",
+    "abs_url": "https://arxiv.org/abs/2612.06901",
+    "primary_category": "cs.CV"
+  },
+  {
+    "id": "2612.06891",
+    "title": "StructArt: Dense-to-Structural Representation and Learning for Physical Articulation Inference",
+    "abstract": "Articulated object reconstruction recovers part geometry and the kinematic structure governing motion from multi-view observations. Although 3D Gaussian Splatting reconstructs high-fidelity geometry, its independently optimized, nonuniform primitives lack stable cross-state identities, whereas an entire rigid part follows a single motion governed by only a few parameters. We present StructArt, a dense-to-structural framework for physical articulation inference from two-state multi-view RGB-D observations. StructArt decouples dense Gaussian reconstruction from compact structural motion reasoning: principal-structure matching establishes cross-state pseudo-correspondences, while competing rigid and translation-only hypotheses determine whether rotational freedom is physically necessary. Type-specific cues then initialize explicit joint models: a line-like low-motion support near the part-base boundary initializes the revolute axis point and direction, whereas consensus cross-state displacement initializes the prismatic translation direction and magnitude. These parameters are further refined through bidirectional Gaussian and rendering consistency with geometry fixed. Across four benchmarks, StructArt substantially improves movable-part geometry and articulation estimation in large-scale and multi-part settings, and achieves 98.95% joint-type prediction accuracy on Articulate-100.",
+    "authors": [
+      "Haiyan Sun",
+      "Dan Wang",
+      "Xinrui Cui"
+    ],
+    "published": "2026-12-04",
+    "updated": "2026-12-04",
+    "categories": [
+      "cs.CV"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.06891.pdf",
+    "abs_url": "https://arxiv.org/abs/2612.06891",
+    "primary_category": "cs.CV"
+  },
+  {
+    "id": "2612.06878",
+    "title": "Learning Subject-Specific Adaptation for Emotion Understanding",
+    "abstract": "People express emotions differently. Psychological studies highlight systematic individual differences in facial expression and affective dynamics, yet most existing emotion recognition models apply shared prediction rules across individuals. Inspired by these findings, we propose a personalization framework that learns subject-specific behavioral profiles conditioned on a small support set of unlabeled videos. A lightweight hypernetwork generates low-rank parameters that define subject-specific transformations of the query facial-behavior representations, producing personalized corrections to a frozen population-level predictor. We further tailor calibration to different prediction spaces: for continuous affect, we adjust the local affective level while preserving temporal variations; for categorical emotion, we recalibrate the relative evidence among emotion classes. Experiments across multiple datasets and backbone models demonstrate improved emotion recognition and meaningful subject-specific adaption.",
+    "authors": [
+      "Shao-Yu Chang",
+      "Jingyi Xu",
+      "Hieu Le",
+      "Dimitris Samaras"
+    ],
+    "published": "2026-12-04",
+    "updated": "2026-12-04",
+    "categories": [
+      "cs.CV"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.06878.pdf",
+    "abs_url": "https://arxiv.org/abs/2612.06878",
+    "primary_category": "cs.CV"
+  }
+]
