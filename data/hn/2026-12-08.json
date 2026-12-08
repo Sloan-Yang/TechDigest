@@ -1,0 +1,98 @@
+[
+  {
+    "id": 50803268,
+    "title": "Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'",
+    "url": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/",
+    "text": "",
+    "score": 218,
+    "comments": 100,
+    "by": "wglb",
+    "time": 1796694188,
+    "hn_url": "https://news.ycombinator.com/item?id=50803268",
+    "relevance_score": 0
+  },
+  {
+    "id": 50800677,
+    "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
+    "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+    "text": "<a href=\"https:&#x2F;&#x2F;agus.red&#x2F;writeups&#x2F;tcp-port-hijack&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;agus.red&#x2F;writeups&#x2F;tcp-port-hijack&#x2F;</a>",
+    "score": 562,
+    "comments": 129,
+    "by": "acossta",
+    "time": 1796677586,
+    "hn_url": "https://news.ycombinator.com/item?id=50800677",
+    "relevance_score": 0
+  },
+  {
+    "id": 50798828,
+    "title": "Thank You HN: Six Years of Mathematics",
+    "url": "",
+    "text": "Six years ago, the HN comment <a href=\"https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=22407624\">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=22407624</a> inspired me to sign up for a mathematics module at the Open University, Milton Keynes, United Kingdom.  I had a full-time job and had been away from formal education for 15 years.  I took up the study of mathematics as a hobby, without any particular plans to complete a degree.<p>One module led to another and earlier this year I completed my Master&#x27;s in Mathematics with Distinction.<p>I&#x27;ve written a blog post about my experience over these six years, including a very high-level overview of the topics I studied:<p><a href=\"https:&#x2F;&#x2F;susam.net&#x2F;msc-maths.html\" rel=\"nofollow\">https:&#x2F;&#x2F;susam.net&#x2F;msc-maths.html</a><p>Thank you, HN, and in particular @EliRivers, whose comment got me started on what turned out to be a very rewarding six-year hobby project!",
+    "score": 889,
+    "comments": 99,
+    "by": "susam",
+    "time": 1796669169,
+    "hn_url": "https://news.ycombinator.com/item?id=50798828",
+    "relevance_score": 0
+  },
+  {
+    "id": 50803168,
+    "title": "Finding a zero-day RCE in Zoom's custom video codec",
+    "url": "https://mrbruh.com/zoom/",
+    "text": "",
+    "score": 155,
+    "comments": 22,
+    "by": "mtlynch",
+    "time": 1796693575,
+    "hn_url": "https://news.ycombinator.com/item?id=50803168",
+    "relevance_score": 0
+  },
+  {
+    "id": 50797973,
+    "title": "Ask HN: Is learning a waste of time?",
+    "url": "",
+    "text": "I spent the last 3 years or so and ~3.1k hours building a time tracker that I always wished existed.<p>I was proud of a small design for the timer I had put into the app, so I shared it on Reddit. Soon after, even though I had only really asked for feedback on the timer design, someone came into the thread and scoffed at the app taking me a few years to make, claiming they could &quot;clone it with AI&quot; in 25 minutes.<p>They came back 5 minutes later with said clone, and although it was extremely broken and I know from experience that its the last 10% of a project that really takes the most time, it got under my skin.<p>It also just has me thinking now that if AI continues developing at its current pace and _can_ eventually just one shot entire apps in a single day (which by the rate things are going, doesn&#x27;t seem all that far fetched when looking 5-10 years into the future) what&#x27;s the point in learning these things?<p>If someone like me is looking to build skills that they hope will be marketable in the future, what are we supposed to focus on now? How are we supposed to know what won&#x27;t just be made obsolete by a smarter computer?<p>The reason the time tracker I built took me so long is I did things wrong many times and had to go back and rebuild them. I learned about time zones, handling offline + syncing across devices, indexedDB, matching up state across tabs, web locks, lots of cool tech and it was all interesting and fun, but I was also hoping these skills I spent time on would contribute to a career down the road.<p>Now I&#x27;m not so sure. And I don&#x27;t know what to focus on next. I like learning, but I also need to make money to survive. Do I start a poop scooping business or something?<p>How am I supposed to know what to invest my time into career-wise when things are changing so quickly?",
+    "score": 594,
+    "comments": 515,
+    "by": "dylanhouli",
+    "time": 1796665056,
+    "hn_url": "https://news.ycombinator.com/item?id=50797973",
+    "relevance_score": 0
+  },
+  {
+    "id": 50803387,
+    "title": "Neural Deformable Optimizer: a learned iterative solver for cloth simulation",
+    "url": "https://zhoujingyu.com/nedo/",
+    "text": "",
+    "score": 90,
+    "comments": 11,
+    "by": "lnyan",
+    "time": 1796695403,
+    "hn_url": "https://news.ycombinator.com/item?id=50803387",
+    "relevance_score": 0
+  },
+  {
+    "id": 50800830,
+    "title": "21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets",
+    "url": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
+    "text": "",
+    "score": 240,
+    "comments": 76,
+    "by": "talboren",
+    "time": 1796678441,
+    "hn_url": "https://news.ycombinator.com/item?id=50800830",
+    "relevance_score": 0
+  },
+  {
+    "id": 50796504,
+    "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
+    "url": "",
+    "text": "Last month at work we had some sharing sessions where people talked about their AI workflows for different purposes. And I am increasingly of the opinion that AI skill is irrelevant, or doesn&#x27;t really even exist.<p>I think the user&#x27;s domain knowledge and the model&#x27;s ability almost fully determine the quality of the work. With the caveat of it being possible to be totally incompetent with AI tools (failing to provide basic context for example).  But wikis, graph dbs, project management frameworks, skills etc. don&#x27;t really tip the scales in terms of final output.<p>This is not to say workflows don&#x27;t matter at all but they are kind of personal in terms of how people like to work, tasks they need to repeat a lot, etc. and they are not really able to push output quality past what you get from user domain knowledge and model ability.",
+    "score": 303,
+    "comments": 272,
+    "by": "nonethewiser",
+    "time": 1796657946,
+    "hn_url": "https://news.ycombinator.com/item?id=50796504",
+    "relevance_score": 0
+  }
+]

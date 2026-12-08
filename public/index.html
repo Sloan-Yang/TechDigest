@@ -313,7 +313,7 @@
     </header>
 
     <div class="page-hero">
-        <div class="page-date">📅 2026-12-07</div>
+        <div class="page-date">📅 2026-12-08</div>
         <h2>每日精选 · arXiv · Hacker News · GitHub Trending</h2>
         <p class="page-stats">
             计算机视觉: 5
@@ -328,15 +328,15 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge">计算机视觉</span>
-          <span class="paper-id">2612.06916</span>
+          <span class="paper-id">2612.11557</span>
         </div>
         
       </div>
       <h3 class="paper-title">
-        <a href="https://arxiv.org/abs/2612.06916" target="_blank">SMORE: Scene Modeling Regularization for Zero-Shot Video Restoration</a>
+        <a href="https://arxiv.org/abs/2612.11557" target="_blank">Video Forensic Self-Descriptions: Leveraging Temporally Distributed Forensic Microstructures for Zero-Shot Detection of AI-Generated Videos</a>
       </h3>
       
-      <p class="paper-authors">Yujin Ham, Abhinau K. Venkataramanan, Hamid R. Sheikh, Seok-Jun Lee</p>
+      <p class="paper-authors">Aref Azizpour, Tai D. Nguyen, Matthew C. Stamm</p>
       
       <div class="paper-summary">
         
@@ -346,12 +346,12 @@
       
       <details class="paper-abstract">
         <summary>查看原文摘要</summary>
-        <p>The success of image generative models in restoring degraded images has led to heightened interest in the use of generative priors for video restoration. However, video generative models demand a significantly larger scale of data and compute than image models, and applying an image model to each frame independently causes temporal inconsistency in restored videos. We propose SMORE, a zero-shot image-to-video restoration framework, requiring no training on paired videos or target datasets, that restores the scene rather than the frames. We reconstruct the captured scene using a novel view synthesis model and restore a sparse set of keyframes with a pretrained image generative model. A one-step reference-guided network then propagates their appearance into the scene. Finally, we render the restored video from the optimized scene. Hence, temporal consistency is implicitly enforced by shared scene geometry, enabling the use of strong image models without expensive per-frame generation. SMORE offers a modular framework that generalizes across degradation classes, which we demonstrate by performing both low-light video enhancement and video super-resolution. SMORE achieves the best perceptual video quality among zero-shot methods across all benchmarks, and even outperforms supervised methods in low-light enhancement.</p>
+        <p>AI-generated videos are becoming increasingly realistic, yet most detection methods focus on spatial artifacts within individual frames and require synthetic training data from known generators, causing them to fail on unseen generators. We identify two previously unexplored temporally distributed forensic microstructures that reveal whether a video was AI-generated. These traces arise from how a video's visual field and motion evolve over time, capturing subtle deviations that generators introduce when approximating real-world temporal dynamics. To expose them, we train two simple predictors on real videos only, modeling visual evolution (VE-FSD) and motion evolution (ME-FSD), and analyze their prediction residuals. We then fit 3D spatio-temporal autoregressive models to these residuals, producing compact descriptors called Video Forensic Self-Descriptions (VFSD). VFSDs of real videos naturally cluster together and separate from AI-generated ones, enabling both zero-shot detection without synthetic training data and source attribution. Experiments across multiple datasets and 35 generators demonstrate that VFSD achieves state-of-the-art performance on both tasks.</p>
       </details>
       
       <div class="paper-links">
-        <a href="https://arxiv.org/abs/2612.06916" target="_blank" class="link-btn">📄 arXiv</a>
-        <a href="https://arxiv.org/pdf/2612.06916.pdf" target="_blank" class="link-btn">📥 PDF</a>
+        <a href="https://arxiv.org/abs/2612.11557" target="_blank" class="link-btn">📄 arXiv</a>
+        <a href="https://arxiv.org/pdf/2612.11557.pdf" target="_blank" class="link-btn">📥 PDF</a>
       </div>
     </article>
     
@@ -360,15 +360,15 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge">计算机视觉</span>
-          <span class="paper-id">2612.06914</span>
+          <span class="paper-id">2612.11552</span>
         </div>
         
       </div>
       <h3 class="paper-title">
-        <a href="https://arxiv.org/abs/2612.06914" target="_blank">Frugal-GS: Democratizing Large-Scale 3DGS Training via Locality-Diversity Aware Image Reordering and Attribute-wise Sparse Adam</a>
+        <a href="https://arxiv.org/abs/2612.11552" target="_blank">TEMPURA: TEMPoral Understanding via Rerouting of Activations to Deeper Layers in Video MLLMs</a>
       </h3>
       
-      <p class="paper-authors">Dawoon Jeong, Donghyun Lee, Soonho Kim, Jaesik Park, Jae W. Lee 等 (6 位作者)</p>
+      <p class="paper-authors">Keanu Nichols, Dahye Kim, Zhuoqi Chen, Bryan A. Plummer, Deepti Ghadiyaram</p>
       
       <div class="paper-summary">
         
@@ -378,12 +378,12 @@
       
       <details class="paper-abstract">
         <summary>查看原文摘要</summary>
-        <p>Although 3D Gaussian Splatting (3DGS) has achieved remarkable success in novel view synthesis, training on large-scale scenes remains challenging due to high GPU memory demands that often exceed single consumer-grade GPU memory. While CPU offloading mitigates this limit, existing systems suffer from severe training slowdowns driven by CPU-GPU communication and CPU optimizer updates. To eliminate these bottlenecks, we present Frugal-GS, a framework built on a frugal design principle: directly reducing redundant CPU-GPU communication and unnecessary CPU optimizer work rather than merely hiding overheads via execution overlap. This makes Frugal-GS orthogonal and complementary to existing overlap-based offloading systems. Specifically, Frugal-GS introduces: (1) Locality-Diversity-Aware Image Reordering, which maximizes Gaussian reuse across views to cut the CPU-GPU communication costs, and (2) Attribute-wise Sparse Adam, which selectively applies sparse updates for opacity and spherical harmonics coefficients to reduce the CPU optimizer computations. Across six large-scale scenes, Frugal-GS achieves geometric mean speedups of 1.57$\times$ over CLM and 1.26$\times$ over GS-Scale while preserving rendering quality.</p>
+        <p>We study how temporal information is represented and flows through Video-MLLMs to explain their poor fine-grained temporal reasoning. Interpretability-based linear probing reveals that, across MLLMs, intermediate visual-encoder layers are temporally rich, but this signal dilutes toward the final layers. Motivated by this, we introduce TEMPURA, a lightweight framework that routes intermediate visual representations to the language decoder through relay tokens, leaving the native visual pathway intact. We explore three routing designs within TEMPURA, each using as few as 1.1M parameters with all pretrained MLLM components frozen. Regardless of the router, TEMPURA improves average accuracy across eight temporal reasoning and video understanding benchmarks by up to 8.2 points on InternVideo2-Chat-8B, 5.1 points on VideoChat2-Mistral-7B, and 3.1 points on Qwen2.5-VL-7B. We further compare TEMPURA against competing approaches and demonstrate superior performance in both temporal reasoning and video understanding. Our findings show where and how MLLMs process temporal signal, and offer a computationally efficient way to resurface it for better performance.</p>
       </details>
       
       <div class="paper-links">
-        <a href="https://arxiv.org/abs/2612.06914" target="_blank" class="link-btn">📄 arXiv</a>
-        <a href="https://arxiv.org/pdf/2612.06914.pdf" target="_blank" class="link-btn">📥 PDF</a>
+        <a href="https://arxiv.org/abs/2612.11552" target="_blank" class="link-btn">📄 arXiv</a>
+        <a href="https://arxiv.org/pdf/2612.11552.pdf" target="_blank" class="link-btn">📥 PDF</a>
       </div>
     </article>
     
@@ -392,15 +392,15 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge">计算机视觉</span>
-          <span class="paper-id">2612.06901</span>
+          <span class="paper-id">2612.11546</span>
         </div>
         
       </div>
       <h3 class="paper-title">
-        <a href="https://arxiv.org/abs/2612.06901" target="_blank">Clutch: Reasoning by Consequence with Selective Chain-of-Thought for Driving VLAs</a>
+        <a href="https://arxiv.org/abs/2612.11546" target="_blank">Surface-Structured Deformation Graphs for Dynamic 3D Gaussian Splatting in Colonoscopy</a>
       </h3>
       
-      <p class="paper-authors">Jacob Yeung, Wenyuan Zhang, Nadine Chang, Michael J. Tarr, Deva Ramanan 等 (8 位作者)</p>
+      <p class="paper-authors">Van Bang Nguyen, Duc Manh Do, Xiem HoangVan, Thanh Nguyen Canh</p>
       
       <div class="paper-summary">
         
@@ -410,12 +410,12 @@
       
       <details class="paper-abstract">
         <summary>查看原文摘要</summary>
-        <p>Embodied agents must decide when explicit reasoning improves an action, and then carry out the action the reasoning states. Driving vision-language-action models (VLAs) write their reasoning as a chain of thought (CoT) before they output a trajectory, yet always using CoT yields small gains over never using it and can even degrade driving performance. Across six VLAs, we find that CoT improves driving performance when the car must act, such as passing a stopped car or taking a turn, and degrades it when the car should keep going in its lane. CoT degrades driving performance for two reasons: the CoT can be wrong, or the trajectory can fail to `listen' to a right CoT. We train a router, Clutch, that decides whether to execute the trajectory generated with CoT or the one generated without it, so that the car does not act on a wrong CoT. The trajectory fails to listen because its decoder learns to rely on the high-dimensional sensor input, which predicts the driver's action in most scenes. Counterfactual supervision removes this shortcut: we train the decoder on CoTs that state a different action, each paired with a trajectory that carries it out. Clutch outperforms always and never using CoT for every VLA in every evaluation and achieves over $7\times$ the gain of a prior router. With counterfactual supervision, CoT improves driving performance over $4\times$ more when the car must act, and Clutch achieves its largest closed-loop gain. These findings echo a lesson from human cognition: the value of reasoning depends on both its influence on action and the judgment to use it selectively.</p>
+        <p>Dynamic three-dimensional (3D) reconstruction from colonoscopy video can support mucosal coverage assessment, retrospective review, and navigation. This is difficult because the wall deforms and folds within a narrow lumen. Existing dynamic 3D Gaussian Splatting methods predict deformation per Gaussian and regularize it over Euclidean neighborhoods, which is costly and couples opposite walls. We present ColonGraph, a dynamic Gaussian Splatting method that shares tissue motion along the colon surface through a sparse deformation graph. It links Gaussians by surface orientation and shared node support and lifts these links to a geodesic control-node graph. A shared network predicts motion at these nodes, message passing coordinates them, and learned blending transfers it to the Gaussians. Adaptive local nodes and bounded residuals recover fine deformation, and a time-conditioned appearance branch absorbs moving-light color changes. On DynamicColon, C3VDv2, and EndoMapper, ColonGraph achieved the highest peak signal-to-noise ratio and structural similarity and reduced the DynamicColon Chamfer distance by 76\% relative to ColonSplat, the strongest baseline. It also trained in less than half the time of ColonSplat, rendered at 72 frames per second on average, and used 1.76~GiB of peak training memory. These results show that sharing motion through a sparse surface-aware graph can improve rendering and geometric accuracy without the cost of per-Gaussian deformation fields. The code and video are available at https://github.com/pairs-lab/colonGS</p>
       </details>
       
       <div class="paper-links">
-        <a href="https://arxiv.org/abs/2612.06901" target="_blank" class="link-btn">📄 arXiv</a>
-        <a href="https://arxiv.org/pdf/2612.06901.pdf" target="_blank" class="link-btn">📥 PDF</a>
+        <a href="https://arxiv.org/abs/2612.11546" target="_blank" class="link-btn">📄 arXiv</a>
+        <a href="https://arxiv.org/pdf/2612.11546.pdf" target="_blank" class="link-btn">📥 PDF</a>
       </div>
     </article>
     
@@ -424,15 +424,15 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge">计算机视觉</span>
-          <span class="paper-id">2612.06891</span>
+          <span class="paper-id">2612.11545</span>
         </div>
         
       </div>
       <h3 class="paper-title">
-        <a href="https://arxiv.org/abs/2612.06891" target="_blank">StructArt: Dense-to-Structural Representation and Learning for Physical Articulation Inference</a>
+        <a href="https://arxiv.org/abs/2612.11545" target="_blank">SpyCraft: Learning Image Retouching Agents through Asymmetric-Information Self-Play</a>
       </h3>
       
-      <p class="paper-authors">Haiyan Sun, Dan Wang, Xinrui Cui</p>
+      <p class="paper-authors">Yujiang Pu, Zhixin Shu, Jing Shi, Gang Wu, Qiucheng Wu 等 (7 位作者)</p>
       
       <div class="paper-summary">
         
@@ -442,12 +442,12 @@
       
       <details class="paper-abstract">
         <summary>查看原文摘要</summary>
-        <p>Articulated object reconstruction recovers part geometry and the kinematic structure governing motion from multi-view observations. Although 3D Gaussian Splatting reconstructs high-fidelity geometry, its independently optimized, nonuniform primitives lack stable cross-state identities, whereas an entire rigid part follows a single motion governed by only a few parameters. We present StructArt, a dense-to-structural framework for physical articulation inference from two-state multi-view RGB-D observations. StructArt decouples dense Gaussian reconstruction from compact structural motion reasoning: principal-structure matching establishes cross-state pseudo-correspondences, while competing rigid and translation-only hypotheses determine whether rotational freedom is physically necessary. Type-specific cues then initialize explicit joint models: a line-like low-motion support near the part-base boundary initializes the revolute axis point and direction, whereas consensus cross-state displacement initializes the prismatic translation direction and magnitude. These parameters are further refined through bidirectional Gaussian and rendering consistency with geometry fixed. Across four benchmarks, StructArt substantially improves movable-part geometry and articulation estimation in large-scale and multi-part settings, and achieves 98.95% joint-type prediction accuracy on Articulate-100.</p>
+        <p>Image retouching agents edit photographs through executable operations in professional software, yet improving their policies remains challenging without expert demonstrations or reference edits. Self-play offers a promising way for agents to improve through competition without such supervision, yet simply letting independently generated rollouts compete may leave their shared failure modes unresolved. We introduce SpyCraft, an asymmetric-information self-play framework built around multi-round editing trajectories. Multiple crafters independently edit the same image over multiple rounds, while a spy observes one crafter's actions and intermediate renders to generate a competing edit from the original image in a single round. A visual arbiter evaluates their final edits and provides relative feedback through role-dependent rewards: the spy aims to outperform the crafter it observes, while crafters compete against their peers and the spy. Both roles are jointly optimized within a shared policy, enabling co-evolution through competition. Experiments on two benchmarks demonstrate more faithful execution of fine-grained instructions and fewer insufficient edits compared with the baseline. Further analyses highlight the importance of trajectory-informed competition and show that these gains are achieved without substantially increasing editing rounds.</p>
       </details>
       
       <div class="paper-links">
-        <a href="https://arxiv.org/abs/2612.06891" target="_blank" class="link-btn">📄 arXiv</a>
-        <a href="https://arxiv.org/pdf/2612.06891.pdf" target="_blank" class="link-btn">📥 PDF</a>
+        <a href="https://arxiv.org/abs/2612.11545" target="_blank" class="link-btn">📄 arXiv</a>
+        <a href="https://arxiv.org/pdf/2612.11545.pdf" target="_blank" class="link-btn">📥 PDF</a>
       </div>
     </article>
     
@@ -456,15 +456,15 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge">计算机视觉</span>
-          <span class="paper-id">2612.06878</span>
+          <span class="paper-id">2612.11542</span>
         </div>
         
       </div>
       <h3 class="paper-title">
-        <a href="https://arxiv.org/abs/2612.06878" target="_blank">Learning Subject-Specific Adaptation for Emotion Understanding</a>
+        <a href="https://arxiv.org/abs/2612.11542" target="_blank">Learning from Relative Difficulty: Reducing the Sample-Noise Confound in Diffusion Models</a>
       </h3>
       
-      <p class="paper-authors">Shao-Yu Chang, Jingyi Xu, Hieu Le, Dimitris Samaras</p>
+      <p class="paper-authors">Aryan Das, Surjo Dey, Koushik Biswas, Shubham Kumar Nigam, Arnab Bhattacharya 等 (6 位作者)</p>
       
       <div class="paper-summary">
         
@@ -474,12 +474,12 @@
       
       <details class="paper-abstract">
         <summary>查看原文摘要</summary>
-        <p>People express emotions differently. Psychological studies highlight systematic individual differences in facial expression and affective dynamics, yet most existing emotion recognition models apply shared prediction rules across individuals. Inspired by these findings, we propose a personalization framework that learns subject-specific behavioral profiles conditioned on a small support set of unlabeled videos. A lightweight hypernetwork generates low-rank parameters that define subject-specific transformations of the query facial-behavior representations, producing personalized corrections to a frozen population-level predictor. We further tailor calibration to different prediction spaces: for continuous affect, we adjust the local affective level while preserving temporal variations; for categorical emotion, we recalibrate the relative evidence among emotion classes. Experiments across multiple datasets and backbone models demonstrate improved emotion recognition and meaningful subject-specific adaption.</p>
+        <p>Diffusion and flow matching models are trained using an absolute objective, where each sample's prediction is compared with its own regression target and the batch loss is the average of these errors. However, this objective does not capture how difficult one sample is relative to another. In diffusion training, the error also depends on the sampled noise level, so a high loss may reflect a challenging noise condition rather than a difficult sample. We find that, under matched noise conditions, relative differences in prompt or sample difficulty provide a clearer and more fine-grained training signal. Motivated by this observation, we introduce Relative Pairwise Bradley-Terry (RPBT), which adds a relative pairwise loss to the standard objective. We randomly pair samples within each minibatch, assigning both samples the same timestep but independent noise. For each pair, we compute the difference between their flow matching errors and normalize it by their average. The lower-error sample serves as a detached reference, while a Bradley-Terry-inspired logistic comparison emphasizes pairs with similar errors and gradually saturates as their gap grows, preventing large differences from dominating training. A single mixing coefficient balances the absolute and relative terms. Since RPBT operates directly on per-sample scalar losses, it can be applied to different prediction targets, architectures, and timestep-weighting schemes without changing the model or training pipeline. The proposed method adds only O(n) overhead and requires no additional forward passes. Experiments across 3 models and 5 datasets show that RPBT consistently improves FID, CLIP score and LPIPS over standard absolute-loss training.</p>
       </details>
       
       <div class="paper-links">
-        <a href="https://arxiv.org/abs/2612.06878" target="_blank" class="link-btn">📄 arXiv</a>
-        <a href="https://arxiv.org/pdf/2612.06878.pdf" target="_blank" class="link-btn">📥 PDF</a>
+        <a href="https://arxiv.org/abs/2612.11542" target="_blank" class="link-btn">📄 arXiv</a>
+        <a href="https://arxiv.org/pdf/2612.11542.pdf" target="_blank" class="link-btn">📥 PDF</a>
       </div>
     </article>
     
@@ -488,18 +488,18 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge hn-badge">HN</span>
-          <span class="paper-id">▲ 53 &nbsp;💬 15</span>
+          <span class="paper-id">▲ 218 &nbsp;💬 100</span>
         </div>
         <span class="score-badge">推荐度 0/100</span>
       </div>
       <h3 class="paper-title">
-        <a href="https://news.ycombinator.com/item?id=50790089" target="_blank">Anonymous Lean proof of resolution of singularities</a>
+        <a href="https://news.ycombinator.com/item?id=50803268" target="_blank">Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'</a>
       </h3>
-      <p class="paper-authors">by fireflysentinel</p>
+      <p class="paper-authors">by wglb</p>
       
       <div class="paper-links">
-        <a href="https://news.ycombinator.com/item?id=50790089" target="_blank" class="link-btn">💬 HN 讨论</a>
-        <a href="https://www.math.ias.edu/~bhatt/resolutions/index.html" target="_blank" class="link-btn">🔗 原文</a>
+        <a href="https://news.ycombinator.com/item?id=50803268" target="_blank" class="link-btn">💬 HN 讨论</a>
+        <a href="https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/" target="_blank" class="link-btn">🔗 原文</a>
       </div>
     </article>
     
@@ -507,18 +507,18 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge hn-badge">HN</span>
-          <span class="paper-id">▲ 810 &nbsp;💬 295</span>
+          <span class="paper-id">▲ 562 &nbsp;💬 129</span>
         </div>
         <span class="score-badge">推荐度 0/100</span>
       </div>
       <h3 class="paper-title">
-        <a href="https://news.ycombinator.com/item?id=50784883" target="_blank">Making open-source models reliable research assistants for mathematicians</a>
+        <a href="https://news.ycombinator.com/item?id=50800677" target="_blank">Unprivileged users can hijack TCP ports on Linux kernels since 4.11</a>
       </h3>
-      <p class="paper-authors">by iamjs</p>
+      <p class="paper-authors">by acossta</p>
       
       <div class="paper-links">
-        <a href="https://news.ycombinator.com/item?id=50784883" target="_blank" class="link-btn">💬 HN 讨论</a>
-        <a href="https://hy.tencent.ai/research/hymath?langVersion=en" target="_blank" class="link-btn">🔗 原文</a>
+        <a href="https://news.ycombinator.com/item?id=50800677" target="_blank" class="link-btn">💬 HN 讨论</a>
+        <a href="https://www.openwall.com/lists/oss-security/2026/12/07/3" target="_blank" class="link-btn">🔗 原文</a>
       </div>
     </article>
     
@@ -526,18 +526,18 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge hn-badge">HN</span>
-          <span class="paper-id">▲ 118 &nbsp;💬 33</span>
+          <span class="paper-id">▲ 889 &nbsp;💬 99</span>
         </div>
         <span class="score-badge">推荐度 0/100</span>
       </div>
       <h3 class="paper-title">
-        <a href="https://news.ycombinator.com/item?id=50788025" target="_blank">Open source firmware for MediaTek MT7601U USB WiFi cards</a>
+        <a href="https://news.ycombinator.com/item?id=50798828" target="_blank">Thank You HN: Six Years of Mathematics</a>
       </h3>
-      <p class="paper-authors">by mateusz6768</p>
+      <p class="paper-authors">by susam</p>
       
       <div class="paper-links">
-        <a href="https://news.ycombinator.com/item?id=50788025" target="_blank" class="link-btn">💬 HN 讨论</a>
-        <a href="https://github.com/matu6968/open-mt7601u-fw" target="_blank" class="link-btn">🔗 原文</a>
+        <a href="https://news.ycombinator.com/item?id=50798828" target="_blank" class="link-btn">💬 HN 讨论</a>
+        
       </div>
     </article>
     
@@ -545,18 +545,18 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge hn-badge">HN</span>
-          <span class="paper-id">▲ 447 &nbsp;💬 75</span>
+          <span class="paper-id">▲ 155 &nbsp;💬 22</span>
         </div>
         <span class="score-badge">推荐度 0/100</span>
       </div>
       <h3 class="paper-title">
-        <a href="https://news.ycombinator.com/item?id=50785014" target="_blank">Cracking the cryptogram in a Zürich law firm's window</a>
+        <a href="https://news.ycombinator.com/item?id=50803168" target="_blank">Finding a zero-day RCE in Zoom's custom video codec</a>
       </h3>
-      <p class="paper-authors">by thetrustworthy</p>
+      <p class="paper-authors">by mtlynch</p>
       
       <div class="paper-links">
-        <a href="https://news.ycombinator.com/item?id=50785014" target="_blank" class="link-btn">💬 HN 讨论</a>
-        <a href="https://www.dogatekin.com/blog/zurich-cryptogram/" target="_blank" class="link-btn">🔗 原文</a>
+        <a href="https://news.ycombinator.com/item?id=50803168" target="_blank" class="link-btn">💬 HN 讨论</a>
+        <a href="https://mrbruh.com/zoom/" target="_blank" class="link-btn">🔗 原文</a>
       </div>
     </article>
     
@@ -564,18 +564,18 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge hn-badge">HN</span>
-          <span class="paper-id">▲ 182 &nbsp;💬 156</span>
+          <span class="paper-id">▲ 594 &nbsp;💬 515</span>
         </div>
         <span class="score-badge">推荐度 0/100</span>
       </div>
       <h3 class="paper-title">
-        <a href="https://news.ycombinator.com/item?id=50787397" target="_blank">NSA weighing restrictions on AI-powered cryptography work</a>
+        <a href="https://news.ycombinator.com/item?id=50797973" target="_blank">Ask HN: Is learning a waste of time?</a>
       </h3>
-      <p class="paper-authors">by m-hodges</p>
+      <p class="paper-authors">by dylanhouli</p>
       
       <div class="paper-links">
-        <a href="https://news.ycombinator.com/item?id=50787397" target="_blank" class="link-btn">💬 HN 讨论</a>
-        <a href="https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/" target="_blank" class="link-btn">🔗 原文</a>
+        <a href="https://news.ycombinator.com/item?id=50797973" target="_blank" class="link-btn">💬 HN 讨论</a>
+        
       </div>
     </article>
     
@@ -583,18 +583,18 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge hn-badge">HN</span>
-          <span class="paper-id">▲ 353 &nbsp;💬 228</span>
+          <span class="paper-id">▲ 90 &nbsp;💬 11</span>
         </div>
         <span class="score-badge">推荐度 0/100</span>
       </div>
       <h3 class="paper-title">
-        <a href="https://news.ycombinator.com/item?id=50716851" target="_blank">I randomly started caring about coconut water</a>
+        <a href="https://news.ycombinator.com/item?id=50803387" target="_blank">Neural Deformable Optimizer: a learned iterative solver for cloth simulation</a>
       </h3>
-      <p class="paper-authors">by mcbobgorge</p>
+      <p class="paper-authors">by lnyan</p>
       
       <div class="paper-links">
-        <a href="https://news.ycombinator.com/item?id=50716851" target="_blank" class="link-btn">💬 HN 讨论</a>
-        <a href="https://natewooding.com/blog/how-i-randomly-started-caring-about-coconut-water.html" target="_blank" class="link-btn">🔗 原文</a>
+        <a href="https://news.ycombinator.com/item?id=50803387" target="_blank" class="link-btn">💬 HN 讨论</a>
+        <a href="https://zhoujingyu.com/nedo/" target="_blank" class="link-btn">🔗 原文</a>
       </div>
     </article>
     
@@ -602,18 +602,18 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge hn-badge">HN</span>
-          <span class="paper-id">▲ 83 &nbsp;💬 8</span>
+          <span class="paper-id">▲ 240 &nbsp;💬 76</span>
         </div>
         <span class="score-badge">推荐度 0/100</span>
       </div>
       <h3 class="paper-title">
-        <a href="https://news.ycombinator.com/item?id=50788058" target="_blank">Show HN: German Enigma Machine Walkthrough</a>
+        <a href="https://news.ycombinator.com/item?id=50800830" target="_blank">21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets</a>
       </h3>
-      <p class="paper-authors">by stingrae</p>
+      <p class="paper-authors">by talboren</p>
       
       <div class="paper-links">
-        <a href="https://news.ycombinator.com/item?id=50788058" target="_blank" class="link-btn">💬 HN 讨论</a>
-        <a href="https://raemond.com/enigma/" target="_blank" class="link-btn">🔗 原文</a>
+        <a href="https://news.ycombinator.com/item?id=50800830" target="_blank" class="link-btn">💬 HN 讨论</a>
+        <a href="https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/" target="_blank" class="link-btn">🔗 原文</a>
       </div>
     </article>
     
@@ -621,18 +621,18 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge hn-badge">HN</span>
-          <span class="paper-id">▲ 785 &nbsp;💬 285</span>
+          <span class="paper-id">▲ 303 &nbsp;💬 272</span>
         </div>
         <span class="score-badge">推荐度 0/100</span>
       </div>
       <h3 class="paper-title">
-        <a href="https://news.ycombinator.com/item?id=50783703" target="_blank">LLM UI smells and how to avoid them</a>
+        <a href="https://news.ycombinator.com/item?id=50796504" target="_blank">Ask HN: Is AI "Skill" Irrelevant?</a>
       </h3>
-      <p class="paper-authors">by supermatt</p>
+      <p class="paper-authors">by nonethewiser</p>
       
       <div class="paper-links">
-        <a href="https://news.ycombinator.com/item?id=50783703" target="_blank" class="link-btn">💬 HN 讨论</a>
-        <a href="https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb" target="_blank" class="link-btn">🔗 原文</a>
+        <a href="https://news.ycombinator.com/item?id=50796504" target="_blank" class="link-btn">💬 HN 讨论</a>
+        
       </div>
     </article>
     
@@ -641,7 +641,7 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge gh-badge">Python</span>
-          <span class="paper-id">⭐ 81,718 &nbsp;+476 today</span>
+          <span class="paper-id">⭐ 82,262 &nbsp;+483 today</span>
         </div>
         <span class="score-badge">推荐度 90/100</span>
       </div>
@@ -687,8 +687,42 @@
     <article class="paper-card gh-card" style="border-left: 3px solid var(--gh-color);">
       <div class="paper-header">
         <div class="left-header">
+          <span class="category-badge gh-badge">Rust</span>
+          <span class="paper-id">⭐ 12,184 &nbsp;+1026 today</span>
+        </div>
+        <span class="score-badge">推荐度 85/100</span>
+      </div>
+      <h3 class="paper-title">
+        <a href="https://github.com/magnitudedev/magnitude" target="_blank">magnitudedev/magnitude</a>
+      </h3>
+      <p class="paper-authors">Star
+
+
+  
+
+  
+    
+    
+
+
+      
+        magnitudedev /
+
+      magnitude  
+
+    
+      Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.</p>
+      
+      <div class="paper-links">
+        <a href="https://github.com/magnitudedev/magnitude" target="_blank" class="link-btn">⭐ GitHub</a>
+      </div>
+    </article>
+    
+    <article class="paper-card gh-card" style="border-left: 3px solid var(--gh-color);">
+      <div class="paper-header">
+        <div class="left-header">
           <span class="category-badge gh-badge">Python</span>
-          <span class="paper-id">⭐ 24,792 &nbsp;+306 today</span>
+          <span class="paper-id">⭐ 25,072 &nbsp;+305 today</span>
         </div>
         <span class="score-badge">推荐度 85/100</span>
       </div>
@@ -721,8 +755,42 @@
     <article class="paper-card gh-card" style="border-left: 3px solid var(--gh-color);">
       <div class="paper-header">
         <div class="left-header">
+          <span class="category-badge gh-badge">JavaScript</span>
+          <span class="paper-id">⭐ 105,865 &nbsp;+712 today</span>
+        </div>
+        <span class="score-badge">推荐度 60/100</span>
+      </div>
+      <h3 class="paper-title">
+        <a href="https://github.com/tt-a1i/archify" target="_blank">tt-a1i/archify</a>
+      </h3>
+      <p class="paper-authors">Star
+
+
+  
+
+  
+    
+    
+
+
+      
+        tt-a1i /
+
+      archify  
+
+    
+      Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.</p>
+      
+      <div class="paper-links">
+        <a href="https://github.com/tt-a1i/archify" target="_blank" class="link-btn">⭐ GitHub</a>
+      </div>
+    </article>
+    
+    <article class="paper-card gh-card" style="border-left: 3px solid var(--gh-color);">
+      <div class="paper-header">
+        <div class="left-header">
           <span class="category-badge gh-badge">TypeScript</span>
-          <span class="paper-id">⭐ 61,398 &nbsp;+405 today</span>
+          <span class="paper-id">⭐ 61,904 &nbsp;+432 today</span>
         </div>
         <span class="score-badge">推荐度 50/100</span>
       </div>
@@ -755,8 +823,42 @@
     <article class="paper-card gh-card" style="border-left: 3px solid var(--gh-color);">
       <div class="paper-header">
         <div class="left-header">
+          <span class="category-badge gh-badge">Python</span>
+          <span class="paper-id">⭐ 9,316 &nbsp;+1293 today</span>
+        </div>
+        <span class="score-badge">推荐度 0/100</span>
+      </div>
+      <h3 class="paper-title">
+        <a href="https://github.com/RinDig/icm-architect" target="_blank">RinDig/icm-architect</a>
+      </h3>
+      <p class="paper-authors">Star
+
+
+  
+
+  
+    
+    
+
+
+      
+        RinDig /
+
+      icm-architect  
+
+    
+      Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one</p>
+      
+      <div class="paper-links">
+        <a href="https://github.com/RinDig/icm-architect" target="_blank" class="link-btn">⭐ GitHub</a>
+      </div>
+    </article>
+    
+    <article class="paper-card gh-card" style="border-left: 3px solid var(--gh-color);">
+      <div class="paper-header">
+        <div class="left-header">
           <span class="category-badge gh-badge">C++</span>
-          <span class="paper-id">⭐ 54,264 &nbsp;+1170 today</span>
+          <span class="paper-id">⭐ 56,851 &nbsp;+2852 today</span>
         </div>
         <span class="score-badge">推荐度 0/100</span>
       </div>
@@ -803,7 +905,7 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge gh-badge">C++</span>
-          <span class="paper-id">⭐ 91,760 &nbsp;+276 today</span>
+          <span class="paper-id">⭐ 92,146 &nbsp;+573 today</span>
         </div>
         <span class="score-badge">推荐度 0/100</span>
       </div>
@@ -830,118 +932,6 @@
       
       <div class="paper-links">
         <a href="https://github.com/bitcoin/bitcoin" target="_blank" class="link-btn">⭐ GitHub</a>
-      </div>
-    </article>
-    
-    <article class="paper-card gh-card" style="border-left: 3px solid var(--gh-color);">
-      <div class="paper-header">
-        <div class="left-header">
-          <span class="category-badge gh-badge">Python</span>
-          <span class="paper-id">⭐ 21,468 &nbsp;+427 today</span>
-        </div>
-        <span class="score-badge">推荐度 0/100</span>
-      </div>
-      <h3 class="paper-title">
-        <a href="https://github.com/andrewyng/openworker" target="_blank">andrewyng/openworker</a>
-      </h3>
-      
-      
-      <div class="paper-links">
-        <a href="https://github.com/andrewyng/openworker" target="_blank" class="link-btn">⭐ GitHub</a>
-      </div>
-    </article>
-    
-    <article class="paper-card gh-card" style="border-left: 3px solid var(--gh-color);">
-      <div class="paper-header">
-        <div class="left-header">
-          <span class="category-badge gh-badge">C++</span>
-          <span class="paper-id">⭐ 3,496 &nbsp;+304 today</span>
-        </div>
-        <span class="score-badge">推荐度 0/100</span>
-      </div>
-      <h3 class="paper-title">
-        <a href="https://github.com/sponsors/jesdga95" target="_blank">sponsors/jesdga95</a>
-      </h3>
-      <p class="paper-authors">Sponsor
-    
-  
-
-
-
-      
-            
-    
-
-    
-
-        
-          Star
-
-
-  
-
-  
-    
-    
-
-
-      
-        jesdga95 /
-
-      basalt  
-
-    
-      Local inference engine optimized for NVIDIA Blackwell</p>
-      
-      <div class="paper-links">
-        <a href="https://github.com/sponsors/jesdga95" target="_blank" class="link-btn">⭐ GitHub</a>
-      </div>
-    </article>
-    
-    <article class="paper-card gh-card" style="border-left: 3px solid var(--gh-color);">
-      <div class="paper-header">
-        <div class="left-header">
-          <span class="category-badge gh-badge">TypeScript</span>
-          <span class="paper-id">⭐ 32,647 &nbsp;+702 today</span>
-        </div>
-        <span class="score-badge">推荐度 0/100</span>
-      </div>
-      <h3 class="paper-title">
-        <a href="https://github.com/sponsors/Infisical" target="_blank">sponsors/Infisical</a>
-      </h3>
-      <p class="paper-authors">Sponsor
-    
-  
-
-
-
-      
-            
-    
-
-    
-
-        
-          Star
-
-
-  
-
-  
-    
-    
-
-
-      
-        Infisical /
-
-      infisical  
-
-    
-      Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.</p>
-      
-      <div class="paper-links">
-        <a href="https://github.com/sponsors/Infisical" target="_blank" class="link-btn">⭐ GitHub</a>
       </div>
     </article>
     
