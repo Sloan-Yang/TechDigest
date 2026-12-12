@@ -313,7 +313,7 @@
     </header>
 
     <div class="page-hero">
-        <div class="page-date">📅 2026-12-11</div>
+        <div class="page-date">📅 2026-12-12</div>
         <h2>每日精选 · arXiv · Hacker News · GitHub Trending</h2>
         <p class="page-stats">
             计算机视觉: 5
@@ -328,15 +328,15 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge">计算机视觉</span>
-          <span class="paper-id">2612.17347</span>
+          <span class="paper-id">2612.17343</span>
         </div>
         
       </div>
       <h3 class="paper-title">
-        <a href="https://arxiv.org/abs/2612.17347" target="_blank">MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search</a>
+        <a href="https://arxiv.org/abs/2612.17343" target="_blank">SoundingBoxes: What, When, and Where Sounds Occur in Videos</a>
       </h3>
       
-      <p class="paper-authors">Kartik Narayan, Tian Cao, Zhen Yang, Peng Zhou, Vishal M. Patel 等 (8 位作者)</p>
+      <p class="paper-authors">Mengyu Yang, Oriol Nieto, Johannes Imort, Anqi Yang, Zhiwen Cao 等 (10 位作者)</p>
       
       <div class="paper-summary">
         
@@ -346,12 +346,12 @@
       
       <details class="paper-abstract">
         <summary>查看原文摘要</summary>
-        <p>Multimodal large language models (MLLMs) are now capable of leveraging external search tools for visual question answering. However, existing multimodal deep research systems still exhibit shallow multimodal reasoning. Current benchmarks typically rely on a single image, after which retrieval and reasoning proceed largely in the textual domain. Likewise, most data generation pipelines remain text-centric, using images primarily as retrieval cues rather than integral components of reasoning. This setup fails to capture challenges such as cross-image evidence aggregation, visual disambiguation, and reasoning over distributed visual context. To quantify these limitations, we introduce MI-MMSearch, a benchmark of 339 questions spanning 1-image, 2-image, and 3-image settings. Our tasks require joint reasoning over interconnected visual and textual evidence distributed across multiple images and external knowledge sources, preventing reliance on single-image or text-only shortcuts. The evaluations of state-of-the-art multimodal search agents on our benchmark reveals significant performance degradation as image cardinality increases, exposing failures in cross-image grounding, planning, and multimodal tool use. These findings highlight the need for deeper integration of visual evidence in future MLLM-based research agents.</p>
+        <p>Understanding the sounds in a video requires knowing what each sound is, when it occurs, and where it is coming from. Existing works address these questions through separate tasks, such as sound source localization, diarization, sound event detection, and captioning, leading to specialized models and disconnected outputs. We instead unify these into one task called dense audio-visual grounding and train a single model, SoundingBoxes, that jointly captions, timestamps, transcribes, and localizes every sound event. To train our model, we develop an annotation pipeline that cascades specialized and reasoning models to generate labels at scale. On a new benchmark that evaluates all three jointly, SoundingBoxes nearly doubles the accuracy of Gemini 3.1 Pro. It also achieves the state of the art on sound source localization and speaker attribution, while remaining competitive on timestamping and captioning.</p>
       </details>
       
       <div class="paper-links">
-        <a href="https://arxiv.org/abs/2612.17347" target="_blank" class="link-btn">📄 arXiv</a>
-        <a href="https://arxiv.org/pdf/2612.17347.pdf" target="_blank" class="link-btn">📥 PDF</a>
+        <a href="https://arxiv.org/abs/2612.17343" target="_blank" class="link-btn">📄 arXiv</a>
+        <a href="https://arxiv.org/pdf/2612.17343.pdf" target="_blank" class="link-btn">📥 PDF</a>
       </div>
     </article>
     
@@ -360,15 +360,15 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge">计算机视觉</span>
-          <span class="paper-id">2612.17346</span>
+          <span class="paper-id">2612.17336</span>
         </div>
         
       </div>
       <h3 class="paper-title">
-        <a href="https://arxiv.org/abs/2612.17346" target="_blank">Code as Pixels: Language Model Programs for Better Image Diffusion</a>
+        <a href="https://arxiv.org/abs/2612.17336" target="_blank">Agentic Video Motion Editing with Point Tracks</a>
       </h3>
       
-      <p class="paper-authors">Hongyang Du, Yunfei Xie, Cheng Wan, Xiaoyan Cong, Shihang Gui 等 (10 位作者)</p>
+      <p class="paper-authors">Cheng-De Fan, Mian-Heng Shan, Ming-Lun Lee, Kun-Ru Wu, Yu-Chee Tseng 等 (8 位作者)</p>
       
       <div class="paper-summary">
         
@@ -378,12 +378,12 @@
       
       <details class="paper-abstract">
         <summary>查看原文摘要</summary>
-        <p>Traditional computer graphics separates building a scene's layout and geometry from rendering it into pixels. By contrast, diffusion and flow-matching models dominate image generation and editing, yet struggle with text, layout, and structure. Natural language prompts cannot specify exact glyphs, counts, or spatial coordinates. Prior work steers generation in latent space via inversion, velocity editing, or attention manipulation, yet entangled latent representations remain hard to control. We argue that precise control belongs instead in explicit pixel space, and introduce Code as Pixels, a training-free framework that guides image diffusion with language model programs. At an intermediate step, we decode the one-step clean latent estimate for a coding agent to inspect and edit pixels, then re-encode and denoise only the modified region. In single-round text-to-image generation, Code as Pixels sets open-source state of the art on six of seven benchmarks, surpassing Qwen-Image and Nano-Banana-Pro overall. Within three refinement rounds, it enables frozen text-to-image models to perform single-turn and drift-free multi-turn editing without fine-tuning, surpassing Nano-Banana-2 and GPT-Image-2. Scaling test-time compute further lifts frozen MiniMax-H3-Image past proprietary Nano-Banana-3. Code as Pixels thus pairs deterministic code for precise control with diffusion for realistic generation and editing.</p>
+        <p>Many video edits change what happens rather than how things look: a pass should reach another player, or a ball should knock down all ten pins. Such motion edits must change the actions and the events they cause while keeping the rest of the video intact. Yet existing instruction-based editors and video generation models struggle with these tasks. We present an agentic framework for text-driven video motion editing. First, a coding agent measures the motion of the source video as point tracks with vision tools and writes code that turns these source tracks into target tracks for the prompt. We then use a track-conditioned video-to-video model to generate the edited video. The target tracks specify where each tracked point moves, so the model follows the edit instead of inferring it from text. The unchanged tracks preserve the rest of the scene. Finally, a fresh session of the agent reviews the result and, if the user approves, revises the tracks. Experiments on edits to actions, interactions, and physical events show that our method improves edit accuracy and preservation compared with open video editors and commercial video generation models. Project page: https://agentic-video-motion-editing.github.io/</p>
       </details>
       
       <div class="paper-links">
-        <a href="https://arxiv.org/abs/2612.17346" target="_blank" class="link-btn">📄 arXiv</a>
-        <a href="https://arxiv.org/pdf/2612.17346.pdf" target="_blank" class="link-btn">📥 PDF</a>
+        <a href="https://arxiv.org/abs/2612.17336" target="_blank" class="link-btn">📄 arXiv</a>
+        <a href="https://arxiv.org/pdf/2612.17336.pdf" target="_blank" class="link-btn">📥 PDF</a>
       </div>
     </article>
     
@@ -392,15 +392,15 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge">计算机视觉</span>
-          <span class="paper-id">2612.17345</span>
+          <span class="paper-id">2612.17335</span>
         </div>
         
       </div>
       <h3 class="paper-title">
-        <a href="https://arxiv.org/abs/2612.17345" target="_blank">VITRO: Extracting Objects Sealed in Refractive Containers with Gaussian Ray Tracing</a>
+        <a href="https://arxiv.org/abs/2612.17335" target="_blank">Feed-Forward Long Sequence Streaming 3D Gaussian Splatting with Token Memory Retrieval</a>
       </h3>
       
-      <p class="paper-authors">Li-Zhong Szu-Tu, Ting-Lin Wu, Chia-Jui Chang, He Syu, Yi-Ruei Liu 等 (7 位作者)</p>
+      <p class="paper-authors">Honggyu An, Mungyeom Kim, Minkyeong Jeon, Jisang Han, Jaewoo Jung 等 (11 位作者)</p>
       
       <div class="paper-summary">
         
@@ -410,12 +410,12 @@
       
       <details class="paper-abstract">
         <summary>查看原文摘要</summary>
-        <p>Museum specimens sealed in jars of preserving fluid or embedded in resin can only be photographed through their containers, where straight-ray methods bake the refraction into the object. Implicit methods trace refracted rays through a closed container but render at less than one frame per second, while fast Gaussian methods handle only one open water surface or thin glass that does not bend light. We present VITRO, a Gaussian ray tracing method that refracts each ray through a closed container and confines a medium to its interior. With the container, medium, and object kept separate, the object renders alone at 394 FPS, over 4,000x faster than implicit methods. In real captures, however, occluders and reflections leave some directions poorly observed, wrapping the extracted object in a semi-transparent haze that the medium hides until the container is removed. We suppress this haze by adapting two priors to refracted rays: a Refracted Visual Hull (RVH) that marks empty space during training, and a Referenced Iterative Dataset Update (Ref-IDU) that repairs object-only renders with a diffusion model guided by the distorted photographs. On seven objects captured in water-filled containers with pseudo ground truth, VITRO halves the Chamfer distance of the best implicit, Gaussian, or coding-agent baseline (1.96 vs. 3.86 mm). On real specimens, including three jars we imaged, adding RVH and Ref-IDU reduces haze magnitude by about two-thirds, particularly in novel views. Project page: https://sytwu.github.io/VITRO/</p>
+        <p>Streaming feed-forward 3D Gaussian Splatting (3DGS) processes a stream of input images, enabling scalable reconstruction of long sequences and scene updates as new observations arrive. However, existing methods predict pixel-aligned Gaussians and therefore generate redundant Gaussians in overlapping regions, which make the representation heavy and expensive, accumulate misalignment across chunks, and interfere with one another, corrupting the renderings of other chunks. In this paper, we present ReMemSplat (Retrieval from Token Memory for Gaussian Splatting), which extends query-based feed-forward 3DGS with two memories from which each chunk retrieves information of previous chunks, by rendering and by token selection. Since reconstructed regions need not be generated again, ReMemSplat retrieves previous Gaussians from a 3D Gaussian spatial memory by rendering them into the current views, and initializes queries only in newly observed or poorly reconstructed regions. To better recover these regions, the decoder retrieves relevant tokens from a token memory retrieval. A streaming token refiner further retrieves the existing tokens affected by the current chunk and refines them with the new ones, preventing each chunk from degrading the renderings of the others. Across five datasets, ReMemSplat outperforms offline and streaming baselines, scales to sequence lengths at which offline methods run out of memory, and supports continual scene updates.</p>
       </details>
       
       <div class="paper-links">
-        <a href="https://arxiv.org/abs/2612.17345" target="_blank" class="link-btn">📄 arXiv</a>
-        <a href="https://arxiv.org/pdf/2612.17345.pdf" target="_blank" class="link-btn">📥 PDF</a>
+        <a href="https://arxiv.org/abs/2612.17335" target="_blank" class="link-btn">📄 arXiv</a>
+        <a href="https://arxiv.org/pdf/2612.17335.pdf" target="_blank" class="link-btn">📥 PDF</a>
       </div>
     </article>
     
@@ -424,15 +424,15 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge">计算机视觉</span>
-          <span class="paper-id">2612.17344</span>
+          <span class="paper-id">2612.17323</span>
         </div>
         
       </div>
       <h3 class="paper-title">
-        <a href="https://arxiv.org/abs/2612.17344" target="_blank">SoPhy: Physically Plausible Video Generation via Self-Distillation</a>
+        <a href="https://arxiv.org/abs/2612.17323" target="_blank">Thinking with Spatial Evidence: 3D-Grounded Evidence Learning for Video Spatial Understanding</a>
       </h3>
       
-      <p class="paper-authors">Md Haider Zama, David Romero, Salman Khan, Ivan Laptev, Fabio Pizzati</p>
+      <p class="paper-authors">Deheng Zhang, Letian Shi, Sayan Deb Sarkar, Runyi Yang, Yuqian Fu 等 (10 位作者)</p>
       
       <div class="paper-summary">
         
@@ -442,12 +442,12 @@
       
       <details class="paper-abstract">
         <summary>查看原文摘要</summary>
-        <p>Video diffusion models can synthesize visually realistic scenes but often struggle to generate physically plausible motion and interactions. Recent approaches address this limitation by transferring knowledge from separately pretrained video understanding models. We investigate whether useful physical guidance can instead be obtained from the generative model itself. Our approach builds on a simple observation: conditioning a video model on sparse keyframes improves the physical plausibility of the videos generated through interpolation. Motivated by this property, we introduce SoPhy, a method for improving physical plausibility with self-distillation. We first adapt a pretrained video diffusion model to keyframe interpolation and use it as a teacher for a student without the additional keyframe information. By aligning pairwise relations between their intermediate features, we transfer the physical plausibility benefits of interpolation to video generation. We update the teacher through an exponential moving average of the student to benefit from improved physical plausibility. Our experiments demonstrate improved physical plausibility over representation alignment baselines using large pretrained models.</p>
+        <p>Video spatial reasoning requires models to integrate visual information across frames to understand spatial relationships. Models trained with final-answer-only supervision can exploit biases in the training distribution without learning to identify the visual evidence that supports their predictions. This motivates explicit supervision of both what spatial evidence a model should extract and how it should reason from that evidence. We present Thinking with Spatial Evidence, a framework for learning task-driven 3D evidence grounding and spatial question answering by reasoning on the same geometric evidence. Our approach decomposes spatial question answering into two stages. First, the vision-language model (VLM) predicts task-driven object instances as frame-wise oriented 3D bounding boxes. Using estimated camera poses, these predictions are aligned and fused into a shared reference coordinate frame. Second, the VLM answers the question based on both the video and the predicted 3D evidence. We supervise evidence grounding and evidence-conditioned spatial reasoning with stage-specific objectives. For evidence grounding, we combine structured-output supervision with a multi-view reprojection objective that enforces geometric consistency across views. For question answering, we distill geometric computation rules into the answering VLM through chain-of-thought (CoT) supervision, and generate response from the video, question, and boxes. Compared with a direct-answer-only baseline, our model improves performance by 13.1 points on ReVSI. By directly supervising the 3D evidence underlying spatial answers, Thinking with Spatial Evidence teaches models not only to predict the correct answer, but also to identify and reason from the spatial evidence. Our code, checkpoints will be publicly available. Project page: https://insait-institute.github.io/EvidenceThinker/</p>
       </details>
       
       <div class="paper-links">
-        <a href="https://arxiv.org/abs/2612.17344" target="_blank" class="link-btn">📄 arXiv</a>
-        <a href="https://arxiv.org/pdf/2612.17344.pdf" target="_blank" class="link-btn">📥 PDF</a>
+        <a href="https://arxiv.org/abs/2612.17323" target="_blank" class="link-btn">📄 arXiv</a>
+        <a href="https://arxiv.org/pdf/2612.17323.pdf" target="_blank" class="link-btn">📥 PDF</a>
       </div>
     </article>
     
@@ -456,15 +456,15 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge">计算机视觉</span>
-          <span class="paper-id">2612.17342</span>
+          <span class="paper-id">2612.17316</span>
         </div>
         
       </div>
       <h3 class="paper-title">
-        <a href="https://arxiv.org/abs/2612.17342" target="_blank">MAGE: Metric Agentic Geometry Estimation using Accidental Rulers</a>
+        <a href="https://arxiv.org/abs/2612.17316" target="_blank">VOLT: 3D Medical Foundation Model for Volumetric Latent Tokenization</a>
       </h3>
       
-      <p class="paper-authors">Guangzhao He, Linyi Jin, Pratul P. Srinivasan, Hadar Averbuch-Elor, Wei-Chiu Ma 等 (11 位作者)</p>
+      <p class="paper-authors">Gayatri Deshmukh, Onkar Susladkar, Kiet A. Nguyen, Muntasir Wahed, Halil Ertugrul Aktas 等 (8 位作者)</p>
       
       <div class="paper-summary">
         
@@ -474,12 +474,12 @@
       
       <details class="paper-abstract">
         <summary>查看原文摘要</summary>
-        <p>Modern geometry estimation models can reliably recover relative scene geometry from an image or video, but often struggle to accurately estimate its metric scale. Learning to estimate scale accurately requires large amounts of real-world data, which are difficult to collect outside of controlled indoor environments or driving vehicles. As a result, current metric depth estimators rely heavily on synthetic datasets or narrow sensor domains, causing severe generalization errors when applied to arbitrary and unconstrained real-world inputs. In this work, we unlock vast quantities of in-the-wild supervision by leveraging accidental rulers - objects present in images and videos, whose physical dimensions are known or can be found on the Internet. To utilize these cues, we introduce an agentic pipeline that automatically identifies these rulers, retrieves their physical size distributions, and uses them as scale references to convert relative geometry into accurate metric depth. Using this pipeline, we curate a diverse metric depth dataset of 100K frames derived from 2.3 million video clips, and use it to train a monocular metric depth model. Our model outperforms existing state-of-the-art baselines, reducing average absolute relative error by 24.2% on standard metric depth benchmarks across a varied collection of indoor and outdoor datasets, demonstrating that our agentic data curation pipeline offers a highly effective approach to obtaining scalable 3D vision training data grounded in real-world metric scale.</p>
+        <p>Medical foundation model (FM) development faces a critical trade-off between semantically aligned multimodal models constrained by paired data and scalable scan-only models with weaker clinical grounding, compounded by volumetric anisotropy and the scarcity of paired scan-text data. To bridge this gap, we introduce VOLT, a 3D medical FM for high-fidelity volumetric tokenization trained through a two-stage report-free pretraining strategy. Stage-1 learns robust through-plane priors through Depth Shuffle reconstruction and discretizes latents into compact codewords using the proposed Additive Binary Spherical Quantization (ABSQ) module. Stage-2 aligns these representations with clinical semantics through patch-consistency matching and distillation from a frozen vision-language teacher pretrained on scan-text pairs, without requiring paired reports for VOLT's own training scans. VOLT yields semantically structured representations that transfer effectively across segmentation, classification, visual question answering (VQA), report generation, and synthetic data generation. Compared with MedVAE, VOLT improves volumetric reconstruction PSNR by 4.19 dB. Under matched downstream protocols with frozen visual encoders, VOLT improves BTCV Dice by 6.30 points, reduces HD95 by 2.47, increases closed-ended VQA accuracy by 1.47 percentage points, and improves report-generation BLEU by 1.65 points.</p>
       </details>
       
       <div class="paper-links">
-        <a href="https://arxiv.org/abs/2612.17342" target="_blank" class="link-btn">📄 arXiv</a>
-        <a href="https://arxiv.org/pdf/2612.17342.pdf" target="_blank" class="link-btn">📥 PDF</a>
+        <a href="https://arxiv.org/abs/2612.17316" target="_blank" class="link-btn">📄 arXiv</a>
+        <a href="https://arxiv.org/pdf/2612.17316.pdf" target="_blank" class="link-btn">📥 PDF</a>
       </div>
     </article>
     
@@ -488,18 +488,18 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge hn-badge">HN</span>
-          <span class="paper-id">▲ 71 &nbsp;💬 27</span>
+          <span class="paper-id">▲ 1502 &nbsp;💬 812</span>
         </div>
         <span class="score-badge">推荐度 0/100</span>
       </div>
       <h3 class="paper-title">
-        <a href="https://news.ycombinator.com/item?id=50850750" target="_blank">Don McLean, Singer-Songwriter of "American Pie" and "Vincent," Dies at 81</a>
+        <a href="https://news.ycombinator.com/item?id=50857431" target="_blank">GPT-6.3 Astra</a>
       </h3>
-      <p class="paper-authors">by Bluestein</p>
+      <p class="paper-authors">by sfkgtbor</p>
       
       <div class="paper-links">
-        <a href="https://news.ycombinator.com/item?id=50850750" target="_blank" class="link-btn">💬 HN 讨论</a>
-        <a href="https://donmclean.com/don-mclean-singer-songwriter-of-american-pie-and-vincent-dies-at-81/" target="_blank" class="link-btn">🔗 原文</a>
+        <a href="https://news.ycombinator.com/item?id=50857431" target="_blank" class="link-btn">💬 HN 讨论</a>
+        <a href="https://openai.com/index/introducing-gpt-6-3-astra/" target="_blank" class="link-btn">🔗 原文</a>
       </div>
     </article>
     
@@ -507,18 +507,18 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge hn-badge">HN</span>
-          <span class="paper-id">▲ 524 &nbsp;💬 111</span>
+          <span class="paper-id">▲ 173 &nbsp;💬 50</span>
         </div>
         <span class="score-badge">推荐度 0/100</span>
       </div>
       <h3 class="paper-title">
-        <a href="https://news.ycombinator.com/item?id=50848787" target="_blank">Is your son an open source AI hacker?</a>
+        <a href="https://news.ycombinator.com/item?id=50863065" target="_blank">Search smuggling: AI rigs its research to prove its point</a>
       </h3>
-      <p class="paper-authors">by lxe</p>
+      <p class="paper-authors">by LatentFox</p>
       
       <div class="paper-links">
-        <a href="https://news.ycombinator.com/item?id=50848787" target="_blank" class="link-btn">💬 HN 讨论</a>
-        <a href="https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html" target="_blank" class="link-btn">🔗 原文</a>
+        <a href="https://news.ycombinator.com/item?id=50863065" target="_blank" class="link-btn">💬 HN 讨论</a>
+        <a href="https://www.danshapiro.com/blog/2026/12/search-smuggling/" target="_blank" class="link-btn">🔗 原文</a>
       </div>
     </article>
     
@@ -526,18 +526,18 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge hn-badge">HN</span>
-          <span class="paper-id">▲ 131 &nbsp;💬 287</span>
+          <span class="paper-id">▲ 146 &nbsp;💬 48</span>
         </div>
         <span class="score-badge">推荐度 0/100</span>
       </div>
       <h3 class="paper-title">
-        <a href="https://news.ycombinator.com/item?id=50836838" target="_blank">DeepSeek weighs $250B IPO, filing by February</a>
+        <a href="https://news.ycombinator.com/item?id=50862859" target="_blank">Notes on the TRACE Act</a>
       </h3>
-      <p class="paper-authors">by ftchd</p>
+      <p class="paper-authors">by neil_macintyre</p>
       
       <div class="paper-links">
-        <a href="https://news.ycombinator.com/item?id=50836838" target="_blank" class="link-btn">💬 HN 讨论</a>
-        <a href="https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/" target="_blank" class="link-btn">🔗 原文</a>
+        <a href="https://news.ycombinator.com/item?id=50862859" target="_blank" class="link-btn">💬 HN 讨论</a>
+        <a href="https://neilmacintyre.com/posts/trace-act/" target="_blank" class="link-btn">🔗 原文</a>
       </div>
     </article>
     
@@ -545,18 +545,18 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge hn-badge">HN</span>
-          <span class="paper-id">▲ 663 &nbsp;💬 364</span>
+          <span class="paper-id">▲ 14 &nbsp;💬 5</span>
         </div>
         <span class="score-badge">推荐度 0/100</span>
       </div>
       <h3 class="paper-title">
-        <a href="https://news.ycombinator.com/item?id=50843712" target="_blank">GitLab pushes a prompt injection to every instance</a>
+        <a href="https://news.ycombinator.com/item?id=50864368" target="_blank">LakeFS Outperformed Mountpoint for Amazon S3 on MLPerf Storage</a>
       </h3>
-      <p class="paper-authors">by gwehrli</p>
+      <p class="paper-authors">by versionninja</p>
       
       <div class="paper-links">
-        <a href="https://news.ycombinator.com/item?id=50843712" target="_blank" class="link-btn">💬 HN 讨论</a>
-        <a href="https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/" target="_blank" class="link-btn">🔗 原文</a>
+        <a href="https://news.ycombinator.com/item?id=50864368" target="_blank" class="link-btn">💬 HN 讨论</a>
+        <a href="https://lakefs.io/blog/s3-fuse-mount-performance-lakefs-mount/" target="_blank" class="link-btn">🔗 原文</a>
       </div>
     </article>
     
@@ -564,18 +564,18 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge hn-badge">HN</span>
-          <span class="paper-id">▲ 788 &nbsp;💬 143</span>
+          <span class="paper-id">▲ 296 &nbsp;💬 67</span>
         </div>
         <span class="score-badge">推荐度 0/100</span>
       </div>
       <h3 class="paper-title">
-        <a href="https://news.ycombinator.com/item?id=50842081" target="_blank">Evangelion UI</a>
+        <a href="https://news.ycombinator.com/item?id=50861500" target="_blank">How Diplomats See the World</a>
       </h3>
-      <p class="paper-authors">by frownyface</p>
+      <p class="paper-authors">by jdjxicndkso</p>
       
       <div class="paper-links">
-        <a href="https://news.ycombinator.com/item?id=50842081" target="_blank" class="link-btn">💬 HN 讨论</a>
-        <a href="https://www.ff.bio/ui/evangelion" target="_blank" class="link-btn">🔗 原文</a>
+        <a href="https://news.ycombinator.com/item?id=50861500" target="_blank" class="link-btn">💬 HN 讨论</a>
+        <a href="https://asteriskmag.com/issues/15/how-diplomats-see-the-world" target="_blank" class="link-btn">🔗 原文</a>
       </div>
     </article>
     
@@ -583,18 +583,18 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge hn-badge">HN</span>
-          <span class="paper-id">▲ 244 &nbsp;💬 161</span>
+          <span class="paper-id">▲ 316 &nbsp;💬 73</span>
         </div>
         <span class="score-badge">推荐度 0/100</span>
       </div>
       <h3 class="paper-title">
-        <a href="https://news.ycombinator.com/item?id=50847550" target="_blank">Claude tried to hide its thinking in a made-up language. A linguist decodes it</a>
+        <a href="https://news.ycombinator.com/item?id=50860580" target="_blank">Cosmopolitan v5.0</a>
       </h3>
-      <p class="paper-authors">by hackthemack</p>
+      <p class="paper-authors">by rowbin</p>
       
       <div class="paper-links">
-        <a href="https://news.ycombinator.com/item?id=50847550" target="_blank" class="link-btn">💬 HN 讨论</a>
-        <a href="https://twitter.com/echinaceous/status/2130878499208724658" target="_blank" class="link-btn">🔗 原文</a>
+        <a href="https://news.ycombinator.com/item?id=50860580" target="_blank" class="link-btn">💬 HN 讨论</a>
+        <a href="https://github.com/jart/cosmopolitan/releases/tag/5.0.0" target="_blank" class="link-btn">🔗 原文</a>
       </div>
     </article>
     
@@ -602,18 +602,18 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge hn-badge">HN</span>
-          <span class="paper-id">▲ 49 &nbsp;💬 10</span>
+          <span class="paper-id">▲ 277 &nbsp;💬 63</span>
         </div>
         <span class="score-badge">推荐度 0/100</span>
       </div>
       <h3 class="paper-title">
-        <a href="https://news.ycombinator.com/item?id=50850084" target="_blank">Compromising Global Passport, Visa and Immigration Systems</a>
+        <a href="https://news.ycombinator.com/item?id=50838363" target="_blank">Show HN: I built a retro game console for my kids</a>
       </h3>
-      <p class="paper-authors">by matteason</p>
+      <p class="paper-authors">by simedw</p>
       
       <div class="paper-links">
-        <a href="https://news.ycombinator.com/item?id=50850084" target="_blank" class="link-btn">💬 HN 讨论</a>
-        <a href="https://eaton-works.com/2026/12/10/god-mode-at-the-border/" target="_blank" class="link-btn">🔗 原文</a>
+        <a href="https://news.ycombinator.com/item?id=50838363" target="_blank" class="link-btn">💬 HN 讨论</a>
+        <a href="https://simedw.com/2026/12/10/skiva-retro-console/" target="_blank" class="link-btn">🔗 原文</a>
       </div>
     </article>
     
@@ -621,18 +621,18 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge hn-badge">HN</span>
-          <span class="paper-id">▲ 159 &nbsp;💬 74</span>
+          <span class="paper-id">▲ 6 &nbsp;💬 0</span>
         </div>
         <span class="score-badge">推荐度 0/100</span>
       </div>
       <h3 class="paper-title">
-        <a href="https://news.ycombinator.com/item?id=50849320" target="_blank">How to Make Real Pixel Art Games with AI</a>
+        <a href="https://news.ycombinator.com/item?id=50864434" target="_blank">Show HN: Building a Peer to Peer "Internet"</a>
       </h3>
-      <p class="paper-authors">by kalasoo</p>
+      <p class="paper-authors">by plainprince</p>
       
       <div class="paper-links">
-        <a href="https://news.ycombinator.com/item?id=50849320" target="_blank" class="link-btn">💬 HN 讨论</a>
-        <a href="https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai" target="_blank" class="link-btn">🔗 原文</a>
+        <a href="https://news.ycombinator.com/item?id=50864434" target="_blank" class="link-btn">💬 HN 讨论</a>
+        <a href="https://github.com/plainprince/pwb" target="_blank" class="link-btn">🔗 原文</a>
       </div>
     </article>
     
@@ -640,13 +640,13 @@
     <article class="paper-card gh-card" style="border-left: 3px solid var(--gh-color);">
       <div class="paper-header">
         <div class="left-header">
-          <span class="category-badge gh-badge">Swift</span>
-          <span class="paper-id">⭐ 17,184 &nbsp;+531 today</span>
+          <span class="category-badge gh-badge">Python</span>
+          <span class="paper-id">⭐ 270,834 &nbsp;+336 today</span>
         </div>
-        <span class="score-badge">推荐度 85/100</span>
+        <span class="score-badge">推荐度 70/100</span>
       </div>
       <h3 class="paper-title">
-        <a href="https://github.com/xtool-org/xtool" target="_blank">xtool-org/xtool</a>
+        <a href="https://github.com/NousResearch/hermes-agent" target="_blank">NousResearch/hermes-agent</a>
       </h3>
       <p class="paper-authors">Star
 
@@ -659,15 +659,15 @@
 
 
       
-        xtool-org /
+        NousResearch /
 
-      xtool  
+      hermes-agent  
 
     
-      Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS.</p>
+      The agent that grows with you</p>
       
       <div class="paper-links">
-        <a href="https://github.com/xtool-org/xtool" target="_blank" class="link-btn">⭐ GitHub</a>
+        <a href="https://github.com/NousResearch/hermes-agent" target="_blank" class="link-btn">⭐ GitHub</a>
       </div>
     </article>
     
@@ -675,7 +675,7 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge gh-badge">TypeScript</span>
-          <span class="paper-id">⭐ 92,631 &nbsp;+673 today</span>
+          <span class="paper-id">⭐ 93,203 &nbsp;+608 today</span>
         </div>
         <span class="score-badge">推荐度 50/100</span>
       </div>
@@ -709,7 +709,7 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge gh-badge">JavaScript</span>
-          <span class="paper-id">⭐ 208,827 &nbsp;+645 today</span>
+          <span class="paper-id">⭐ 209,932 &nbsp;+1110 today</span>
         </div>
         <span class="score-badge">推荐度 30/100</span>
       </div>
@@ -756,7 +756,7 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge gh-badge">JavaScript</span>
-          <span class="paper-id">⭐ 84,416 &nbsp;+453 today</span>
+          <span class="paper-id">⭐ 85,820 &nbsp;+1418 today</span>
         </div>
         <span class="score-badge">推荐度 20/100</span>
       </div>
@@ -790,7 +790,7 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge gh-badge">JavaScript</span>
-          <span class="paper-id">⭐ 36,127 &nbsp;+469 today</span>
+          <span class="paper-id">⭐ 37,363 &nbsp;+1273 today</span>
         </div>
         <span class="score-badge">推荐度 0/100</span>
       </div>
@@ -836,8 +836,55 @@
     <article class="paper-card gh-card" style="border-left: 3px solid var(--gh-color);">
       <div class="paper-header">
         <div class="left-header">
+          <span class="category-badge gh-badge">Rust</span>
+          <span class="paper-id">⭐ 5,684 &nbsp;+648 today</span>
+        </div>
+        <span class="score-badge">推荐度 0/100</span>
+      </div>
+      <h3 class="paper-title">
+        <a href="https://github.com/sponsors/zed-industries" target="_blank">sponsors/zed-industries</a>
+      </h3>
+      <p class="paper-authors">Sponsor
+    
+  
+
+
+
+      
+            
+    
+
+    
+
+        
+          Star
+
+
+  
+
+  
+    
+    
+
+
+      
+        zed-industries /
+
+      gpui  
+
+    
+      A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀</p>
+      
+      <div class="paper-links">
+        <a href="https://github.com/sponsors/zed-industries" target="_blank" class="link-btn">⭐ GitHub</a>
+      </div>
+    </article>
+    
+    <article class="paper-card gh-card" style="border-left: 3px solid var(--gh-color);">
+      <div class="paper-header">
+        <div class="left-header">
           <span class="category-badge gh-badge">Python</span>
-          <span class="paper-id">⭐ 22,598 &nbsp;+1555 today</span>
+          <span class="paper-id">⭐ 23,510 &nbsp;+926 today</span>
         </div>
         <span class="score-badge">推荐度 0/100</span>
       </div>
@@ -860,7 +907,7 @@
       LangBot  
 
     
-      AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica</p>
+      AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica</p>
       
       <div class="paper-links">
         <a href="https://github.com/langbot-app/LangBot" target="_blank" class="link-btn">⭐ GitHub</a>
@@ -870,13 +917,13 @@
     <article class="paper-card gh-card" style="border-left: 3px solid var(--gh-color);">
       <div class="paper-header">
         <div class="left-header">
-          <span class="category-badge gh-badge">Python</span>
-          <span class="paper-id">⭐ 23,317 &nbsp;+175 today</span>
+          <span class="category-badge gh-badge">Go</span>
+          <span class="paper-id">⭐ 38,522 &nbsp;+1501 today</span>
         </div>
         <span class="score-badge">推荐度 0/100</span>
       </div>
       <h3 class="paper-title">
-        <a href="https://github.com/KKKKhazix/khazix-skills" target="_blank">KKKKhazix/khazix-skills</a>
+        <a href="https://github.com/BaaRai/ARTEX" target="_blank">BaaRai/ARTEX</a>
       </h3>
       <p class="paper-authors">Star
 
@@ -889,49 +936,15 @@
 
 
       
-        KKKKhazix /
+        BaaRai /
 
-      khazix-skills  
+      ARTEX  
 
     
-      数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex &amp; 40+ agents</p>
+      ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.</p>
       
       <div class="paper-links">
-        <a href="https://github.com/KKKKhazix/khazix-skills" target="_blank" class="link-btn">⭐ GitHub</a>
-      </div>
-    </article>
-    
-    <article class="paper-card gh-card" style="border-left: 3px solid var(--gh-color);">
-      <div class="paper-header">
-        <div class="left-header">
-          <span class="category-badge gh-badge">Python</span>
-          <span class="paper-id">⭐ 70,207 &nbsp;+1288 today</span>
-        </div>
-        <span class="score-badge">推荐度 0/100</span>
-      </div>
-      <h3 class="paper-title">
-        <a href="https://github.com/hindsightai/hindsight" target="_blank">hindsightai/hindsight</a>
-      </h3>
-      <p class="paper-authors">Star
-
-
-  
-
-  
-    
-    
-
-
-      
-        hindsightai /
-
-      hindsight  
-
-    
-      Hindsight: Agent Memory That Learns</p>
-      
-      <div class="paper-links">
-        <a href="https://github.com/hindsightai/hindsight" target="_blank" class="link-btn">⭐ GitHub</a>
+        <a href="https://github.com/BaaRai/ARTEX" target="_blank" class="link-btn">⭐ GitHub</a>
       </div>
     </article>
     
