@@ -313,10 +313,10 @@
     </header>
 
     <div class="page-hero">
-        <div class="page-date">📅 2026-12-12</div>
+        <div class="page-date">📅 2026-12-13</div>
         <h2>每日精选 · arXiv · Hacker News · GitHub Trending</h2>
         <p class="page-stats">
-            计算机视觉: 5
+            计算机视觉: 4 | q-bio.NC: 1
             <a href="archive.html">归档 →</a>
         </p>
     </div>
@@ -328,15 +328,15 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge">计算机视觉</span>
-          <span class="paper-id">2612.17343</span>
+          <span class="paper-id">2612.17312</span>
         </div>
         
       </div>
       <h3 class="paper-title">
-        <a href="https://arxiv.org/abs/2612.17343" target="_blank">SoundingBoxes: What, When, and Where Sounds Occur in Videos</a>
+        <a href="https://arxiv.org/abs/2612.17312" target="_blank">Learning Without Looking Back: Spherical Prototype Routing and Chebyshev Adaptation for Domain-Incremental Learning</a>
       </h3>
       
-      <p class="paper-authors">Mengyu Yang, Oriol Nieto, Johannes Imort, Anqi Yang, Zhiwen Cao 等 (10 位作者)</p>
+      <p class="paper-authors">Soham Lahiri, Bikash Santra</p>
       
       <div class="paper-summary">
         
@@ -346,12 +346,12 @@
       
       <details class="paper-abstract">
         <summary>查看原文摘要</summary>
-        <p>Understanding the sounds in a video requires knowing what each sound is, when it occurs, and where it is coming from. Existing works address these questions through separate tasks, such as sound source localization, diarization, sound event detection, and captioning, leading to specialized models and disconnected outputs. We instead unify these into one task called dense audio-visual grounding and train a single model, SoundingBoxes, that jointly captions, timestamps, transcribes, and localizes every sound event. To train our model, we develop an annotation pipeline that cascades specialized and reasoning models to generate labels at scale. On a new benchmark that evaluates all three jointly, SoundingBoxes nearly doubles the accuracy of Gemini 3.1 Pro. It also achieves the state of the art on sound source localization and speaker attribution, while remaining competitive on timestamping and captioning.</p>
+        <p>Domain-incremental learning (DIL) requires adapting to sequential domains without catastrophic forgetting or access to domain identities at inference. We propose ScePA, a rehearsal-free framework that integrates spherical prototype-based domain routing with parameter-efficient continual adaptation. First, our k-nearest-neighbor Domain Spherical Codebooks (kNN-DSC) identify domains by aggregating top-$k$ cosine similarities over spherical prototypes constructed from frozen DINOv3 features. Second, we introduce domain-specific low-rank adaptation of higher-order Chebyshev coefficients in a pretrained Kolmogorov--Arnold Network (ChebyKAN), with GPM-inspired null-space initialization to mitigate cross-domain interference. Third, a regularized shared classifier reduces parameter overhead while limiting forgetting through weight anchoring and cosine constraints. Experiments across six DIL benchmarks demonstrate strong routing and classification performance with limited forgetting. On DomainNet, kNN-DSC achieves $91.01\%$ routing accuracy and $88.28\%$ macro-F1, exceeding the strongest baselines by $6.72$ and $8.06$ percentage points, respectively. ScePA achieves oracle/routed average accuracies of $75.45/74.29\%$, $91.30/91.56\%$, and $99.54/99.54\%$ on DomainNet, Office-Home, and PACS, respectively, with oracle accuracy gains of $6.34$, $2.70$, and $0.70$ points over the strongest reported baselines. These results demonstrate the effectiveness of combining explicit domain routing with interference-aware coefficient-space adaptation for rehearsal-free DIL.</p>
       </details>
       
       <div class="paper-links">
-        <a href="https://arxiv.org/abs/2612.17343" target="_blank" class="link-btn">📄 arXiv</a>
-        <a href="https://arxiv.org/pdf/2612.17343.pdf" target="_blank" class="link-btn">📥 PDF</a>
+        <a href="https://arxiv.org/abs/2612.17312" target="_blank" class="link-btn">📄 arXiv</a>
+        <a href="https://arxiv.org/pdf/2612.17312.pdf" target="_blank" class="link-btn">📥 PDF</a>
       </div>
     </article>
     
@@ -360,15 +360,15 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge">计算机视觉</span>
-          <span class="paper-id">2612.17336</span>
+          <span class="paper-id">2612.17307</span>
         </div>
         
       </div>
       <h3 class="paper-title">
-        <a href="https://arxiv.org/abs/2612.17336" target="_blank">Agentic Video Motion Editing with Point Tracks</a>
+        <a href="https://arxiv.org/abs/2612.17307" target="_blank">Know Where Photos Don't: A Place-Knowledge Prior for Image Geolocation</a>
       </h3>
       
-      <p class="paper-authors">Cheng-De Fan, Mian-Heng Shan, Ming-Lun Lee, Kun-Ru Wu, Yu-Chee Tseng 等 (8 位作者)</p>
+      <p class="paper-authors">Dinura Dissanayake, Vishal M. Patel</p>
       
       <div class="paper-summary">
         
@@ -378,12 +378,44 @@
       
       <details class="paper-abstract">
         <summary>查看原文摘要</summary>
-        <p>Many video edits change what happens rather than how things look: a pass should reach another player, or a ball should knock down all ten pins. Such motion edits must change the actions and the events they cause while keeping the rest of the video intact. Yet existing instruction-based editors and video generation models struggle with these tasks. We present an agentic framework for text-driven video motion editing. First, a coding agent measures the motion of the source video as point tracks with vision tools and writes code that turns these source tracks into target tracks for the prompt. We then use a track-conditioned video-to-video model to generate the edited video. The target tracks specify where each tracked point moves, so the model follows the edit instead of inferring it from text. The unchanged tracks preserve the rest of the scene. Finally, a fresh session of the agent reviews the result and, if the user approves, revises the tracks. Experiments on edits to actions, interactions, and physical events show that our method improves edit accuracy and preservation compared with open video editors and commercial video generation models. Project page: https://agentic-video-motion-editing.github.io/</p>
+        <p>Worldwide image geolocators learn from geotagged images, yet these images cover the world unevenly. In MP-16, the standard training set, 28% of inhabited 71 km cells contain no photos and 59% have at most five photographers. A gazetteer like GeoNames does not have this gap. We call a cell inhabited when GeoNames lists a populated place in it, so every inhabited cell, photographed or not, comes with a named place, region, and country. We turn this knowledge into a training-free prior that plugs into any geolocator. CLIP matches the query photo against GeoNames descriptions of 15,850 inhabited cells, and the resulting text prior re-scores the candidates that the geolocator proposes with no geotagged training photos and no retraining. A few hyperparameters per model are selected on a labeled validation split under one rule. Across four distinct geolocator families (GeoCLIP, G3, GeoRanker, and the OSV-5M baseline) and five test sets, it significantly improves 31 of 38 comparisons and never significantly hurts at 200 km or beyond. On held-out images from sparse cells, it adds 2.1 to 11.5 points at 750 km and enables GeoCLIP to match or exceed zero-shot open MLLMs that we tested at country scale. Used standalone, the prior is not beaten by any specialized geolocator at 750 km in these sparse cells. Geolocators pull ahead only as training coverage grows, and adding targeted photos to a retrieval database helps only the cells that receive them, confirming that visual coverage still matters at city scale. Ablations verify that the gain comes from the correct place names rather than a population prior. We release coverage-stratified test splits alongside a leakage audit of YFCC4k. Our project page https://dinuransika.github.io/know-where-photos-dont/</p>
       </details>
       
       <div class="paper-links">
-        <a href="https://arxiv.org/abs/2612.17336" target="_blank" class="link-btn">📄 arXiv</a>
-        <a href="https://arxiv.org/pdf/2612.17336.pdf" target="_blank" class="link-btn">📥 PDF</a>
+        <a href="https://arxiv.org/abs/2612.17307" target="_blank" class="link-btn">📄 arXiv</a>
+        <a href="https://arxiv.org/pdf/2612.17307.pdf" target="_blank" class="link-btn">📥 PDF</a>
+      </div>
+    </article>
+    
+
+    <article class="paper-card">
+      <div class="paper-header">
+        <div class="left-header">
+          <span class="category-badge">q-bio.NC</span>
+          <span class="paper-id">2612.17289</span>
+        </div>
+        
+      </div>
+      <h3 class="paper-title">
+        <a href="https://arxiv.org/abs/2612.17289" target="_blank">In Silico Analysis of Visual Property Representations Across Cortical Regions and Representational Metrics</a>
+      </h3>
+      
+      <p class="paper-authors">Navve Wasserman, Colin Conwell</p>
+      
+      <div class="paper-summary">
+        
+        
+        
+      </div>
+      
+      <details class="paper-abstract">
+        <summary>查看原文摘要</summary>
+        <p>Visual neuroscience often faces a tradeoff between experimental control and stimulus richness: tightly controlled studies typically probe a small number of properties, whereas natural-image datasets provide scale and realism, but contain many entangled sources of variation. We introduce an in silico framework that combines generative image editing with image-to-fMRI models to study controlled variation in naturalistic face images. We vary one facial property at a time within matched image sets and repeat the same edits across diverse identities. The predicted responses show broad but heterogeneous property representation across visual cortical regions. We assess the consistency of these patterns across three image-to-fMRI models and nine participants from two fMRI datasets. We further compare five complementary analysis families (response sensitivity, cross-identity representational geometry, coding-direction consistency, linear decoding, and property-wise encoding) and find that they agree only partially. Together, the framework enables controlled comparisons across diverse, naturalistic images and visual cortical regions, and the results suggest that conclusions about what is "represented" depend on the question we ask and the metric we use to answer it.</p>
+      </details>
+      
+      <div class="paper-links">
+        <a href="https://arxiv.org/abs/2612.17289" target="_blank" class="link-btn">📄 arXiv</a>
+        <a href="https://arxiv.org/pdf/2612.17289.pdf" target="_blank" class="link-btn">📥 PDF</a>
       </div>
     </article>
     
@@ -392,15 +424,15 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge">计算机视觉</span>
-          <span class="paper-id">2612.17335</span>
+          <span class="paper-id">2612.17285</span>
         </div>
         
       </div>
       <h3 class="paper-title">
-        <a href="https://arxiv.org/abs/2612.17335" target="_blank">Feed-Forward Long Sequence Streaming 3D Gaussian Splatting with Token Memory Retrieval</a>
+        <a href="https://arxiv.org/abs/2612.17285" target="_blank">Do Generators Think in Pixels? Locating Reasoning in Image and Video Generators</a>
       </h3>
       
-      <p class="paper-authors">Honggyu An, Mungyeom Kim, Minkyeong Jeon, Jisang Han, Jaewoo Jung 等 (11 位作者)</p>
+      <p class="paper-authors">Qianqi Yan, Jinru Han, Kaizhi Zheng, Yuhang Gan, Xin Eric Wang</p>
       
       <div class="paper-summary">
         
@@ -410,12 +442,12 @@
       
       <details class="paper-abstract">
         <summary>查看原文摘要</summary>
-        <p>Streaming feed-forward 3D Gaussian Splatting (3DGS) processes a stream of input images, enabling scalable reconstruction of long sequences and scene updates as new observations arrive. However, existing methods predict pixel-aligned Gaussians and therefore generate redundant Gaussians in overlapping regions, which make the representation heavy and expensive, accumulate misalignment across chunks, and interfere with one another, corrupting the renderings of other chunks. In this paper, we present ReMemSplat (Retrieval from Token Memory for Gaussian Splatting), which extends query-based feed-forward 3DGS with two memories from which each chunk retrieves information of previous chunks, by rendering and by token selection. Since reconstructed regions need not be generated again, ReMemSplat retrieves previous Gaussians from a 3D Gaussian spatial memory by rendering them into the current views, and initializes queries only in newly observed or poorly reconstructed regions. To better recover these regions, the decoder retrieves relevant tokens from a token memory retrieval. A streaming token refiner further retrieves the existing tokens affected by the current chunk and refines them with the new ones, preventing each chunk from degrading the renderings of the others. Across five datasets, ReMemSplat outperforms offline and streaming baselines, scales to sequence lengths at which offline methods run out of memory, and supports continual scene updates.</p>
+        <p>Image and video generators are increasingly tested as visual reasoners: given a problem as an image, they must generate the answer. When they succeed, it is unclear whether the reasoning happened in pixels or in words, and when they fail, whether they lacked the answer or the ability to draw it. We separate these cases with PixelProbe, a diagnostic suite curated from existing benchmarks: 1,800 problems from ten benchmarks, from text-only math to visual math to mazes, ARC and Queens, posed in paired views: solve and draw the answer, draw an answer we give, and answer in the model's own words. We test generators grouped by where reasoning can happen: in the denoiser, in a vision-language encoder, or in written text. Only one model solves text and visual math, and it does so by reasoning in text and rewriting the task into an instruction that states the answer; all others, including a unified model with its thinking mode on, solve almost nothing. Yet the same models draw a given answer most of the time, and one model's thinking trace states the correct answer for 28% of numeric problems while its image shows none of them; the successful model draws the value its rewritten instruction states in 98% of filled answer boxes. Apparent solving in pixels is mostly a shortcut: models solve the mazes whose path follows the outer corridor and few others, and given the full solution they still cannot draw ARC grids or Queens boards. Today's generators reason in words, not pixels, and fail most at carrying the answer from words to the image.</p>
       </details>
       
       <div class="paper-links">
-        <a href="https://arxiv.org/abs/2612.17335" target="_blank" class="link-btn">📄 arXiv</a>
-        <a href="https://arxiv.org/pdf/2612.17335.pdf" target="_blank" class="link-btn">📥 PDF</a>
+        <a href="https://arxiv.org/abs/2612.17285" target="_blank" class="link-btn">📄 arXiv</a>
+        <a href="https://arxiv.org/pdf/2612.17285.pdf" target="_blank" class="link-btn">📥 PDF</a>
       </div>
     </article>
     
@@ -424,15 +456,15 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge">计算机视觉</span>
-          <span class="paper-id">2612.17323</span>
+          <span class="paper-id">2612.17284</span>
         </div>
         
       </div>
       <h3 class="paper-title">
-        <a href="https://arxiv.org/abs/2612.17323" target="_blank">Thinking with Spatial Evidence: 3D-Grounded Evidence Learning for Video Spatial Understanding</a>
+        <a href="https://arxiv.org/abs/2612.17284" target="_blank">Video and World Models Should Understand the Arrow of Time, but Can Secretly Cheat with Compression Artifacts Instead</a>
       </h3>
       
-      <p class="paper-authors">Deheng Zhang, Letian Shi, Sayan Deb Sarkar, Runyi Yang, Yuqian Fu 等 (10 位作者)</p>
+      <p class="paper-authors">Jessica Bader, Mateusz Pach, Serge Belongie, Bartosz Zieliński, Dawid Rymarczyk</p>
       
       <div class="paper-summary">
         
@@ -442,44 +474,12 @@
       
       <details class="paper-abstract">
         <summary>查看原文摘要</summary>
-        <p>Video spatial reasoning requires models to integrate visual information across frames to understand spatial relationships. Models trained with final-answer-only supervision can exploit biases in the training distribution without learning to identify the visual evidence that supports their predictions. This motivates explicit supervision of both what spatial evidence a model should extract and how it should reason from that evidence. We present Thinking with Spatial Evidence, a framework for learning task-driven 3D evidence grounding and spatial question answering by reasoning on the same geometric evidence. Our approach decomposes spatial question answering into two stages. First, the vision-language model (VLM) predicts task-driven object instances as frame-wise oriented 3D bounding boxes. Using estimated camera poses, these predictions are aligned and fused into a shared reference coordinate frame. Second, the VLM answers the question based on both the video and the predicted 3D evidence. We supervise evidence grounding and evidence-conditioned spatial reasoning with stage-specific objectives. For evidence grounding, we combine structured-output supervision with a multi-view reprojection objective that enforces geometric consistency across views. For question answering, we distill geometric computation rules into the answering VLM through chain-of-thought (CoT) supervision, and generate response from the video, question, and boxes. Compared with a direct-answer-only baseline, our model improves performance by 13.1 points on ReVSI. By directly supervising the 3D evidence underlying spatial answers, Thinking with Spatial Evidence teaches models not only to predict the correct answer, but also to identify and reason from the spatial evidence. Our code, checkpoints will be publicly available. Project page: https://insait-institute.github.io/EvidenceThinker/</p>
+        <p>Telling whether a video plays forward or backward, the Arrow of Time (AoT), is a natural test of temporal understanding in video and world models. We revisit evaluations of AoT and reveal that asymmetric video codec artifacts persist in videos and their embeddings, providing shortcuts to solving the AoT. To investigate reliance on these cues, we introduce two complementary approaches: COCOCHAOS measures sensitivity to video codec information, and AoT Codec-Free evaluates performance when video codec cues are unavailable. Using two common evaluation paradigms, probing and violation of expectation, we find that AoT assessment is sensitive to video codec artifacts, suggesting that some performance previously attributed to semantic AoT understanding may instead arise from video codec shortcuts. Code is available at https://github.com/gmum/aot-cheat.</p>
       </details>
       
       <div class="paper-links">
-        <a href="https://arxiv.org/abs/2612.17323" target="_blank" class="link-btn">📄 arXiv</a>
-        <a href="https://arxiv.org/pdf/2612.17323.pdf" target="_blank" class="link-btn">📥 PDF</a>
-      </div>
-    </article>
-    
-
-    <article class="paper-card">
-      <div class="paper-header">
-        <div class="left-header">
-          <span class="category-badge">计算机视觉</span>
-          <span class="paper-id">2612.17316</span>
-        </div>
-        
-      </div>
-      <h3 class="paper-title">
-        <a href="https://arxiv.org/abs/2612.17316" target="_blank">VOLT: 3D Medical Foundation Model for Volumetric Latent Tokenization</a>
-      </h3>
-      
-      <p class="paper-authors">Gayatri Deshmukh, Onkar Susladkar, Kiet A. Nguyen, Muntasir Wahed, Halil Ertugrul Aktas 等 (8 位作者)</p>
-      
-      <div class="paper-summary">
-        
-        
-        
-      </div>
-      
-      <details class="paper-abstract">
-        <summary>查看原文摘要</summary>
-        <p>Medical foundation model (FM) development faces a critical trade-off between semantically aligned multimodal models constrained by paired data and scalable scan-only models with weaker clinical grounding, compounded by volumetric anisotropy and the scarcity of paired scan-text data. To bridge this gap, we introduce VOLT, a 3D medical FM for high-fidelity volumetric tokenization trained through a two-stage report-free pretraining strategy. Stage-1 learns robust through-plane priors through Depth Shuffle reconstruction and discretizes latents into compact codewords using the proposed Additive Binary Spherical Quantization (ABSQ) module. Stage-2 aligns these representations with clinical semantics through patch-consistency matching and distillation from a frozen vision-language teacher pretrained on scan-text pairs, without requiring paired reports for VOLT's own training scans. VOLT yields semantically structured representations that transfer effectively across segmentation, classification, visual question answering (VQA), report generation, and synthetic data generation. Compared with MedVAE, VOLT improves volumetric reconstruction PSNR by 4.19 dB. Under matched downstream protocols with frozen visual encoders, VOLT improves BTCV Dice by 6.30 points, reduces HD95 by 2.47, increases closed-ended VQA accuracy by 1.47 percentage points, and improves report-generation BLEU by 1.65 points.</p>
-      </details>
-      
-      <div class="paper-links">
-        <a href="https://arxiv.org/abs/2612.17316" target="_blank" class="link-btn">📄 arXiv</a>
-        <a href="https://arxiv.org/pdf/2612.17316.pdf" target="_blank" class="link-btn">📥 PDF</a>
+        <a href="https://arxiv.org/abs/2612.17284" target="_blank" class="link-btn">📄 arXiv</a>
+        <a href="https://arxiv.org/pdf/2612.17284.pdf" target="_blank" class="link-btn">📥 PDF</a>
       </div>
     </article>
     
@@ -488,18 +488,18 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge hn-badge">HN</span>
-          <span class="paper-id">▲ 1502 &nbsp;💬 812</span>
+          <span class="paper-id">▲ 130 &nbsp;💬 55</span>
         </div>
         <span class="score-badge">推荐度 0/100</span>
       </div>
       <h3 class="paper-title">
-        <a href="https://news.ycombinator.com/item?id=50857431" target="_blank">GPT-6.3 Astra</a>
+        <a href="https://news.ycombinator.com/item?id=50873078" target="_blank">Memory safe C and C++, checked at compile time</a>
       </h3>
-      <p class="paper-authors">by sfkgtbor</p>
+      <p class="paper-authors">by rurban</p>
       
       <div class="paper-links">
-        <a href="https://news.ycombinator.com/item?id=50857431" target="_blank" class="link-btn">💬 HN 讨论</a>
-        <a href="https://openai.com/index/introducing-gpt-6-3-astra/" target="_blank" class="link-btn">🔗 原文</a>
+        <a href="https://news.ycombinator.com/item?id=50873078" target="_blank" class="link-btn">💬 HN 讨论</a>
+        <a href="https://safe-c-project.github.io/" target="_blank" class="link-btn">🔗 原文</a>
       </div>
     </article>
     
@@ -507,18 +507,18 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge hn-badge">HN</span>
-          <span class="paper-id">▲ 173 &nbsp;💬 50</span>
+          <span class="paper-id">▲ 525 &nbsp;💬 240</span>
         </div>
         <span class="score-badge">推荐度 0/100</span>
       </div>
       <h3 class="paper-title">
-        <a href="https://news.ycombinator.com/item?id=50863065" target="_blank">Search smuggling: AI rigs its research to prove its point</a>
+        <a href="https://news.ycombinator.com/item?id=50870018" target="_blank">I found re-used images in Alzheimer's papers</a>
       </h3>
-      <p class="paper-authors">by LatentFox</p>
+      <p class="paper-authors">by momentmaker</p>
       
       <div class="paper-links">
-        <a href="https://news.ycombinator.com/item?id=50863065" target="_blank" class="link-btn">💬 HN 讨论</a>
-        <a href="https://www.danshapiro.com/blog/2026/12/search-smuggling/" target="_blank" class="link-btn">🔗 原文</a>
+        <a href="https://news.ycombinator.com/item?id=50870018" target="_blank" class="link-btn">💬 HN 讨论</a>
+        <a href="https://science.caseyhandmer.com/alzheimers/" target="_blank" class="link-btn">🔗 原文</a>
       </div>
     </article>
     
@@ -526,18 +526,18 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge hn-badge">HN</span>
-          <span class="paper-id">▲ 146 &nbsp;💬 48</span>
+          <span class="paper-id">▲ 370 &nbsp;💬 187</span>
         </div>
         <span class="score-badge">推荐度 0/100</span>
       </div>
       <h3 class="paper-title">
-        <a href="https://news.ycombinator.com/item?id=50862859" target="_blank">Notes on the TRACE Act</a>
+        <a href="https://news.ycombinator.com/item?id=50870672" target="_blank">The extended Riemann hypothesis</a>
       </h3>
-      <p class="paper-authors">by neil_macintyre</p>
+      <p class="paper-authors">by pelican0</p>
       
       <div class="paper-links">
-        <a href="https://news.ycombinator.com/item?id=50862859" target="_blank" class="link-btn">💬 HN 讨论</a>
-        <a href="https://neilmacintyre.com/posts/trace-act/" target="_blank" class="link-btn">🔗 原文</a>
+        <a href="https://news.ycombinator.com/item?id=50870672" target="_blank" class="link-btn">💬 HN 讨论</a>
+        <a href="https://math.mit.edu/~drew/erh/" target="_blank" class="link-btn">🔗 原文</a>
       </div>
     </article>
     
@@ -545,18 +545,18 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge hn-badge">HN</span>
-          <span class="paper-id">▲ 14 &nbsp;💬 5</span>
+          <span class="paper-id">▲ 82 &nbsp;💬 124</span>
         </div>
         <span class="score-badge">推荐度 0/100</span>
       </div>
       <h3 class="paper-title">
-        <a href="https://news.ycombinator.com/item?id=50864368" target="_blank">LakeFS Outperformed Mountpoint for Amazon S3 on MLPerf Storage</a>
+        <a href="https://news.ycombinator.com/item?id=50872798" target="_blank">Ask HN: What are you optimistic about?</a>
       </h3>
-      <p class="paper-authors">by versionninja</p>
+      <p class="paper-authors">by joddystreet</p>
       
       <div class="paper-links">
-        <a href="https://news.ycombinator.com/item?id=50864368" target="_blank" class="link-btn">💬 HN 讨论</a>
-        <a href="https://lakefs.io/blog/s3-fuse-mount-performance-lakefs-mount/" target="_blank" class="link-btn">🔗 原文</a>
+        <a href="https://news.ycombinator.com/item?id=50872798" target="_blank" class="link-btn">💬 HN 讨论</a>
+        
       </div>
     </article>
     
@@ -564,18 +564,18 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge hn-badge">HN</span>
-          <span class="paper-id">▲ 296 &nbsp;💬 67</span>
+          <span class="paper-id">▲ 29 &nbsp;💬 9</span>
         </div>
         <span class="score-badge">推荐度 0/100</span>
       </div>
       <h3 class="paper-title">
-        <a href="https://news.ycombinator.com/item?id=50861500" target="_blank">How Diplomats See the World</a>
+        <a href="https://news.ycombinator.com/item?id=50873458" target="_blank">Oxford Handbooks</a>
       </h3>
-      <p class="paper-authors">by jdjxicndkso</p>
+      <p class="paper-authors">by vismit2000</p>
       
       <div class="paper-links">
-        <a href="https://news.ycombinator.com/item?id=50861500" target="_blank" class="link-btn">💬 HN 讨论</a>
-        <a href="https://asteriskmag.com/issues/15/how-diplomats-see-the-world" target="_blank" class="link-btn">🔗 原文</a>
+        <a href="https://news.ycombinator.com/item?id=50873458" target="_blank" class="link-btn">💬 HN 讨论</a>
+        <a href="https://global.oup.com/academic/content/series/o/oxford-handbooks-ohbk" target="_blank" class="link-btn">🔗 原文</a>
       </div>
     </article>
     
@@ -583,18 +583,18 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge hn-badge">HN</span>
-          <span class="paper-id">▲ 316 &nbsp;💬 73</span>
+          <span class="paper-id">▲ 88 &nbsp;💬 6</span>
         </div>
         <span class="score-badge">推荐度 0/100</span>
       </div>
       <h3 class="paper-title">
-        <a href="https://news.ycombinator.com/item?id=50860580" target="_blank">Cosmopolitan v5.0</a>
+        <a href="https://news.ycombinator.com/item?id=50872883" target="_blank">Extracting Smart Home Device Firmware with Electromagnetic Fault Injection</a>
       </h3>
-      <p class="paper-authors">by rowbin</p>
+      <p class="paper-authors">by flotwig</p>
       
       <div class="paper-links">
-        <a href="https://news.ycombinator.com/item?id=50860580" target="_blank" class="link-btn">💬 HN 讨论</a>
-        <a href="https://github.com/jart/cosmopolitan/releases/tag/5.0.0" target="_blank" class="link-btn">🔗 原文</a>
+        <a href="https://news.ycombinator.com/item?id=50872883" target="_blank" class="link-btn">💬 HN 讨论</a>
+        <a href="https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md" target="_blank" class="link-btn">🔗 原文</a>
       </div>
     </article>
     
@@ -602,18 +602,18 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge hn-badge">HN</span>
-          <span class="paper-id">▲ 277 &nbsp;💬 63</span>
+          <span class="paper-id">▲ 557 &nbsp;💬 520</span>
         </div>
         <span class="score-badge">推荐度 0/100</span>
       </div>
       <h3 class="paper-title">
-        <a href="https://news.ycombinator.com/item?id=50838363" target="_blank">Show HN: I built a retro game console for my kids</a>
+        <a href="https://news.ycombinator.com/item?id=50867875" target="_blank">The abc conjecture [pdf]</a>
       </h3>
-      <p class="paper-authors">by simedw</p>
+      <p class="paper-authors">by asdfologist</p>
       
       <div class="paper-links">
-        <a href="https://news.ycombinator.com/item?id=50838363" target="_blank" class="link-btn">💬 HN 讨论</a>
-        <a href="https://simedw.com/2026/12/10/skiva-retro-console/" target="_blank" class="link-btn">🔗 原文</a>
+        <a href="https://news.ycombinator.com/item?id=50867875" target="_blank" class="link-btn">💬 HN 讨论</a>
+        <a href="https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf" target="_blank" class="link-btn">🔗 原文</a>
       </div>
     </article>
     
@@ -621,18 +621,18 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge hn-badge">HN</span>
-          <span class="paper-id">▲ 6 &nbsp;💬 0</span>
+          <span class="paper-id">▲ 5 &nbsp;💬 0</span>
         </div>
         <span class="score-badge">推荐度 0/100</span>
       </div>
       <h3 class="paper-title">
-        <a href="https://news.ycombinator.com/item?id=50864434" target="_blank">Show HN: Building a Peer to Peer "Internet"</a>
+        <a href="https://news.ycombinator.com/item?id=50874099" target="_blank">Tracing PostgreSQL Production Builds with eBPF and Dwarf</a>
       </h3>
-      <p class="paper-authors">by plainprince</p>
+      <p class="paper-authors">by f00dball</p>
       
       <div class="paper-links">
-        <a href="https://news.ycombinator.com/item?id=50864434" target="_blank" class="link-btn">💬 HN 讨论</a>
-        <a href="https://github.com/plainprince/pwb" target="_blank" class="link-btn">🔗 原文</a>
+        <a href="https://news.ycombinator.com/item?id=50874099" target="_blank" class="link-btn">💬 HN 讨论</a>
+        <a href="https://jnidzwetzki.github.io/2026/12/12/tracing-postgresql-production-builds-ebpf-dwarf.html" target="_blank" class="link-btn">🔗 原文</a>
       </div>
     </article>
     
@@ -641,7 +641,7 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge gh-badge">Python</span>
-          <span class="paper-id">⭐ 270,834 &nbsp;+336 today</span>
+          <span class="paper-id">⭐ 271,315 &nbsp;+342 today</span>
         </div>
         <span class="score-badge">推荐度 70/100</span>
       </div>
@@ -675,7 +675,7 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge gh-badge">TypeScript</span>
-          <span class="paper-id">⭐ 93,203 &nbsp;+608 today</span>
+          <span class="paper-id">⭐ 93,740 &nbsp;+607 today</span>
         </div>
         <span class="score-badge">推荐度 50/100</span>
       </div>
@@ -709,7 +709,7 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge gh-badge">JavaScript</span>
-          <span class="paper-id">⭐ 209,932 &nbsp;+1110 today</span>
+          <span class="paper-id">⭐ 211,057 &nbsp;+1109 today</span>
         </div>
         <span class="score-badge">推荐度 30/100</span>
       </div>
@@ -756,7 +756,7 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge gh-badge">JavaScript</span>
-          <span class="paper-id">⭐ 85,820 &nbsp;+1418 today</span>
+          <span class="paper-id">⭐ 86,533 &nbsp;+1416 today</span>
         </div>
         <span class="score-badge">推荐度 20/100</span>
       </div>
@@ -790,7 +790,7 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge gh-badge">JavaScript</span>
-          <span class="paper-id">⭐ 37,363 &nbsp;+1273 today</span>
+          <span class="paper-id">⭐ 38,285 &nbsp;+1274 today</span>
         </div>
         <span class="score-badge">推荐度 0/100</span>
       </div>
@@ -837,7 +837,7 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge gh-badge">Rust</span>
-          <span class="paper-id">⭐ 5,684 &nbsp;+648 today</span>
+          <span class="paper-id">⭐ 6,215 &nbsp;+649 today</span>
         </div>
         <span class="score-badge">推荐度 0/100</span>
       </div>
@@ -884,7 +884,7 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge gh-badge">Python</span>
-          <span class="paper-id">⭐ 23,510 &nbsp;+926 today</span>
+          <span class="paper-id">⭐ 24,217 &nbsp;+927 today</span>
         </div>
         <span class="score-badge">推荐度 0/100</span>
       </div>
@@ -918,7 +918,7 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge gh-badge">Go</span>
-          <span class="paper-id">⭐ 38,522 &nbsp;+1501 today</span>
+          <span class="paper-id">⭐ 39,661 &nbsp;+1090 today</span>
         </div>
         <span class="score-badge">推荐度 0/100</span>
       </div>

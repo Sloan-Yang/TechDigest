@@ -1,0 +1,99 @@
+[
+  {
+    "id": "2612.17312",
+    "title": "Learning Without Looking Back: Spherical Prototype Routing and Chebyshev Adaptation for Domain-Incremental Learning",
+    "abstract": "Domain-incremental learning (DIL) requires adapting to sequential domains without catastrophic forgetting or access to domain identities at inference. We propose ScePA, a rehearsal-free framework that integrates spherical prototype-based domain routing with parameter-efficient continual adaptation. First, our k-nearest-neighbor Domain Spherical Codebooks (kNN-DSC) identify domains by aggregating top-$k$ cosine similarities over spherical prototypes constructed from frozen DINOv3 features. Second, we introduce domain-specific low-rank adaptation of higher-order Chebyshev coefficients in a pretrained Kolmogorov--Arnold Network (ChebyKAN), with GPM-inspired null-space initialization to mitigate cross-domain interference. Third, a regularized shared classifier reduces parameter overhead while limiting forgetting through weight anchoring and cosine constraints. Experiments across six DIL benchmarks demonstrate strong routing and classification performance with limited forgetting. On DomainNet, kNN-DSC achieves $91.01\\%$ routing accuracy and $88.28\\%$ macro-F1, exceeding the strongest baselines by $6.72$ and $8.06$ percentage points, respectively. ScePA achieves oracle/routed average accuracies of $75.45/74.29\\%$, $91.30/91.56\\%$, and $99.54/99.54\\%$ on DomainNet, Office-Home, and PACS, respectively, with oracle accuracy gains of $6.34$, $2.70$, and $0.70$ points over the strongest reported baselines. These results demonstrate the effectiveness of combining explicit domain routing with interference-aware coefficient-space adaptation for rehearsal-free DIL.",
+    "authors": [
+      "Soham Lahiri",
+      "Bikash Santra"
+    ],
+    "published": "2026-12-10",
+    "updated": "2026-12-10",
+    "categories": [
+      "cs.CV",
+      "cs.AI",
+      "cs.LG"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.17312.pdf",
+    "abs_url": "https://arxiv.org/abs/2612.17312",
+    "primary_category": "cs.CV"
+  },
+  {
+    "id": "2612.17307",
+    "title": "Know Where Photos Don't: A Place-Knowledge Prior for Image Geolocation",
+    "abstract": "Worldwide image geolocators learn from geotagged images, yet these images cover the world unevenly. In MP-16, the standard training set, 28% of inhabited 71 km cells contain no photos and 59% have at most five photographers. A gazetteer like GeoNames does not have this gap. We call a cell inhabited when GeoNames lists a populated place in it, so every inhabited cell, photographed or not, comes with a named place, region, and country. We turn this knowledge into a training-free prior that plugs into any geolocator. CLIP matches the query photo against GeoNames descriptions of 15,850 inhabited cells, and the resulting text prior re-scores the candidates that the geolocator proposes with no geotagged training photos and no retraining. A few hyperparameters per model are selected on a labeled validation split under one rule. Across four distinct geolocator families (GeoCLIP, G3, GeoRanker, and the OSV-5M baseline) and five test sets, it significantly improves 31 of 38 comparisons and never significantly hurts at 200 km or beyond. On held-out images from sparse cells, it adds 2.1 to 11.5 points at 750 km and enables GeoCLIP to match or exceed zero-shot open MLLMs that we tested at country scale. Used standalone, the prior is not beaten by any specialized geolocator at 750 km in these sparse cells. Geolocators pull ahead only as training coverage grows, and adding targeted photos to a retrieval database helps only the cells that receive them, confirming that visual coverage still matters at city scale. Ablations verify that the gain comes from the correct place names rather than a population prior. We release coverage-stratified test splits alongside a leakage audit of YFCC4k. Our project page https://dinuransika.github.io/know-where-photos-dont/",
+    "authors": [
+      "Dinura Dissanayake",
+      "Vishal M. Patel"
+    ],
+    "published": "2026-12-10",
+    "updated": "2026-12-10",
+    "categories": [
+      "cs.CV"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.17307.pdf",
+    "abs_url": "https://arxiv.org/abs/2612.17307",
+    "primary_category": "cs.CV"
+  },
+  {
+    "id": "2612.17289",
+    "title": "In Silico Analysis of Visual Property Representations Across Cortical Regions and Representational Metrics",
+    "abstract": "Visual neuroscience often faces a tradeoff between experimental control and stimulus richness: tightly controlled studies typically probe a small number of properties, whereas natural-image datasets provide scale and realism, but contain many entangled sources of variation. We introduce an in silico framework that combines generative image editing with image-to-fMRI models to study controlled variation in naturalistic face images. We vary one facial property at a time within matched image sets and repeat the same edits across diverse identities. The predicted responses show broad but heterogeneous property representation across visual cortical regions. We assess the consistency of these patterns across three image-to-fMRI models and nine participants from two fMRI datasets. We further compare five complementary analysis families (response sensitivity, cross-identity representational geometry, coding-direction consistency, linear decoding, and property-wise encoding) and find that they agree only partially. Together, the framework enables controlled comparisons across diverse, naturalistic images and visual cortical regions, and the results suggest that conclusions about what is \"represented\" depend on the question we ask and the metric we use to answer it.",
+    "authors": [
+      "Navve Wasserman",
+      "Colin Conwell"
+    ],
+    "published": "2026-12-10",
+    "updated": "2026-12-10",
+    "categories": [
+      "q-bio.NC",
+      "cs.CV"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.17289.pdf",
+    "abs_url": "https://arxiv.org/abs/2612.17289",
+    "primary_category": "q-bio.NC"
+  },
+  {
+    "id": "2612.17285",
+    "title": "Do Generators Think in Pixels? Locating Reasoning in Image and Video Generators",
+    "abstract": "Image and video generators are increasingly tested as visual reasoners: given a problem as an image, they must generate the answer. When they succeed, it is unclear whether the reasoning happened in pixels or in words, and when they fail, whether they lacked the answer or the ability to draw it. We separate these cases with PixelProbe, a diagnostic suite curated from existing benchmarks: 1,800 problems from ten benchmarks, from text-only math to visual math to mazes, ARC and Queens, posed in paired views: solve and draw the answer, draw an answer we give, and answer in the model's own words. We test generators grouped by where reasoning can happen: in the denoiser, in a vision-language encoder, or in written text. Only one model solves text and visual math, and it does so by reasoning in text and rewriting the task into an instruction that states the answer; all others, including a unified model with its thinking mode on, solve almost nothing. Yet the same models draw a given answer most of the time, and one model's thinking trace states the correct answer for 28% of numeric problems while its image shows none of them; the successful model draws the value its rewritten instruction states in 98% of filled answer boxes. Apparent solving in pixels is mostly a shortcut: models solve the mazes whose path follows the outer corridor and few others, and given the full solution they still cannot draw ARC grids or Queens boards. Today's generators reason in words, not pixels, and fail most at carrying the answer from words to the image.",
+    "authors": [
+      "Qianqi Yan",
+      "Jinru Han",
+      "Kaizhi Zheng",
+      "Yuhang Gan",
+      "Xin Eric Wang"
+    ],
+    "published": "2026-12-10",
+    "updated": "2026-12-10",
+    "categories": [
+      "cs.CV",
+      "cs.AI"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.17285.pdf",
+    "abs_url": "https://arxiv.org/abs/2612.17285",
+    "primary_category": "cs.CV"
+  },
+  {
+    "id": "2612.17284",
+    "title": "Video and World Models Should Understand the Arrow of Time, but Can Secretly Cheat with Compression Artifacts Instead",
+    "abstract": "Telling whether a video plays forward or backward, the Arrow of Time (AoT), is a natural test of temporal understanding in video and world models. We revisit evaluations of AoT and reveal that asymmetric video codec artifacts persist in videos and their embeddings, providing shortcuts to solving the AoT. To investigate reliance on these cues, we introduce two complementary approaches: COCOCHAOS measures sensitivity to video codec information, and AoT Codec-Free evaluates performance when video codec cues are unavailable. Using two common evaluation paradigms, probing and violation of expectation, we find that AoT assessment is sensitive to video codec artifacts, suggesting that some performance previously attributed to semantic AoT understanding may instead arise from video codec shortcuts. Code is available at https://github.com/gmum/aot-cheat.",
+    "authors": [
+      "Jessica Bader",
+      "Mateusz Pach",
+      "Serge Belongie",
+      "Bartosz Zieliński",
+      "Dawid Rymarczyk"
+    ],
+    "published": "2026-12-10",
+    "updated": "2026-12-10",
+    "categories": [
+      "cs.CV",
+      "cs.AI",
+      "cs.LG"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.17284.pdf",
+    "abs_url": "https://arxiv.org/abs/2612.17284",
+    "primary_category": "cs.CV"
+  }
+]
