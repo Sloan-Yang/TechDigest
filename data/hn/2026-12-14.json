@@ -1,0 +1,98 @@
+[
+  {
+    "id": 50882876,
+    "title": "I’m leaving Canonical and planning to support open source software in Namibia",
+    "url": "https://vurt.org/articles/leaving-canonical/",
+    "text": "",
+    "score": 410,
+    "comments": 97,
+    "by": "lumpa",
+    "time": 1797204679,
+    "hn_url": "https://news.ycombinator.com/item?id=50882876",
+    "relevance_score": 0
+  },
+  {
+    "id": 50880229,
+    "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
+    "url": "https://gravitylinux.org/blog/m4-release/",
+    "text": "",
+    "score": 546,
+    "comments": 243,
+    "by": "ADevWithAnIdea",
+    "time": 1797190798,
+    "hn_url": "https://news.ycombinator.com/item?id=50880229",
+    "relevance_score": 0
+  },
+  {
+    "id": 50843049,
+    "title": "Cryptography for normies – A brief primer on keys, tactics, and threats",
+    "url": "https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai",
+    "text": "",
+    "score": 32,
+    "comments": 8,
+    "by": "aghuang",
+    "time": 1796931170,
+    "hn_url": "https://news.ycombinator.com/item?id=50843049",
+    "relevance_score": 0
+  },
+  {
+    "id": 50887013,
+    "title": "An Update from Woolworths Group",
+    "url": "https://www.woolworthsgroup.com.au/au/en/our-newsroom/media-releases/latest-news/2026/woolworths-group-cyber-incident-update.html",
+    "text": "",
+    "score": 19,
+    "comments": 11,
+    "by": "geoffbp",
+    "time": 1797236291,
+    "hn_url": "https://news.ycombinator.com/item?id=50887013",
+    "relevance_score": 0
+  },
+  {
+    "id": 50880426,
+    "title": "Ask HN: What are you working on? (December 2026)",
+    "url": "",
+    "text": "What are you working on? What have you been curious about lately?",
+    "score": 280,
+    "comments": 922,
+    "by": "david927",
+    "time": 1797191917,
+    "hn_url": "https://news.ycombinator.com/item?id=50880426",
+    "relevance_score": 0
+  },
+  {
+    "id": 50854572,
+    "title": "Show HN: A logic puzzle game where you guide lasers with mirrors and portals",
+    "url": "https://lasergrid.app/?from=rd-hn2",
+    "text": "The concept of the game is figuring out how to guide lasers to their objectives using mirrors and later other mechanics like beam splitters, portals, linked grids and more.<p>The game has an added element of finding the solution that gets every star, which requires using all pieces on the board, and there’s only one such solution per level.<p>If the introduction levels are too slow for you, you can give the daily puzzles a try. The daily puzzles come with 3 modes:<p>- Standard: a puzzle like the chapter levels, but with all mechanics allowed (excluding linked grids)<p>- Speed: a challenge to see how fast you can solve the puzzle. Only a solution with every star stops the timer. See how you compare to other players that day<p>- Hardcore: the laser device starts out disabled, but other pieces can still be rotated. The positions of the lasers are known, but you don’t know which of the four possible directions they&#x27;re pointing. Only one direction is the correct one and will solve the puzzle with every star. Can you find it?<p>Each chapter takes place in a different world, with its own artwork and music. As you play, you collect runes that will open a portal to the next world, with the goal of returning to your home world.<p>Game development:\nThe levels are created procedurally with a generator and filtered by a set of rules and conditions, the levels are picked by an agent judge panel and then finally reviewed by me before being put into the game. This was honestly the most challenging part. AI doesn’t understand well what “fun” and “challenging” means to a human, and these concepts are also hard to put into concrete metrics that you can measure. It took a lot of playtesting and iterations to get right.<p>I’m still working on improving the game, so any feedback is appreciated!<p>AI disclosure: the code is written with Claude Code, and I’ve used ChatGPT’s image generator for artwork. The sounds are created on Elevenlabs and the music with Google Flow Music.",
+    "score": 85,
+    "comments": 45,
+    "by": "tommygamedev",
+    "time": 1797003663,
+    "hn_url": "https://news.ycombinator.com/item?id=50854572",
+    "relevance_score": 0
+  },
+  {
+    "id": 50839932,
+    "title": "The SØPHIA Android app can spot undercover cop cars using WiFi and Bluetooth",
+    "url": "https://www.thedrive.com/news/your-phone-can-spot-undercover-cop-cars-for-you-using-wifi-and-bluetooth",
+    "text": "",
+    "score": 359,
+    "comments": 154,
+    "by": "leephillips",
+    "time": 1796918076,
+    "hn_url": "https://news.ycombinator.com/item?id=50839932",
+    "relevance_score": 0
+  },
+  {
+    "id": 50851402,
+    "title": "Ancient DNA shows no sign of modern dog breeds until the Middle Ages",
+    "url": "https://arstechnica.com/science/2026/12/europes-dog-breeds-can-be-traced-back-to-the-middle-ages/",
+    "text": "",
+    "score": 175,
+    "comments": 105,
+    "by": "vintagedave",
+    "time": 1796987324,
+    "hn_url": "https://news.ycombinator.com/item?id=50851402",
+    "relevance_score": 0
+  }
+]
