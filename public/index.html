@@ -313,10 +313,10 @@
     </header>
 
     <div class="page-hero">
-        <div class="page-date">📅 2026-12-14</div>
+        <div class="page-date">📅 2026-12-15</div>
         <h2>每日精选 · arXiv · Hacker News · GitHub Trending</h2>
         <p class="page-stats">
-            计算机视觉: 3 | 机器人: 2
+            计算机视觉: 4 | eess.IV: 1
             <a href="archive.html">归档 →</a>
         </p>
     </div>
@@ -328,15 +328,15 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge">计算机视觉</span>
-          <span class="paper-id">2612.19038</span>
+          <span class="paper-id">2612.22951</span>
         </div>
         
       </div>
       <h3 class="paper-title">
-        <a href="https://arxiv.org/abs/2612.19038" target="_blank">ArcheOne-3D: Grounding Any 3D Object in the Wild</a>
+        <a href="https://arxiv.org/abs/2612.22951" target="_blank">Just-in-Time Worlds: An Agentic World Model That Grows Where You Go</a>
       </h3>
       
-      <p class="paper-authors">Dingkang Liang, Sifan Tu, Yilin Zhao, Luofei Tan, Xin Zhou 等 (8 位作者)</p>
+      <p class="paper-authors">Canyu Zhao, Xunzhi Xiang, Zhu Yu, Wenbo Hu, Kunhao Liu 等 (13 位作者)</p>
       
       <div class="paper-summary">
         
@@ -346,12 +346,12 @@
       
       <details class="paper-abstract">
         <summary>查看原文摘要</summary>
-        <p>Multimodal large language models (MLLMs) have established a general-purpose interface for visual-language understanding, enabling strong performance across various vision tasks. However, most existing MLLMs remain fundamentally 2D-centric. These paradigms are insufficient for spatial intelligence systems that must interact with the physical world, where instructions should relate to objects in 3D. We present ArcheOne-3D, a 3D-native MLLM that extends the MLLM paradigm from 2D image-language understanding to instruction-guided 3D object grounding. Given an image and a natural-language instruction, ArcheOne-3D identifies the objects referred to by the instruction and directly outputs structured 3D bounding boxes. Moreover, it can interpret depth input to further enhance spatial perception. To support this capability, we introduce four natural language instruction-based 3D grounding tasks alongside conventional tasks using labels and 2D prompts, covering semantic reasoning and spatial understanding. We build a large-scale dataset spanning these tasks, containing 858K images and depth maps, 4.69M 3D boxes, and 8.50M instruction-response pairs, with an average of 5.47 boxes per image. Extensive experiments across seven instruction types and four grounding benchmarks show that ArcheOne-3D outperforms specialist monocular 3D grounding models and spatial understanding models, demonstrating strong instruction understanding and spatial localization capabilities. Notably, VLA models built on ArcheOne-3D improve the success rate on RoboTwin2.0 by 4.2%, highlighting its potential for downstream task transformation. The code is available at https://github.com/ArcheOne-AI/ArcheOne-3D.</p>
+        <p>We aim for a world that is not authored in advance but grows wherever the user goes. Such a just-in-time world must create new regions before the user arrives, respond to interactions, and keep evolving outside the current view. Video models generate realistic detail but keep no explicit world state to preserve such changes, whereas coding agents can build and update explicit worlds but cannot practically model every surface and motion in real time. Combining the two requires an interface that agents can construct fast enough to stay ahead of the user and video models can learn from, yet existing proxies such as coarse meshes are slow to build online and costly to pair with real videos for training. Our key insight is that agents only need to specify object-level spatial intent, leaving detailed geometry, appearance, and motion to video priors. Based on this insight, we propose JiT-World, an agentic world model that connects coding agents and a streaming video model through 2D boxes. Agents build 3D boxes and programs for NPCs on demand, and a world engine executes them and projects the boxes into 2D under the user's camera. The video model generates each clip from these 2D boxes together with past clips retrieved by camera pose. Because 2D boxes can be tracked from in-the-wild videos, the video model learns this without expensive 3D annotations or scene reconstruction. Experiments show that JiT-World brings on-demand world construction, persistent user and NPC interaction, and out-of-sight dynamics into one continuously explorable world, which neither video models nor coding agents achieve alone. By delegating world construction and behavior to coding agents and visual realization to video models, JiT-World can directly benefit from future progress in both, with stronger agents building richer and more interactive worlds and stronger video models rendering them more realistically.</p>
       </details>
       
       <div class="paper-links">
-        <a href="https://arxiv.org/abs/2612.19038" target="_blank" class="link-btn">📄 arXiv</a>
-        <a href="https://arxiv.org/pdf/2612.19038.pdf" target="_blank" class="link-btn">📥 PDF</a>
+        <a href="https://arxiv.org/abs/2612.22951" target="_blank" class="link-btn">📄 arXiv</a>
+        <a href="https://arxiv.org/pdf/2612.22951.pdf" target="_blank" class="link-btn">📥 PDF</a>
       </div>
     </article>
     
@@ -360,15 +360,15 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge">计算机视觉</span>
-          <span class="paper-id">2612.19037</span>
+          <span class="paper-id">2612.22942</span>
         </div>
         
       </div>
       <h3 class="paper-title">
-        <a href="https://arxiv.org/abs/2612.19037" target="_blank">SCHetch: Benchmarking VLMs for Verifiable PCB Schematic Reconstruction from Images</a>
+        <a href="https://arxiv.org/abs/2612.22942" target="_blank">Track Action Model: Repurposing a 3D Point Tracker as a Generalizable Manipulation Policy</a>
       </h3>
       
-      <p class="paper-authors">Qinpei Luo, Ruichun Ma, Xinyu Zhang, Lili Qiu</p>
+      <p class="paper-authors">Jini Yang, Chenglin Cui, Seungryong Kim, Changjae Oh</p>
       
       <div class="paper-summary">
         
@@ -378,44 +378,12 @@
       
       <details class="paper-abstract">
         <summary>查看原文摘要</summary>
-        <p>Vision-language models (VLMs) have made promising progress in visual understanding, but it remains under-explored how well they can understand complex visual artifacts and construct practical engineering designs. We introduce SCHetch, a benchmark for verifiable printed circuit board (PCB) schematic reconstruction from images, which comprises 2171 samples from real hardware designs. Reconstructing PCB schematic artifacts from images requires several capabilities together. The model must first recognize the hundreds of visual elements in the reference image, including circuit symbols, net labels and wiring connections, then reason about the relationships between these elements, before generating the structured Python code that produces native KiCad schematic designs to complete an end-to-end engineering workflow. We evaluate 13 representative VLMs on SCHetch in terms of symbol retrieval, electrical rule compliance, layout overlap, and netlist accuracy. Our results show that even the strongest models struggle to reproduce circuit connectivity faithfully. The best model, GPT-6-Astra, achieves a mean netlist Jaccard of only 51.9% for retrieval-mode reconstruction. We find that the errors exist at several steps in the reconstruction pipeline. These findings highlight how complex engineering tasks require a composition of VLM capabilities and provide a challenging end-to-end test of capabilities.</p>
+        <p>We present Track Action Model (TAM), which repurposes a pretrained video-diffusion 3D point tracker into a manipulation policy. From a single RGB-D observation and an instruction, TAM forecasts dense 3D scene motion anchored to the initial scene, and its action head reads these motion latents at task-relevant points to predict a complete sequence of robot poses and gripper commands. Trained only on synthetic data, TAM transfers zero-shot to real-world tasks with occlusion, distractors, and pouring, outperforming a video-generation pipeline and a simulation-trained VLM-based policy. With ten demonstrations, it learns new tasks and adapts to layouts where all baselines fail. Keeping dense track supervision during action learning improves both forecasting accuracy and task success.</p>
       </details>
       
       <div class="paper-links">
-        <a href="https://arxiv.org/abs/2612.19037" target="_blank" class="link-btn">📄 arXiv</a>
-        <a href="https://arxiv.org/pdf/2612.19037.pdf" target="_blank" class="link-btn">📥 PDF</a>
-      </div>
-    </article>
-    
-
-    <article class="paper-card">
-      <div class="paper-header">
-        <div class="left-header">
-          <span class="category-badge">机器人</span>
-          <span class="paper-id">2612.19034</span>
-        </div>
-        
-      </div>
-      <h3 class="paper-title">
-        <a href="https://arxiv.org/abs/2612.19034" target="_blank">PLAMI: Efficient Robot Agents for Long-Horizon Manipulation</a>
-      </h3>
-      
-      <p class="paper-authors">Sara Pieri, Paul Pacaud, Josef Sivic, Shizhe Chen, Cordelia Schmid</p>
-      
-      <div class="paper-summary">
-        
-        
-        
-      </div>
-      
-      <details class="paper-abstract">
-        <summary>查看原文摘要</summary>
-        <p>Vision-language-action models (VLAs) provide efficient action execution but remain limited in long-horizon reasoning and failure recovery. General-purpose agents offer complementary reasoning and adaptation capabilities, yet direct robot control incurs substantial inference overhead. Combining these approaches requires an effective interface for coordinating execution, feedback, and recovery. We introduce PLAMI, an agentic framework that PLAns, Monitors, and Intervenes with a frozen VLA policy. It delegates subtasks to the policy and constructs structured execution reports and compact visual summaries to assess progress and diagnose failures. When execution fails, the agent decides whether to retry the policy or make targeted corrections through direct control. This enables our approach to exploit efficient learned motor skills while selectively engaging more costly agent-driven manipulation. All decisions rely solely on robot-accessible information, without privileged environment state or task success signals. We evaluate PLAMI on RoboCasa365, RoboVoLo, and a real UR5 robot. Our approach achieves state-of-the-art performance, with particularly strong gains on long-horizon tasks. On RoboCasa365, PLAMI improves task success by 16.7 points while reducing inference cost by a factor of 3.6 compared with an agent using basic observation and control tools. Extensive ablations demonstrate the benefits of execution feedback for monitoring and selective intervention.</p>
-      </details>
-      
-      <div class="paper-links">
-        <a href="https://arxiv.org/abs/2612.19034" target="_blank" class="link-btn">📄 arXiv</a>
-        <a href="https://arxiv.org/pdf/2612.19034.pdf" target="_blank" class="link-btn">📥 PDF</a>
+        <a href="https://arxiv.org/abs/2612.22942" target="_blank" class="link-btn">📄 arXiv</a>
+        <a href="https://arxiv.org/pdf/2612.22942.pdf" target="_blank" class="link-btn">📥 PDF</a>
       </div>
     </article>
     
@@ -424,15 +392,15 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge">计算机视觉</span>
-          <span class="paper-id">2612.19012</span>
+          <span class="paper-id">2612.22925</span>
         </div>
         
       </div>
       <h3 class="paper-title">
-        <a href="https://arxiv.org/abs/2612.19012" target="_blank">FaceDiP: Identity-Level Differential Privacy for Massive Scale Open-Set Face Recognition</a>
+        <a href="https://arxiv.org/abs/2612.22925" target="_blank">GenMap: Scaling Feed-Forward 3D Reconstruction with Video Generative Priors</a>
       </h3>
       
-      <p class="paper-authors">Ünsal Öztürk, Hatef Otroshi Shahreza, Sébastien Marcel</p>
+      <p class="paper-authors">Qi Wu, Tarasha Khurana, Deva Ramanan, Khiem Vuong</p>
       
       <div class="paper-summary">
         
@@ -442,12 +410,12 @@
       
       <details class="paper-abstract">
         <summary>查看原文摘要</summary>
-        <p>Face recognition (FR) models are trained on millions of images, which creates potential privacy risks for the people in the training data. Differential privacy (DP) limits how much any single entry of the training data can change the trained model, up to a privacy budget $(\varepsilon, δ)$. We propose FaceDiP, which pretrains an FR backbone on synthetic identities and then fine-tunes this backbone under DP on real identities by forming groups of identities with a public hash and clipping the gradients per group, with a person and all of their images as the unit of privacy accounting. Unlike regular FR training, FaceDiP computes margin losses over ad-hoc prototypes estimated from the images of each training step, instead of storing class centers. We pretrain FaceDiP on eight synthetic datasets and fine-tune on WebFace42M, to our knowledge the largest FR training under an identity-level DP guarantee. FaceDiP raises the true match rate of its pretrained backbone to 90.31% at a false match rate of $10^{-4}$ on IJB-C at $\varepsilon=8$, with an accuracy of 99.37% on LFW. At equal budget and compute, FaceDiP exceeds the best of six prior methods by 3.32% at this false match rate on IJB-C. We will release source code.</p>
+        <p>Most multi-view feed-forward 3D reconstruction models build on image encoders pretrained through self-distillation (e.g., DINO). We show that video diffusion models offer a stronger foundation for scaling 3D reconstruction, delivering greater gains in geometric accuracy as pretrained model capacity increases. Video generation provides scalable self-supervision for learning relationships across observations, but transferring these priors to multi-view geometric prediction requires an effective architecture. We introduce GenMap, a feed-forward model that combines pretrained video diffusion transformers with direct geometric decoding to jointly predict scene geometry, camera poses, intrinsics, and metric scale from sparse, unposed images in a single forward pass. Using the same training data, geometric supervision, and training schedule, video diffusion backbones ranging from 1.3B to 14B parameters exhibit substantially steeper accuracy improvements than DINO-initialized MapAnything models spanning 0.3B to 6.7B. After further training on the same datasets as MapAnything (Apache), our 14B model achieves the best pointmap accuracy in MapAnything's published benchmark, surpassing VGGT-$Ω$, Depth Anything 3, and MapAnything in both two- and four-view reconstruction. It reduces average pointmap error by over 30% relative to MapAnything (Apache) while seeing substantially fewer training images. These results establish video generative pretraining as a practical foundation for scaling feed-forward 3D reconstruction. Project page: https://gen-map.github.io/</p>
       </details>
       
       <div class="paper-links">
-        <a href="https://arxiv.org/abs/2612.19012" target="_blank" class="link-btn">📄 arXiv</a>
-        <a href="https://arxiv.org/pdf/2612.19012.pdf" target="_blank" class="link-btn">📥 PDF</a>
+        <a href="https://arxiv.org/abs/2612.22925" target="_blank" class="link-btn">📄 arXiv</a>
+        <a href="https://arxiv.org/pdf/2612.22925.pdf" target="_blank" class="link-btn">📥 PDF</a>
       </div>
     </article>
     
@@ -455,16 +423,16 @@
     <article class="paper-card">
       <div class="paper-header">
         <div class="left-header">
-          <span class="category-badge">机器人</span>
-          <span class="paper-id">2612.19001</span>
+          <span class="category-badge">计算机视觉</span>
+          <span class="paper-id">2612.22924</span>
         </div>
         
       </div>
       <h3 class="paper-title">
-        <a href="https://arxiv.org/abs/2612.19001" target="_blank">Monocular-Inertial Multi-Gate State Estimation for Real-Time Autonomous Drone Racing</a>
+        <a href="https://arxiv.org/abs/2612.22924" target="_blank">Surround: Camera-Controllable 360° Video Generation from Sparse Views via Persistent 3D Conditioning</a>
       </h3>
       
-      <p class="paper-authors">Rodrigo Da-Silva-Gomez, Javier Melero-Deza, Rafael Perez-Segui, Miguel Fernandez-Cortizas, Martín Molina 等 (6 位作者)</p>
+      <p class="paper-authors">Khiem Vuong, Nikhil Keetha, Johannes Schönberger, Lorenzo Bertoni, Christian Richardt 等 (10 位作者)</p>
       
       <div class="paper-summary">
         
@@ -474,12 +442,44 @@
       
       <details class="paper-abstract">
         <summary>查看原文摘要</summary>
-        <p>Autonomous drone racing requires traversing a known sequence of gates at high speed while localizing onboard without GPS, where small errors rapidly lead to failure. Visual-inertial odometry (VIO), the standard solution, accumulates drift and degrades under motion blur in aggressive flight. Gates at known positions can remove this drift, as each detection provides an absolute, drift-free geometric constraint. Several recent systems still keep VIO alongside the gates, with its cost and blur sensitivity, while gate-only pipelines are limited by how precisely gates are detected and how fully their geometry is used. We present a gate-only real-time system using just a monocular rolling-shutter camera and an inertial measurement unit, with three contributions. First, we introduce a gate-corner detector trained predominantly on synthetic imagery, with domain adaptation to bridge the sim-to-real gap and a keypoint loss for geometric precision. Second, we propose a multi-gate global Perspective-n-Point formulation that fuses the corners of all visible gates into a single, well-conditioned pose. Third, we develop a dual-state Kalman filter that compensates for perception latency and shields the flight controller from the abrupt corrections of sparse updates. On a public high-speed racing dataset, the system achieves decimetre-level accuracy, comparable to the strongest prior monocular approach but without a VIO front-end, whereas inertial and visual-inertial baselines drift by metres. A robustness study shows graceful degradation as detections worsen. Deployed onboard at the Abu Dhabi Autonomous Racing League (A2RL), the system ran in real time and completed full multi-lap races from qualifying to the finals.</p>
+        <p>Generating camera-controllable 360° video from a few perspective images enables immersive exploration of real-world scenes. Existing novel-view synthesis (NVS) methods often combine 3D reconstruction with video diffusion priors, but generate perspective videos with a narrow field of view. Current 360° generative models either perform only panoramic outpainting or require a panorama as input, so they cannot use multiple unordered perspective images. We propose Surround, which generates camera-controllable 360° video from a variable number of unordered perspective images by fine-tuning a pretrained video diffusion model with minimal changes. Like recent perspective methods, Surround conditions on point-cloud renders instead of Plucker rays for more accurate camera control with less post-training. Perspective renders become empty when the camera leaves the input field of view, but 360° renders tend to keep the reconstructed points in view and thus continue to guide Surround. As the renders are sparse and lack appearance detail, Surround also takes the input images as context. We further distill Surround into a few-step autoregressive generator that streams long 360° video at up to 6.8 frames per second. Surround outperforms perspective NVS methods as well as a perspective version of itself, and produces temporally consistent videos, which we attribute to generating the whole scene at once. It also surpasses existing 360° generative methods in video quality and camera control, and its videos yield better 3D Gaussian Splatting reconstructions than those of perspective methods.</p>
       </details>
       
       <div class="paper-links">
-        <a href="https://arxiv.org/abs/2612.19001" target="_blank" class="link-btn">📄 arXiv</a>
-        <a href="https://arxiv.org/pdf/2612.19001.pdf" target="_blank" class="link-btn">📥 PDF</a>
+        <a href="https://arxiv.org/abs/2612.22924" target="_blank" class="link-btn">📄 arXiv</a>
+        <a href="https://arxiv.org/pdf/2612.22924.pdf" target="_blank" class="link-btn">📥 PDF</a>
+      </div>
+    </article>
+    
+
+    <article class="paper-card">
+      <div class="paper-header">
+        <div class="left-header">
+          <span class="category-badge">eess.IV</span>
+          <span class="paper-id">2612.22915</span>
+        </div>
+        
+      </div>
+      <h3 class="paper-title">
+        <a href="https://arxiv.org/abs/2612.22915" target="_blank">TorchTomo: Differentiable Scan Geometry for CT Self-Calibration and Motion Recovery</a>
+      </h3>
+      
+      <p class="paper-authors">Mehmet Ozan Unal, Hasan Taşkın, Metin Ertas, Isa Yildirim</p>
+      
+      <div class="paper-summary">
+        
+        
+        
+      </div>
+      
+      <details class="paper-abstract">
+        <summary>查看原文摘要</summary>
+        <p>Computed tomography (CT) reconstruction assumes a known scan geometry, but a center-of-rotation offset or patient motion violates this assumption and produces double or blurred edges. Prior work derives geometry gradients through filtered backprojection (FBP) and through forward and back projection for cone-beam rigid motion. We combine geometry gradients through a forward projector, its exact discrete adjoint (transpose), backprojection and FBP operators for 2D CT. We present TorchTomo, a PyTorch library for parallel-, fan- and cone-beam CT in which the per-view angles, detector and source shifts and fan distances are trainable parameters of all four operators; we evaluate it in 2D. Therefore, a reconstruction's own data consistency becomes a ground-truth-free objective for calibration and motion estimation. A geometry gradient through TorchTomo's CUDA backprojection takes 4.15 ms at 512 px and 360 views, 30 to 60 times faster than an existing differentiable backprojector, and its projector and adjoint agree to a dot-test defect of about $10^{-10}$, against about $10^{-4}$ for widely used toolboxes. On measured scans of six objects, center-of-rotation calibration follows known detector shifts within 0.031 bins and is as accurate as a fine grid search while running 2.5 to 3.5 times faster. In simulated motion, jointly fitting per-view shifts and angles roughly halves the angle error, from $0.303^\circ$ to $0.162^\circ$ (Holm-corrected $p=6.4\times10^{-4}$). TorchTomo is open source at https://github.com/itu-biai/torchtomo.</p>
+      </details>
+      
+      <div class="paper-links">
+        <a href="https://arxiv.org/abs/2612.22915" target="_blank" class="link-btn">📄 arXiv</a>
+        <a href="https://arxiv.org/pdf/2612.22915.pdf" target="_blank" class="link-btn">📥 PDF</a>
       </div>
     </article>
     
@@ -488,18 +488,18 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge hn-badge">HN</span>
-          <span class="paper-id">▲ 410 &nbsp;💬 97</span>
+          <span class="paper-id">▲ 310 &nbsp;💬 184</span>
         </div>
         <span class="score-badge">推荐度 0/100</span>
       </div>
       <h3 class="paper-title">
-        <a href="https://news.ycombinator.com/item?id=50882876" target="_blank">I’m leaving Canonical and planning to support open source software in Namibia</a>
+        <a href="https://news.ycombinator.com/item?id=50903585" target="_blank">Principles of Loop Engineering</a>
       </h3>
-      <p class="paper-authors">by lumpa</p>
+      <p class="paper-authors">by goatley</p>
       
       <div class="paper-links">
-        <a href="https://news.ycombinator.com/item?id=50882876" target="_blank" class="link-btn">💬 HN 讨论</a>
-        <a href="https://vurt.org/articles/leaving-canonical/" target="_blank" class="link-btn">🔗 原文</a>
+        <a href="https://news.ycombinator.com/item?id=50903585" target="_blank" class="link-btn">💬 HN 讨论</a>
+        <a href="https://jonathannen.com/principles-of-loop-engineering/" target="_blank" class="link-btn">🔗 原文</a>
       </div>
     </article>
     
@@ -507,18 +507,18 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge hn-badge">HN</span>
-          <span class="paper-id">▲ 546 &nbsp;💬 243</span>
+          <span class="paper-id">▲ 28 &nbsp;💬 10</span>
         </div>
         <span class="score-badge">推荐度 0/100</span>
       </div>
       <h3 class="paper-title">
-        <a href="https://news.ycombinator.com/item?id=50880229" target="_blank">Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release</a>
+        <a href="https://news.ycombinator.com/item?id=50905922" target="_blank">Perplexity: The Browser in the Agent API</a>
       </h3>
-      <p class="paper-authors">by ADevWithAnIdea</p>
+      <p class="paper-authors">by gmays</p>
       
       <div class="paper-links">
-        <a href="https://news.ycombinator.com/item?id=50880229" target="_blank" class="link-btn">💬 HN 讨论</a>
-        <a href="https://gravitylinux.org/blog/m4-release/" target="_blank" class="link-btn">🔗 原文</a>
+        <a href="https://news.ycombinator.com/item?id=50905922" target="_blank" class="link-btn">💬 HN 讨论</a>
+        <a href="https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api" target="_blank" class="link-btn">🔗 原文</a>
       </div>
     </article>
     
@@ -526,18 +526,18 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge hn-badge">HN</span>
-          <span class="paper-id">▲ 32 &nbsp;💬 8</span>
+          <span class="paper-id">▲ 81 &nbsp;💬 46</span>
         </div>
         <span class="score-badge">推荐度 0/100</span>
       </div>
       <h3 class="paper-title">
-        <a href="https://news.ycombinator.com/item?id=50843049" target="_blank">Cryptography for normies – A brief primer on keys, tactics, and threats</a>
+        <a href="https://news.ycombinator.com/item?id=50887502" target="_blank">Polish Diacritics: How To?</a>
       </h3>
-      <p class="paper-authors">by aghuang</p>
+      <p class="paper-authors">by pndy</p>
       
       <div class="paper-links">
-        <a href="https://news.ycombinator.com/item?id=50843049" target="_blank" class="link-btn">💬 HN 讨论</a>
-        <a href="https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai" target="_blank" class="link-btn">🔗 原文</a>
+        <a href="https://news.ycombinator.com/item?id=50887502" target="_blank" class="link-btn">💬 HN 讨论</a>
+        <a href="https://www.twardoch.com/download/polishhowto/index.html" target="_blank" class="link-btn">🔗 原文</a>
       </div>
     </article>
     
@@ -545,36 +545,17 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge hn-badge">HN</span>
-          <span class="paper-id">▲ 19 &nbsp;💬 11</span>
+          <span class="paper-id">▲ 26 &nbsp;💬 22</span>
         </div>
         <span class="score-badge">推荐度 0/100</span>
       </div>
       <h3 class="paper-title">
-        <a href="https://news.ycombinator.com/item?id=50887013" target="_blank">An Update from Woolworths Group</a>
+        <a href="https://news.ycombinator.com/item?id=50906074" target="_blank">Ask HN: How do I stop getting dumber</a>
       </h3>
-      <p class="paper-authors">by geoffbp</p>
+      <p class="paper-authors">by akapadia4</p>
       
       <div class="paper-links">
-        <a href="https://news.ycombinator.com/item?id=50887013" target="_blank" class="link-btn">💬 HN 讨论</a>
-        <a href="https://www.woolworthsgroup.com.au/au/en/our-newsroom/media-releases/latest-news/2026/woolworths-group-cyber-incident-update.html" target="_blank" class="link-btn">🔗 原文</a>
-      </div>
-    </article>
-    
-    <article class="paper-card hn-card" style="border-left: 3px solid var(--hn-color);">
-      <div class="paper-header">
-        <div class="left-header">
-          <span class="category-badge hn-badge">HN</span>
-          <span class="paper-id">▲ 280 &nbsp;💬 922</span>
-        </div>
-        <span class="score-badge">推荐度 0/100</span>
-      </div>
-      <h3 class="paper-title">
-        <a href="https://news.ycombinator.com/item?id=50880426" target="_blank">Ask HN: What are you working on? (December 2026)</a>
-      </h3>
-      <p class="paper-authors">by david927</p>
-      
-      <div class="paper-links">
-        <a href="https://news.ycombinator.com/item?id=50880426" target="_blank" class="link-btn">💬 HN 讨论</a>
+        <a href="https://news.ycombinator.com/item?id=50906074" target="_blank" class="link-btn">💬 HN 讨论</a>
         
       </div>
     </article>
@@ -583,18 +564,18 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge hn-badge">HN</span>
-          <span class="paper-id">▲ 85 &nbsp;💬 45</span>
+          <span class="paper-id">▲ 93 &nbsp;💬 28</span>
         </div>
         <span class="score-badge">推荐度 0/100</span>
       </div>
       <h3 class="paper-title">
-        <a href="https://news.ycombinator.com/item?id=50854572" target="_blank">Show HN: A logic puzzle game where you guide lasers with mirrors and portals</a>
+        <a href="https://news.ycombinator.com/item?id=50870037" target="_blank">Wisdom, believed to be the oldest wild bird, spotted on Hawaiian island</a>
       </h3>
-      <p class="paper-authors">by tommygamedev</p>
+      <p class="paper-authors">by 1659447091</p>
       
       <div class="paper-links">
-        <a href="https://news.ycombinator.com/item?id=50854572" target="_blank" class="link-btn">💬 HN 讨论</a>
-        <a href="https://lasergrid.app/?from=rd-hn2" target="_blank" class="link-btn">🔗 原文</a>
+        <a href="https://news.ycombinator.com/item?id=50870037" target="_blank" class="link-btn">💬 HN 讨论</a>
+        <a href="https://apnews.com/article/albatross-oldest-bird-hawaiian-islands-646731ead82f0d3abb03ade0481284b4" target="_blank" class="link-btn">🔗 原文</a>
       </div>
     </article>
     
@@ -602,18 +583,18 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge hn-badge">HN</span>
-          <span class="paper-id">▲ 359 &nbsp;💬 154</span>
+          <span class="paper-id">▲ 796 &nbsp;💬 375</span>
         </div>
         <span class="score-badge">推荐度 0/100</span>
       </div>
       <h3 class="paper-title">
-        <a href="https://news.ycombinator.com/item?id=50839932" target="_blank">The SØPHIA Android app can spot undercover cop cars using WiFi and Bluetooth</a>
+        <a href="https://news.ycombinator.com/item?id=50899404" target="_blank">GPT-6.3 Astra is a beast at video creation and 3D modeling</a>
       </h3>
-      <p class="paper-authors">by leephillips</p>
+      <p class="paper-authors">by bigwheels</p>
       
       <div class="paper-links">
-        <a href="https://news.ycombinator.com/item?id=50839932" target="_blank" class="link-btn">💬 HN 讨论</a>
-        <a href="https://www.thedrive.com/news/your-phone-can-spot-undercover-cop-cars-for-you-using-wifi-and-bluetooth" target="_blank" class="link-btn">🔗 原文</a>
+        <a href="https://news.ycombinator.com/item?id=50899404" target="_blank" class="link-btn">💬 HN 讨论</a>
+        <a href="https://simonwillison.net/2026/Dec/13/astra-is-a-beast/" target="_blank" class="link-btn">🔗 原文</a>
       </div>
     </article>
     
@@ -621,18 +602,37 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge hn-badge">HN</span>
-          <span class="paper-id">▲ 175 &nbsp;💬 105</span>
+          <span class="paper-id">▲ 25 &nbsp;💬 1</span>
         </div>
         <span class="score-badge">推荐度 0/100</span>
       </div>
       <h3 class="paper-title">
-        <a href="https://news.ycombinator.com/item?id=50851402" target="_blank">Ancient DNA shows no sign of modern dog breeds until the Middle Ages</a>
+        <a href="https://news.ycombinator.com/item?id=50866753" target="_blank">"Christmascene": A Christmas tree illuminated by quantum physics</a>
       </h3>
-      <p class="paper-authors">by vintagedave</p>
+      <p class="paper-authors">by andsoitis</p>
       
       <div class="paper-links">
-        <a href="https://news.ycombinator.com/item?id=50851402" target="_blank" class="link-btn">💬 HN 讨论</a>
-        <a href="https://arstechnica.com/science/2026/12/europes-dog-breeds-can-be-traced-back-to-the-middle-ages/" target="_blank" class="link-btn">🔗 原文</a>
+        <a href="https://news.ycombinator.com/item?id=50866753" target="_blank" class="link-btn">💬 HN 讨论</a>
+        <a href="https://www.admin.ch/en/newnsb/zxLuwCDmpUy5" target="_blank" class="link-btn">🔗 原文</a>
+      </div>
+    </article>
+    
+    <article class="paper-card hn-card" style="border-left: 3px solid var(--hn-color);">
+      <div class="paper-header">
+        <div class="left-header">
+          <span class="category-badge hn-badge">HN</span>
+          <span class="paper-id">▲ 15 &nbsp;💬 0</span>
+        </div>
+        <span class="score-badge">推荐度 0/100</span>
+      </div>
+      <h3 class="paper-title">
+        <a href="https://news.ycombinator.com/item?id=50905672" target="_blank">This Weight Does Not Spark Joy</a>
+      </h3>
+      <p class="paper-authors">by hasheddan</p>
+      
+      <div class="paper-links">
+        <a href="https://news.ycombinator.com/item?id=50905672" target="_blank" class="link-btn">💬 HN 讨论</a>
+        <a href="https://ianbarber.blog/2026/11/18/this-weight-does-not-spark-joy/" target="_blank" class="link-btn">🔗 原文</a>
       </div>
     </article>
     
@@ -640,28 +640,15 @@
     <article class="paper-card gh-card" style="border-left: 3px solid var(--gh-color);">
       <div class="paper-header">
         <div class="left-header">
-          <span class="category-badge gh-badge">Rust</span>
-          <span class="paper-id">⭐ 40,477 &nbsp;+202 today</span>
+          <span class="category-badge gh-badge">TypeScript</span>
+          <span class="paper-id">⭐ 106,160 &nbsp;+3188 today</span>
         </div>
         <span class="score-badge">推荐度 85/100</span>
       </div>
       <h3 class="paper-title">
-        <a href="https://github.com/sponsors/AlexsJones" target="_blank">sponsors/AlexsJones</a>
+        <a href="https://github.com/heygen-com/hyperframes" target="_blank">heygen-com/hyperframes</a>
       </h3>
-      <p class="paper-authors">Sponsor
-    
-  
-
-
-
-      
-            
-    
-
-    
-
-        
-          Star
+      <p class="paper-authors">Star
 
 
   
@@ -672,15 +659,15 @@
 
 
       
-        AlexsJones /
+        heygen-com /
 
-      llmfit  
+      hyperframes  
 
     
-      Hundreds of models &amp; providers. One command to find what runs on your hardware.</p>
+      Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.</p>
       
       <div class="paper-links">
-        <a href="https://github.com/sponsors/AlexsJones" target="_blank" class="link-btn">⭐ GitHub</a>
+        <a href="https://github.com/heygen-com/hyperframes" target="_blank" class="link-btn">⭐ GitHub</a>
       </div>
     </article>
     
@@ -688,7 +675,7 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge gh-badge">Python</span>
-          <span class="paper-id">⭐ 271,942 &nbsp;+576 today</span>
+          <span class="paper-id">⭐ 272,770 &nbsp;+671 today</span>
         </div>
         <span class="score-badge">推荐度 70/100</span>
       </div>
@@ -721,96 +708,15 @@
     <article class="paper-card gh-card" style="border-left: 3px solid var(--gh-color);">
       <div class="paper-header">
         <div class="left-header">
-          <span class="category-badge gh-badge">TypeScript</span>
-          <span class="paper-id">⭐ 94,584 &nbsp;+604 today</span>
-        </div>
-        <span class="score-badge">推荐度 50/100</span>
-      </div>
-      <h3 class="paper-title">
-        <a href="https://github.com/koala73/worldmonitor" target="_blank">koala73/worldmonitor</a>
-      </h3>
-      <p class="paper-authors">Star
-
-
-  
-
-  
-    
-    
-
-
-      
-        koala73 /
-
-      worldmonitor  
-
-    
-      Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.</p>
-      
-      <div class="paper-links">
-        <a href="https://github.com/koala73/worldmonitor" target="_blank" class="link-btn">⭐ GitHub</a>
-      </div>
-    </article>
-    
-    <article class="paper-card gh-card" style="border-left: 3px solid var(--gh-color);">
-      <div class="paper-header">
-        <div class="left-header">
-          <span class="category-badge gh-badge">TypeScript</span>
-          <span class="paper-id">⭐ 53,729 &nbsp;+83 today</span>
-        </div>
-        <span class="score-badge">推荐度 40/100</span>
-      </div>
-      <h3 class="paper-title">
-        <a href="https://github.com/KeygraphHQ/shannon" target="_blank">KeygraphHQ/shannon</a>
-      </h3>
-      <p class="paper-authors">Star
-
-
-  
-
-  
-    
-    
-
-
-      
-        KeygraphHQ /
-
-      shannon  
-
-    
-      Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.</p>
-      
-      <div class="paper-links">
-        <a href="https://github.com/KeygraphHQ/shannon" target="_blank" class="link-btn">⭐ GitHub</a>
-      </div>
-    </article>
-    
-    <article class="paper-card gh-card" style="border-left: 3px solid var(--gh-color);">
-      <div class="paper-header">
-        <div class="left-header">
           <span class="category-badge gh-badge">JavaScript</span>
-          <span class="paper-id">⭐ 212,734 &nbsp;+1316 today</span>
+          <span class="paper-id">⭐ 8,986 &nbsp;+62 today</span>
         </div>
-        <span class="score-badge">推荐度 30/100</span>
+        <span class="score-badge">推荐度 60/100</span>
       </div>
       <h3 class="paper-title">
-        <a href="https://github.com/sponsors/DietrichGebert" target="_blank">sponsors/DietrichGebert</a>
+        <a href="https://github.com/openai/plugins" target="_blank">openai/plugins</a>
       </h3>
-      <p class="paper-authors">Sponsor
-    
-  
-
-
-
-      
-            
-    
-
-    
-
-        
-          Star
+      <p class="paper-authors">Star
 
 
   
@@ -821,15 +727,15 @@
 
 
       
-        DietrichGebert /
+        openai /
 
-      ponytail  
+      plugins  
 
     
-      Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.</p>
+      OpenAI Plugins</p>
       
       <div class="paper-links">
-        <a href="https://github.com/sponsors/DietrichGebert" target="_blank" class="link-btn">⭐ GitHub</a>
+        <a href="https://github.com/openai/plugins" target="_blank" class="link-btn">⭐ GitHub</a>
       </div>
     </article>
     
@@ -837,7 +743,7 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge gh-badge">Python</span>
-          <span class="paper-id">⭐ 49,223 &nbsp;+67 today</span>
+          <span class="paper-id">⭐ 49,356 &nbsp;+109 today</span>
         </div>
         <span class="score-badge">推荐度 30/100</span>
       </div>
@@ -870,47 +776,13 @@
     <article class="paper-card gh-card" style="border-left: 3px solid var(--gh-color);">
       <div class="paper-header">
         <div class="left-header">
-          <span class="category-badge gh-badge">JavaScript</span>
-          <span class="paper-id">⭐ 87,387 &nbsp;+820 today</span>
+          <span class="category-badge gh-badge">Shell</span>
+          <span class="paper-id">⭐ 338,281 &nbsp;+589 today</span>
         </div>
         <span class="score-badge">推荐度 20/100</span>
       </div>
       <h3 class="paper-title">
-        <a href="https://github.com/cloudflare/security-audit-skill" target="_blank">cloudflare/security-audit-skill</a>
-      </h3>
-      <p class="paper-authors">Star
-
-
-  
-
-  
-    
-    
-
-
-      
-        cloudflare /
-
-      security-audit-skill  
-
-    
-      A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings</p>
-      
-      <div class="paper-links">
-        <a href="https://github.com/cloudflare/security-audit-skill" target="_blank" class="link-btn">⭐ GitHub</a>
-      </div>
-    </article>
-    
-    <article class="paper-card gh-card" style="border-left: 3px solid var(--gh-color);">
-      <div class="paper-header">
-        <div class="left-header">
-          <span class="category-badge gh-badge">JavaScript</span>
-          <span class="paper-id">⭐ 39,768 &nbsp;+1059 today</span>
-        </div>
-        <span class="score-badge">推荐度 0/100</span>
-      </div>
-      <h3 class="paper-title">
-        <a href="https://github.com/sponsors/mksglu" target="_blank">sponsors/mksglu</a>
+        <a href="https://github.com/sponsors/obra" target="_blank">sponsors/obra</a>
       </h3>
       <p class="paper-authors">Sponsor
     
@@ -936,15 +808,117 @@
 
 
       
-        mksglu /
+        obra /
 
-      context-mode  
+      superpowers  
 
     
-      Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.</p>
+      An agentic skills framework &amp; software development methodology that works.</p>
       
       <div class="paper-links">
-        <a href="https://github.com/sponsors/mksglu" target="_blank" class="link-btn">⭐ GitHub</a>
+        <a href="https://github.com/sponsors/obra" target="_blank" class="link-btn">⭐ GitHub</a>
+      </div>
+    </article>
+    
+    <article class="paper-card gh-card" style="border-left: 3px solid var(--gh-color);">
+      <div class="paper-header">
+        <div class="left-header">
+          <span class="category-badge gh-badge">Python</span>
+          <span class="paper-id">⭐ 15,226 &nbsp;+1689 today</span>
+        </div>
+        <span class="score-badge">推荐度 0/100</span>
+      </div>
+      <h3 class="paper-title">
+        <a href="https://github.com/BitterSecurity/Decepticon" target="_blank">BitterSecurity/Decepticon</a>
+      </h3>
+      <p class="paper-authors">Star
+
+
+  
+
+  
+    
+    
+
+
+      
+        BitterSecurity /
+
+      Decepticon  
+
+    
+      Autonomous Hacking Agent for Red Team</p>
+      
+      <div class="paper-links">
+        <a href="https://github.com/BitterSecurity/Decepticon" target="_blank" class="link-btn">⭐ GitHub</a>
+      </div>
+    </article>
+    
+    <article class="paper-card gh-card" style="border-left: 3px solid var(--gh-color);">
+      <div class="paper-header">
+        <div class="left-header">
+          <span class="category-badge gh-badge">Rust</span>
+          <span class="paper-id">⭐ 13,667 &nbsp;+1215 today</span>
+        </div>
+        <span class="score-badge">推荐度 0/100</span>
+      </div>
+      <h3 class="paper-title">
+        <a href="https://github.com/horizon-rust/horizon" target="_blank">horizon-rust/horizon</a>
+      </h3>
+      <p class="paper-authors">Star
+
+
+  
+
+  
+    
+    
+
+
+      
+        horizon-rust /
+
+      horizon  
+
+    
+      Minecraft 26.3 rewritten in Rust.</p>
+      
+      <div class="paper-links">
+        <a href="https://github.com/horizon-rust/horizon" target="_blank" class="link-btn">⭐ GitHub</a>
+      </div>
+    </article>
+    
+    <article class="paper-card gh-card" style="border-left: 3px solid var(--gh-color);">
+      <div class="paper-header">
+        <div class="left-header">
+          <span class="category-badge gh-badge">TypeScript</span>
+          <span class="paper-id">⭐ 17,081 &nbsp;+2655 today</span>
+        </div>
+        <span class="score-badge">推荐度 0/100</span>
+      </div>
+      <h3 class="paper-title">
+        <a href="https://github.com/twobirdsfly/Hentai-Park" target="_blank">twobirdsfly/Hentai-Park</a>
+      </h3>
+      <p class="paper-authors">Star
+
+
+  
+
+  
+    
+    
+
+
+      
+        twobirdsfly /
+
+      Hentai-Park  
+
+    
+      跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls</p>
+      
+      <div class="paper-links">
+        <a href="https://github.com/twobirdsfly/Hentai-Park" target="_blank" class="link-btn">⭐ GitHub</a>
       </div>
     </article>
     
