@@ -1,0 +1,119 @@
+[
+  {
+    "id": "2612.27231",
+    "title": "Noisy Latent Semantics Matter: Pushing the Reconstruction-Diffusability Frontier of VAEs for Multimodal Synthesis",
+    "abstract": "The variational autoencoder (VAE), a core component of latent diffusion models, is widely believed to suffer from a reconstruction-diffusability dilemma. Recent work has shown that aligning its clean latents with pretrained representations mitigates this tension. We further argue that improving the representations of noisy latents is the key to pushing the reconstruction-diffusability frontier. Guided by this insight, we design noisy semantic learning, which uses a semantic denoiser to align noisy latents with pretrained representations. We identify and overcome four obstacles (information hacking, high-noise bias, clean-target confusion, and channel imbalance), unlocking its potential to shift the trade-off. Moreover, we establish a principle for choosing and even combining representation targets: a target that excels at an understanding task (e.g., text, motion, faces, or hands) helps improve the corresponding diffusability. With these designs, our NoLA (Noisy Latent Alignment) VAEs substantially raise the reconstruction-diffusability upper bound for both images and videos against community-released VAEs. The approach also extends naturally to other modalities such as speech.",
+    "authors": [
+      "Shilong Zhang",
+      "Shoufa Chen",
+      "Yatai Ji",
+      "Hui Ding",
+      "Wei Peng",
+      "Fanny Yang",
+      "Lu Guo",
+      "Mindi Yuan",
+      "Wei Liu",
+      "Ping Luo"
+    ],
+    "published": "2026-12-16",
+    "updated": "2026-12-16",
+    "categories": [
+      "cs.CV",
+      "cs.AI",
+      "cs.MM"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.27231.pdf",
+    "abs_url": "https://arxiv.org/abs/2612.27231",
+    "primary_category": "cs.CV"
+  },
+  {
+    "id": "2612.27229",
+    "title": "Cardea: Learning How Much Robot Policies Should Rely on Imagination",
+    "abstract": "Joint video-action models, or world action models, generate an imagined future with each action chunk, which their actions attend to. The joint-modeling policy always fully relies on it and the video-free policy never does, yet neither is best on every task. We present Cardea, which learns how much to rely on the imagined future in each state. An imagination gate scales the attention from action tokens to the imagined future and leaves the future itself unchanged. Its two ends recover the two fixed policies exactly, and training only at these ends yields plausible actions at every gate in between. A lightweight gate policy, learned from task success on top of the frozen model, then sets the gate before each action chunk. On RoboTwin 2.0, Cardea reaches a success rate of 63.8% on seven hard tasks, outperforming the best endpoint policies (59.7%) and best-of-three fixed gate oracle (61.3%). On a real robot, Cardea (45%) also outperforms both fixed policies (25.0% and 30.0%). Moreover, the learned gates reveal how the reliance on the imagined future changes as the state evolves. Code and models will be released at https://orangesodahub.github.io/Cardea/",
+    "authors": [
+      "Xiuyu Yang",
+      "Haoyu Zhen",
+      "Yuncong Yang",
+      "Junyi Cao",
+      "Xueyang Yu",
+      "Chuang Gan"
+    ],
+    "published": "2026-12-16",
+    "updated": "2026-12-16",
+    "categories": [
+      "cs.RO",
+      "cs.CV"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.27229.pdf",
+    "abs_url": "https://arxiv.org/abs/2612.27229",
+    "primary_category": "cs.RO"
+  },
+  {
+    "id": "2612.27228",
+    "title": "OpenVGL: Multi-view Pre-training Enables Efficient Visual Geometry Learning",
+    "abstract": "Feed-forward visual geometry models have steadily improved by training on ever-larger 3D-labeled datasets, with recent systems using millions of annotated sequences. However, such data is costly to obtain, and often proprietary, making these systems difficult to reproduce and study. We hypothesize that generalizable visual geometry prediction need not rely on large-scale 3D supervision, i.e., multi-view representations can be learned from abundant videos without 3D annotations, and then adapted for 3D prediction with a modest amount of labeled data. Specifically, we pre-train a multi-view transformer on millions of clips from existing video datasets using dense correspondence prediction as the sole objective, and find that the learned features match or outperform those from other pre-training objectives across several downstream tasks e.g. scene flow and robot action prediction. We then adapt this backbone using only 50K publicly available 3D-labeled sequences, and the resulting model, OpenVGL, matches or outperforms state-of-the-art models trained on millions of 3D-labeled sequences. OpenVGL thus provides a fully open and efficient recipe for visual geometry learning, which we hope allows the community to better study and improve these models.",
+    "authors": [
+      "Zhongxiao Cong",
+      "Alan Z. Song",
+      "Andrew Owens",
+      "Shubham Tulsiani"
+    ],
+    "published": "2026-12-16",
+    "updated": "2026-12-16",
+    "categories": [
+      "cs.CV"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.27228.pdf",
+    "abs_url": "https://arxiv.org/abs/2612.27228",
+    "primary_category": "cs.CV"
+  },
+  {
+    "id": "2612.27226",
+    "title": "MOSAIC: Benchmarking Late-Bound Robotic Manipulation",
+    "abstract": "Humans often experience daily events without knowing which details a later request will need. Motivated by this, we formulate late-bound manipulation, where a robot collects experience before receiving its task instruction. In this setting, the current observation alone is insufficient, and only a task-dependent part of history is useful. Existing memory policies typically process the full history, yet more history is not better. Irrelevant past events distract execution while driving up GPU memory use and latency. To this end, prior methods commonly compress the entire history, which is lossy and drops fine details before the task is known. To study this problem, we introduce MOSAIC, a benchmark that pairs a shared history and starting state with different later instructions, along with ground-truth annotations of the relevant events. We further introduce ReWAM, a sparse-retrieval framework for world-action modeling, with three baselines (ReWAM-Native, ReWAM-Sup, and ReWAM-Agent). Each baseline retains detailed visual history in memory and reads a few task-relevant chunks at inference. Experiments show that full-history conditioning works for simple tasks, whereas temporal, relational, and trajectory tasks benefit from selective recall. Controlled interventions further separate failures in finding past evidence from failures in using it, while sparse access keeps inference latency nearly constant over long histories.",
+    "authors": [
+      "Tingyi Yang",
+      "Yinghua Zhou",
+      "Hao Gu",
+      "Hao Dong",
+      "Maulik Bhatt",
+      "Thang Vu",
+      "Charles Ochoa",
+      "Rowan McAllister",
+      "Igor Vasiljevic",
+      "Vitor Guizilini",
+      "Junjie Ye",
+      "Yue Wang"
+    ],
+    "published": "2026-12-16",
+    "updated": "2026-12-16",
+    "categories": [
+      "cs.RO",
+      "cs.AI",
+      "cs.CV"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.27226.pdf",
+    "abs_url": "https://arxiv.org/abs/2612.27226",
+    "primary_category": "cs.RO"
+  },
+  {
+    "id": "2612.27224",
+    "title": "NanoRelive: Interactive Video Replay in Real Time",
+    "abstract": "Interacting with a captured video requires faithful visual feedback as users change the camera, revisit moments, and edit objects. We present NanoRelive, a framework for real-time video replay across diverse real-world scenes. Our key insight is to store the world in an editable scene proxy and compact scene tokens, making high-fidelity replay a lightweight refinement task after each interaction. A shared scene builder predicts geometry, constructs a Gaussian proxy analytically, and aggregates source observations into compact scene tokens. These tokens provide global context in fewer tokens, while the rendered proxy guides one-step synthesis. Joint image and geometry supervision adapts the shared representation for generation while preserving geometric capabilities. Editing the Gaussian proxy provides object control through the same refinement interface. Across static and dynamic tasks, NanoRelive synthesizes novel views at 43 FPS, with 20.9x the rendering throughput and 43% less peak GPU memory than InSpatio 1.5.",
+    "authors": [
+      "Yue Chen",
+      "Xingyu Chen",
+      "Kaicheng Yu",
+      "Gerard Pons-Moll",
+      "Yuliang Xiu"
+    ],
+    "published": "2026-12-16",
+    "updated": "2026-12-16",
+    "categories": [
+      "cs.CV"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.27224.pdf",
+    "abs_url": "https://arxiv.org/abs/2612.27224",
+    "primary_category": "cs.CV"
+  }
+]

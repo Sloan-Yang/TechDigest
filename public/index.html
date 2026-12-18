@@ -313,10 +313,10 @@
     </header>
 
     <div class="page-hero">
-        <div class="page-date">📅 2026-12-16</div>
+        <div class="page-date">📅 2026-12-18</div>
         <h2>每日精选 · arXiv · Hacker News · GitHub Trending</h2>
         <p class="page-stats">
-            计算机视觉: 5
+            计算机视觉: 3 | 机器人: 2
             <a href="archive.html">归档 →</a>
         </p>
     </div>
@@ -328,15 +328,15 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge">计算机视觉</span>
-          <span class="paper-id">2612.25148</span>
+          <span class="paper-id">2612.27231</span>
         </div>
         
       </div>
       <h3 class="paper-title">
-        <a href="https://arxiv.org/abs/2612.25148" target="_blank">ReSight: Agentic Tracking for Referring Video Object Segmentation</a>
+        <a href="https://arxiv.org/abs/2612.27231" target="_blank">Noisy Latent Semantics Matter: Pushing the Reconstruction-Diffusability Frontier of VAEs for Multimodal Synthesis</a>
       </h3>
       
-      <p class="paper-authors">Ardalan Aryashad, Parsa Razmara, Tina Khezresmaeilzadeh, Sajjad Ghiasvand, Seyedarmin Azizi</p>
+      <p class="paper-authors">Shilong Zhang, Shoufa Chen, Yatai Ji, Hui Ding, Wei Peng 等 (10 位作者)</p>
       
       <div class="paper-summary">
         
@@ -346,12 +346,44 @@
       
       <details class="paper-abstract">
         <summary>查看原文摘要</summary>
-        <p>Referring video object segmentation aims to segment and follow the object described by a sentence throughout a video. A tracker must preserve the target's identity through motion, disappearance, and interactions with similar objects, since a mistaken association can persist across many frames. We present a training-free agentic framework that equips a multimodal large language model with tools to look, track, and reconsider. The agent combines visual inspection, point-based mask editing, track propagation, and editable written memory to follow the original referring expression. Current predictions and a short visual history inform its decisions, while its notes record observations, uncertainty, and plans for subsequent checks. It can review a corrected mask, reconsider its target choice, mark the target as absent, and choose when to inspect again. The tracker produces a mask for every frame between inspections. During inference, the agent uses only current and past observations, receives no annotations, and cannot revise predictions already emitted. Unlike approaches that select evidence from the complete video before answering, our framework allows the agent to reconsider its track as the video unfolds. We evaluate the framework on ReasonVOS, MeViS, and Long-RVOS. The framework achieves 79.6% J&F on ReasonVOS, 88.1% on MeViS, and 77.1% on Long-RVOS. In a controlled study on a set of ReasonVOS videos with Qwen3-VL-8B, later decisions yield an absolute J&F gain of 7.5 percentage points over propagating the same initial selection without further intervention. This result highlights the value of revisiting target identity and acting on new visual evidence throughout a video.</p>
+        <p>The variational autoencoder (VAE), a core component of latent diffusion models, is widely believed to suffer from a reconstruction-diffusability dilemma. Recent work has shown that aligning its clean latents with pretrained representations mitigates this tension. We further argue that improving the representations of noisy latents is the key to pushing the reconstruction-diffusability frontier. Guided by this insight, we design noisy semantic learning, which uses a semantic denoiser to align noisy latents with pretrained representations. We identify and overcome four obstacles (information hacking, high-noise bias, clean-target confusion, and channel imbalance), unlocking its potential to shift the trade-off. Moreover, we establish a principle for choosing and even combining representation targets: a target that excels at an understanding task (e.g., text, motion, faces, or hands) helps improve the corresponding diffusability. With these designs, our NoLA (Noisy Latent Alignment) VAEs substantially raise the reconstruction-diffusability upper bound for both images and videos against community-released VAEs. The approach also extends naturally to other modalities such as speech.</p>
       </details>
       
       <div class="paper-links">
-        <a href="https://arxiv.org/abs/2612.25148" target="_blank" class="link-btn">📄 arXiv</a>
-        <a href="https://arxiv.org/pdf/2612.25148.pdf" target="_blank" class="link-btn">📥 PDF</a>
+        <a href="https://arxiv.org/abs/2612.27231" target="_blank" class="link-btn">📄 arXiv</a>
+        <a href="https://arxiv.org/pdf/2612.27231.pdf" target="_blank" class="link-btn">📥 PDF</a>
+      </div>
+    </article>
+    
+
+    <article class="paper-card">
+      <div class="paper-header">
+        <div class="left-header">
+          <span class="category-badge">机器人</span>
+          <span class="paper-id">2612.27229</span>
+        </div>
+        
+      </div>
+      <h3 class="paper-title">
+        <a href="https://arxiv.org/abs/2612.27229" target="_blank">Cardea: Learning How Much Robot Policies Should Rely on Imagination</a>
+      </h3>
+      
+      <p class="paper-authors">Xiuyu Yang, Haoyu Zhen, Yuncong Yang, Junyi Cao, Xueyang Yu 等 (6 位作者)</p>
+      
+      <div class="paper-summary">
+        
+        
+        
+      </div>
+      
+      <details class="paper-abstract">
+        <summary>查看原文摘要</summary>
+        <p>Joint video-action models, or world action models, generate an imagined future with each action chunk, which their actions attend to. The joint-modeling policy always fully relies on it and the video-free policy never does, yet neither is best on every task. We present Cardea, which learns how much to rely on the imagined future in each state. An imagination gate scales the attention from action tokens to the imagined future and leaves the future itself unchanged. Its two ends recover the two fixed policies exactly, and training only at these ends yields plausible actions at every gate in between. A lightweight gate policy, learned from task success on top of the frozen model, then sets the gate before each action chunk. On RoboTwin 2.0, Cardea reaches a success rate of 63.8% on seven hard tasks, outperforming the best endpoint policies (59.7%) and best-of-three fixed gate oracle (61.3%). On a real robot, Cardea (45%) also outperforms both fixed policies (25.0% and 30.0%). Moreover, the learned gates reveal how the reliance on the imagined future changes as the state evolves. Code and models will be released at https://orangesodahub.github.io/Cardea/</p>
+      </details>
+      
+      <div class="paper-links">
+        <a href="https://arxiv.org/abs/2612.27229" target="_blank" class="link-btn">📄 arXiv</a>
+        <a href="https://arxiv.org/pdf/2612.27229.pdf" target="_blank" class="link-btn">📥 PDF</a>
       </div>
     </article>
     
@@ -360,15 +392,15 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge">计算机视觉</span>
-          <span class="paper-id">2612.25145</span>
+          <span class="paper-id">2612.27228</span>
         </div>
         
       </div>
       <h3 class="paper-title">
-        <a href="https://arxiv.org/abs/2612.25145" target="_blank">MapSplat: Feed-Forward Geometry Beyond Visible Surfaces</a>
+        <a href="https://arxiv.org/abs/2612.27228" target="_blank">OpenVGL: Multi-view Pre-training Enables Efficient Visual Geometry Learning</a>
       </h3>
       
-      <p class="paper-authors">Mehar Khurana, Nikhil Keetha, Khiem Vuong, Marcel Schreiber, Tarasha Khurana 等 (6 位作者)</p>
+      <p class="paper-authors">Zhongxiao Cong, Alan Z. Song, Andrew Owens, Shubham Tulsiani</p>
       
       <div class="paper-summary">
         
@@ -378,12 +410,44 @@
       
       <details class="paper-abstract">
         <summary>查看原文摘要</summary>
-        <p>Multi-view feed-forward networks have revolutionized the field of geometric reconstruction, typically by predicting depth (or point) maps and cameras for each of N input views. These methods are inherently 2.5D in that they are trained to predict only visible surfaces in each input view, with no signal to infer occluded geometry. We introduce MapSplat, an approach for extending feed-forward geometry engines to predict partially-occluded surfaces, or "2.6D" reconstructions. Our key insight is that instead of supervising individual 3D point predictions, we can instead predict 3D (Gaussian) primitives that can be differentiably rendered into depth maps and supervised with depth map losses beyond the visible extent. Because our 3D primitives are no longer individually supervised via a 1:1 mapping, they can potentially learn to model occluded geometry. To encourage this behavior, we train our models with rendering losses across N input views and K additional nearby views. From this perspective, differentiable rendering can be seen as a mechanism for "cheaply" scaling multi-view geometry predictions from N views into as if it were N+K inputs. In practice, we train MapSplat by adding a lightweight Gaussian prediction head to an existing N-view geometry predictor (MapAnything) and efficiently applying N+K depth rendering losses via splatting. While only requiring a small-scale training on ScanNet++V2, MapSplat achieves a 24% improvement in novel-region depth estimation over existing geometry estimators when evaluated on ScanNet++V2, ETH3D, and TartanAirV2.</p>
+        <p>Feed-forward visual geometry models have steadily improved by training on ever-larger 3D-labeled datasets, with recent systems using millions of annotated sequences. However, such data is costly to obtain, and often proprietary, making these systems difficult to reproduce and study. We hypothesize that generalizable visual geometry prediction need not rely on large-scale 3D supervision, i.e., multi-view representations can be learned from abundant videos without 3D annotations, and then adapted for 3D prediction with a modest amount of labeled data. Specifically, we pre-train a multi-view transformer on millions of clips from existing video datasets using dense correspondence prediction as the sole objective, and find that the learned features match or outperform those from other pre-training objectives across several downstream tasks e.g. scene flow and robot action prediction. We then adapt this backbone using only 50K publicly available 3D-labeled sequences, and the resulting model, OpenVGL, matches or outperforms state-of-the-art models trained on millions of 3D-labeled sequences. OpenVGL thus provides a fully open and efficient recipe for visual geometry learning, which we hope allows the community to better study and improve these models.</p>
       </details>
       
       <div class="paper-links">
-        <a href="https://arxiv.org/abs/2612.25145" target="_blank" class="link-btn">📄 arXiv</a>
-        <a href="https://arxiv.org/pdf/2612.25145.pdf" target="_blank" class="link-btn">📥 PDF</a>
+        <a href="https://arxiv.org/abs/2612.27228" target="_blank" class="link-btn">📄 arXiv</a>
+        <a href="https://arxiv.org/pdf/2612.27228.pdf" target="_blank" class="link-btn">📥 PDF</a>
+      </div>
+    </article>
+    
+
+    <article class="paper-card">
+      <div class="paper-header">
+        <div class="left-header">
+          <span class="category-badge">机器人</span>
+          <span class="paper-id">2612.27226</span>
+        </div>
+        
+      </div>
+      <h3 class="paper-title">
+        <a href="https://arxiv.org/abs/2612.27226" target="_blank">MOSAIC: Benchmarking Late-Bound Robotic Manipulation</a>
+      </h3>
+      
+      <p class="paper-authors">Tingyi Yang, Yinghua Zhou, Hao Gu, Hao Dong, Maulik Bhatt 等 (12 位作者)</p>
+      
+      <div class="paper-summary">
+        
+        
+        
+      </div>
+      
+      <details class="paper-abstract">
+        <summary>查看原文摘要</summary>
+        <p>Humans often experience daily events without knowing which details a later request will need. Motivated by this, we formulate late-bound manipulation, where a robot collects experience before receiving its task instruction. In this setting, the current observation alone is insufficient, and only a task-dependent part of history is useful. Existing memory policies typically process the full history, yet more history is not better. Irrelevant past events distract execution while driving up GPU memory use and latency. To this end, prior methods commonly compress the entire history, which is lossy and drops fine details before the task is known. To study this problem, we introduce MOSAIC, a benchmark that pairs a shared history and starting state with different later instructions, along with ground-truth annotations of the relevant events. We further introduce ReWAM, a sparse-retrieval framework for world-action modeling, with three baselines (ReWAM-Native, ReWAM-Sup, and ReWAM-Agent). Each baseline retains detailed visual history in memory and reads a few task-relevant chunks at inference. Experiments show that full-history conditioning works for simple tasks, whereas temporal, relational, and trajectory tasks benefit from selective recall. Controlled interventions further separate failures in finding past evidence from failures in using it, while sparse access keeps inference latency nearly constant over long histories.</p>
+      </details>
+      
+      <div class="paper-links">
+        <a href="https://arxiv.org/abs/2612.27226" target="_blank" class="link-btn">📄 arXiv</a>
+        <a href="https://arxiv.org/pdf/2612.27226.pdf" target="_blank" class="link-btn">📥 PDF</a>
       </div>
     </article>
     
@@ -392,15 +456,15 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge">计算机视觉</span>
-          <span class="paper-id">2612.25141</span>
+          <span class="paper-id">2612.27224</span>
         </div>
         
       </div>
       <h3 class="paper-title">
-        <a href="https://arxiv.org/abs/2612.25141" target="_blank">SafeUMM: Safety Alignment of Unified Multimodal Models with Learned Refinement and Utility-Aware Rewards</a>
+        <a href="https://arxiv.org/abs/2612.27224" target="_blank">NanoRelive: Interactive Video Replay in Real Time</a>
       </h3>
       
-      <p class="paper-authors">Viet Nguyen, Chi Tran, Anh Nguyen, Vishal M. Patel</p>
+      <p class="paper-authors">Yue Chen, Xingyu Chen, Kaicheng Yu, Gerard Pons-Moll, Yuliang Xiu</p>
       
       <div class="paper-summary">
         
@@ -410,76 +474,12 @@
       
       <details class="paper-abstract">
         <summary>查看原文摘要</summary>
-        <p>Unified multimodal models (UMMs) integrate multimodal understanding and image generation within a single model, but improving safety across both capabilities while preserving utility remains challenging. Our analysis shows that directly optimizing both tasks with GRPO and safety rewards improves understanding safety but does not improve image safety, whereas zero-shot prompt rewriting improves image safety but weakens generation quality on benign prompts. We propose SafeUMM, a safety alignment framework for UMMs that combines learned prompt refinement with utility-aware reward design. SafeUMM uses the model's understanding ability to rewrite harmful generation requests into safer alternatives before image synthesis, while leaving benign requests unchanged. To guide this process, we design rewards that balance safety with helpfulness, preservation of benign intent, and image faithfulness. These rewards discourage the model from achieving safety by discarding useful content. Understanding, refinement, and generation are jointly optimized with GRPO using separate advantages for each branch. Experiments on Janus-Pro and BAGEL show that SafeUMM improves safety in both understanding and generation while largely preserving their general capabilities.</p>
+        <p>Interacting with a captured video requires faithful visual feedback as users change the camera, revisit moments, and edit objects. We present NanoRelive, a framework for real-time video replay across diverse real-world scenes. Our key insight is to store the world in an editable scene proxy and compact scene tokens, making high-fidelity replay a lightweight refinement task after each interaction. A shared scene builder predicts geometry, constructs a Gaussian proxy analytically, and aggregates source observations into compact scene tokens. These tokens provide global context in fewer tokens, while the rendered proxy guides one-step synthesis. Joint image and geometry supervision adapts the shared representation for generation while preserving geometric capabilities. Editing the Gaussian proxy provides object control through the same refinement interface. Across static and dynamic tasks, NanoRelive synthesizes novel views at 43 FPS, with 20.9x the rendering throughput and 43% less peak GPU memory than InSpatio 1.5.</p>
       </details>
       
       <div class="paper-links">
-        <a href="https://arxiv.org/abs/2612.25141" target="_blank" class="link-btn">📄 arXiv</a>
-        <a href="https://arxiv.org/pdf/2612.25141.pdf" target="_blank" class="link-btn">📥 PDF</a>
-      </div>
-    </article>
-    
-
-    <article class="paper-card">
-      <div class="paper-header">
-        <div class="left-header">
-          <span class="category-badge">计算机视觉</span>
-          <span class="paper-id">2612.25140</span>
-        </div>
-        
-      </div>
-      <h3 class="paper-title">
-        <a href="https://arxiv.org/abs/2612.25140" target="_blank">Tour the World Using Internet Photos</a>
-      </h3>
-      
-      <p class="paper-authors">Laith Tahboub, Vinayak Gupta, Hadi Alzayer, Jia-Bin Huang</p>
-      
-      <div class="paper-summary">
-        
-        
-        
-      </div>
-      
-      <details class="paper-abstract">
-        <summary>查看原文摘要</summary>
-        <p>Rendering smooth flythroughs from a few Internet photos is hard: the photos cover the scene sparsely and vary in lighting, weather, and transient content. Reconstruction methods are faithful to the observed views but require dense view coverage, while generative models produce sharp frames but can hallucinate. We present WorldTour, a method that generates long, camera-controlled videos in the appearance of a chosen reference photo, without per-scene optimization. We fine-tune a pretrained video world model to condition on the reference photo, the supporting photos, and its own generated frames, using both point-cloud projections and a spatial memory. The model takes scene structure from all photos, appearance from the reference, and temporal continuity from the generated frames. To learn these roles, we train on multiview captures, editing the supporting photos to vary lighting, weather, season, and transient objects while keeping the reference and target video unchanged. On MegaScenes, WorldTour produces coherent flythroughs, including full 360-degree orbits. On both the NeRF-OSR and Wild DL3DV datasets, WorldTour achieves favorable results compared with state-of-the-art methods.</p>
-      </details>
-      
-      <div class="paper-links">
-        <a href="https://arxiv.org/abs/2612.25140" target="_blank" class="link-btn">📄 arXiv</a>
-        <a href="https://arxiv.org/pdf/2612.25140.pdf" target="_blank" class="link-btn">📥 PDF</a>
-      </div>
-    </article>
-    
-
-    <article class="paper-card">
-      <div class="paper-header">
-        <div class="left-header">
-          <span class="category-badge">计算机视觉</span>
-          <span class="paper-id">2612.25139</span>
-        </div>
-        
-      </div>
-      <h3 class="paper-title">
-        <a href="https://arxiv.org/abs/2612.25139" target="_blank">BanDiT: Pruning Frozen Diffusion Transformers Once for Any Budget</a>
-      </h3>
-      
-      <p class="paper-authors">Walter Simoncini, Dheeraj Varghese, Pedro M. P. Curvo, Gertjan J. Burghouts, Cees G. M. Snoek</p>
-      
-      <div class="paper-summary">
-        
-        
-        
-      </div>
-      
-      <details class="paper-abstract">
-        <summary>查看原文摘要</summary>
-        <p>Diffusion Transformers (DiTs) incur high inference costs by evaluating a large network at every sampling step. Pruning reduces this cost, but existing methods either correct the pretrained weights separately for each target sparsity, or train the network itself to support several sparsities. We propose BanDiT (Budget-adaptive nested DiT), which makes a pretrained DiT elastic while keeping its weights frozen. BanDiT ranks the components of the network by their effect on the generated sample, the endpoint of the sampling trajectory, and obtains any sparsity by removing the lowest-ranked units first. Every sparsity is thus served by the same weights, and can change from one sampling step to the next. To recover the quality lost to pruning, we train a small adapter with 0.9% of the parameters, conditioned on the current sparsity. On ImageNet 256x256, a single frozen DiT-XL/2 with 40% of its compute removed reaches near-dense quality and outperforms pruning methods that correct the weights separately for each sparsity.</p>
-      </details>
-      
-      <div class="paper-links">
-        <a href="https://arxiv.org/abs/2612.25139" target="_blank" class="link-btn">📄 arXiv</a>
-        <a href="https://arxiv.org/pdf/2612.25139.pdf" target="_blank" class="link-btn">📥 PDF</a>
+        <a href="https://arxiv.org/abs/2612.27224" target="_blank" class="link-btn">📄 arXiv</a>
+        <a href="https://arxiv.org/pdf/2612.27224.pdf" target="_blank" class="link-btn">📥 PDF</a>
       </div>
     </article>
     
@@ -488,18 +488,18 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge hn-badge">HN</span>
-          <span class="paper-id">▲ 666 &nbsp;💬 164</span>
+          <span class="paper-id">▲ 937 &nbsp;💬 254</span>
         </div>
         <span class="score-badge">推荐度 0/100</span>
       </div>
       <h3 class="paper-title">
-        <a href="https://news.ycombinator.com/item?id=50912948" target="_blank">Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]</a>
+        <a href="https://news.ycombinator.com/item?id=50940325" target="_blank">Mistral 5 Nano and Flash</a>
       </h3>
-      <p class="paper-authors">by zdw</p>
+      <p class="paper-authors">by terramex</p>
       
       <div class="paper-links">
-        <a href="https://news.ycombinator.com/item?id=50912948" target="_blank" class="link-btn">💬 HN 讨论</a>
-        <a href="https://www.youtube.com/watch?v=1Lka-hNXP74" target="_blank" class="link-btn">🔗 原文</a>
+        <a href="https://news.ycombinator.com/item?id=50940325" target="_blank" class="link-btn">💬 HN 讨论</a>
+        <a href="https://mistral.ai/news/mistral-5/" target="_blank" class="link-btn">🔗 原文</a>
       </div>
     </article>
     
@@ -507,18 +507,18 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge hn-badge">HN</span>
-          <span class="paper-id">▲ 2177 &nbsp;💬 1085</span>
+          <span class="paper-id">▲ 1252 &nbsp;💬 352</span>
         </div>
         <span class="score-badge">推荐度 0/100</span>
       </div>
       <h3 class="paper-title">
-        <a href="https://news.ycombinator.com/item?id=50906571" target="_blank">Researcher releases iOS zero-day after no response from Apple</a>
+        <a href="https://news.ycombinator.com/item?id=50936183" target="_blank">Bill C-22's passage is a generational mistake</a>
       </h3>
-      <p class="paper-authors">by edent</p>
+      <p class="paper-authors">by laurex</p>
       
       <div class="paper-links">
-        <a href="https://news.ycombinator.com/item?id=50906571" target="_blank" class="link-btn">💬 HN 讨论</a>
-        <a href="https://github.com/lostfnm/hotd0g" target="_blank" class="link-btn">🔗 原文</a>
+        <a href="https://news.ycombinator.com/item?id=50936183" target="_blank" class="link-btn">💬 HN 讨论</a>
+        <a href="https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake" target="_blank" class="link-btn">🔗 原文</a>
       </div>
     </article>
     
@@ -526,18 +526,18 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge hn-badge">HN</span>
-          <span class="paper-id">▲ 216 &nbsp;💬 138</span>
+          <span class="paper-id">▲ 266 &nbsp;💬 64</span>
         </div>
         <span class="score-badge">推荐度 0/100</span>
       </div>
       <h3 class="paper-title">
-        <a href="https://news.ycombinator.com/item?id=50914441" target="_blank">AI attack tools are making margin calls on tech debt</a>
+        <a href="https://news.ycombinator.com/item?id=50942394" target="_blank">Keycloak authentication bypass/account takeover vulnerability</a>
       </h3>
-      <p class="paper-authors">by notfried</p>
+      <p class="paper-authors">by mahmoudimus</p>
       
       <div class="paper-links">
-        <a href="https://news.ycombinator.com/item?id=50914441" target="_blank" class="link-btn">💬 HN 讨论</a>
-        <a href="https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/" target="_blank" class="link-btn">🔗 原文</a>
+        <a href="https://news.ycombinator.com/item?id=50942394" target="_blank" class="link-btn">💬 HN 讨论</a>
+        <a href="https://nvd.nist.gov/vuln/detail/cve-2026-127227" target="_blank" class="link-btn">🔗 原文</a>
       </div>
     </article>
     
@@ -545,18 +545,18 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge hn-badge">HN</span>
-          <span class="paper-id">▲ 861 &nbsp;💬 310</span>
+          <span class="paper-id">▲ 29 &nbsp;💬 11</span>
         </div>
         <span class="score-badge">推荐度 0/100</span>
       </div>
       <h3 class="paper-title">
-        <a href="https://news.ycombinator.com/item?id=50909348" target="_blank">OpenPilot 1.0</a>
+        <a href="https://news.ycombinator.com/item?id=50945279" target="_blank">Mathocalypse Tracker</a>
       </h3>
-      <p class="paper-authors">by aghuang</p>
+      <p class="paper-authors">by frozenseven</p>
       
       <div class="paper-links">
-        <a href="https://news.ycombinator.com/item?id=50909348" target="_blank" class="link-btn">💬 HN 讨论</a>
-        <a href="https://blog.comma.ai/openpilot1.0/" target="_blank" class="link-btn">🔗 原文</a>
+        <a href="https://news.ycombinator.com/item?id=50945279" target="_blank" class="link-btn">💬 HN 讨论</a>
+        <a href="https://defensesindepth.bio/mathocalypse-tracker/" target="_blank" class="link-btn">🔗 原文</a>
       </div>
     </article>
     
@@ -564,18 +564,18 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge hn-badge">HN</span>
-          <span class="paper-id">▲ 372 &nbsp;💬 106</span>
+          <span class="paper-id">▲ 801 &nbsp;💬 467</span>
         </div>
         <span class="score-badge">推荐度 0/100</span>
       </div>
       <h3 class="paper-title">
-        <a href="https://news.ycombinator.com/item?id=50910525" target="_blank">Privacy and Security Notice: Health100 Personal Health Records Privacy Policy</a>
+        <a href="https://news.ycombinator.com/item?id=50936753" target="_blank">Goodbye Electron: Native desktop and web on Rune</a>
       </h3>
-      <p class="paper-authors">by sklargh</p>
+      <p class="paper-authors">by wondersky</p>
       
       <div class="paper-links">
-        <a href="https://news.ycombinator.com/item?id=50910525" target="_blank" class="link-btn">💬 HN 讨论</a>
-        <a href="https://www.health100.com/phr_privacy_policy" target="_blank" class="link-btn">🔗 原文</a>
+        <a href="https://news.ycombinator.com/item?id=50936753" target="_blank" class="link-btn">💬 HN 讨论</a>
+        <a href="https://opencode.ai/changelog/v2.6.0" target="_blank" class="link-btn">🔗 原文</a>
       </div>
     </article>
     
@@ -583,18 +583,18 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge hn-badge">HN</span>
-          <span class="paper-id">▲ 422 &nbsp;💬 121</span>
+          <span class="paper-id">▲ 317 &nbsp;💬 153</span>
         </div>
         <span class="score-badge">推荐度 0/100</span>
       </div>
       <h3 class="paper-title">
-        <a href="https://news.ycombinator.com/item?id=50911482" target="_blank">Gemini Decision 2</a>
+        <a href="https://news.ycombinator.com/item?id=50939439" target="_blank">1Password autofill leaked name, email and partial card numbers</a>
       </h3>
-      <p class="paper-authors">by ravenical</p>
+      <p class="paper-authors">by mkmk</p>
       
       <div class="paper-links">
-        <a href="https://news.ycombinator.com/item?id=50911482" target="_blank" class="link-btn">💬 HN 讨论</a>
-        <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/" target="_blank" class="link-btn">🔗 原文</a>
+        <a href="https://news.ycombinator.com/item?id=50939439" target="_blank" class="link-btn">💬 HN 讨论</a>
+        <a href="https://www.terra.security/blog/1leak-1password-autofill-leak" target="_blank" class="link-btn">🔗 原文</a>
       </div>
     </article>
     
@@ -602,18 +602,18 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge hn-badge">HN</span>
-          <span class="paper-id">▲ 332 &nbsp;💬 235</span>
+          <span class="paper-id">▲ 159 &nbsp;💬 16</span>
         </div>
         <span class="score-badge">推荐度 0/100</span>
       </div>
       <h3 class="paper-title">
-        <a href="https://news.ycombinator.com/item?id=50915069" target="_blank">I figured out how to handle cell phones in my classroom</a>
+        <a href="https://news.ycombinator.com/item?id=50942178" target="_blank">Magnolia, a free post-quantum CA operated in Europe</a>
       </h3>
-      <p class="paper-authors">by SLHamlet</p>
+      <p class="paper-authors">by toomuchtodo</p>
       
       <div class="paper-links">
-        <a href="https://news.ycombinator.com/item?id=50915069" target="_blank" class="link-btn">💬 HN 讨论</a>
-        <a href="https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved" target="_blank" class="link-btn">🔗 原文</a>
+        <a href="https://news.ycombinator.com/item?id=50942178" target="_blank" class="link-btn">💬 HN 讨论</a>
+        <a href="https://blog.magnolia-ca.eu/hello/" target="_blank" class="link-btn">🔗 原文</a>
       </div>
     </article>
     
@@ -621,18 +621,18 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge hn-badge">HN</span>
-          <span class="paper-id">▲ 13 &nbsp;💬 3</span>
+          <span class="paper-id">▲ 1828 &nbsp;💬 371</span>
         </div>
         <span class="score-badge">推荐度 0/100</span>
       </div>
       <h3 class="paper-title">
-        <a href="https://news.ycombinator.com/item?id=50873515" target="_blank">Myths of Maths: The Golden Ratio</a>
+        <a href="https://news.ycombinator.com/item?id=50924121" target="_blank">Internet Friends</a>
       </h3>
-      <p class="paper-authors">by vismit2000</p>
+      <p class="paper-authors">by bergie</p>
       
       <div class="paper-links">
-        <a href="https://news.ycombinator.com/item?id=50873515" target="_blank" class="link-btn">💬 HN 讨论</a>
-        <a href="https://plus.maths.org/myths-maths-golden-ratio" target="_blank" class="link-btn">🔗 原文</a>
+        <a href="https://news.ycombinator.com/item?id=50924121" target="_blank" class="link-btn">💬 HN 讨论</a>
+        <a href="https://xkcd.com/3338/" target="_blank" class="link-btn">🔗 原文</a>
       </div>
     </article>
     
@@ -640,76 +640,8 @@
     <article class="paper-card gh-card" style="border-left: 3px solid var(--gh-color);">
       <div class="paper-header">
         <div class="left-header">
-          <span class="category-badge gh-badge">TypeScript</span>
-          <span class="paper-id">⭐ 107,652 &nbsp;+3193 today</span>
-        </div>
-        <span class="score-badge">推荐度 85/100</span>
-      </div>
-      <h3 class="paper-title">
-        <a href="https://github.com/heygen-com/hyperframes" target="_blank">heygen-com/hyperframes</a>
-      </h3>
-      <p class="paper-authors">Star
-
-
-  
-
-  
-    
-    
-
-
-      
-        heygen-com /
-
-      hyperframes  
-
-    
-      Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.</p>
-      
-      <div class="paper-links">
-        <a href="https://github.com/heygen-com/hyperframes" target="_blank" class="link-btn">⭐ GitHub</a>
-      </div>
-    </article>
-    
-    <article class="paper-card gh-card" style="border-left: 3px solid var(--gh-color);">
-      <div class="paper-header">
-        <div class="left-header">
-          <span class="category-badge gh-badge">Python</span>
-          <span class="paper-id">⭐ 273,306 &nbsp;+672 today</span>
-        </div>
-        <span class="score-badge">推荐度 70/100</span>
-      </div>
-      <h3 class="paper-title">
-        <a href="https://github.com/NousResearch/hermes-agent" target="_blank">NousResearch/hermes-agent</a>
-      </h3>
-      <p class="paper-authors">Star
-
-
-  
-
-  
-    
-    
-
-
-      
-        NousResearch /
-
-      hermes-agent  
-
-    
-      The agent that grows with you</p>
-      
-      <div class="paper-links">
-        <a href="https://github.com/NousResearch/hermes-agent" target="_blank" class="link-btn">⭐ GitHub</a>
-      </div>
-    </article>
-    
-    <article class="paper-card gh-card" style="border-left: 3px solid var(--gh-color);">
-      <div class="paper-header">
-        <div class="left-header">
           <span class="category-badge gh-badge">JavaScript</span>
-          <span class="paper-id">⭐ 9,432 &nbsp;+106 today</span>
+          <span class="paper-id">⭐ 11,271 &nbsp;+1248 today</span>
         </div>
         <span class="score-badge">推荐度 60/100</span>
       </div>
@@ -742,13 +674,13 @@
     <article class="paper-card gh-card" style="border-left: 3px solid var(--gh-color);">
       <div class="paper-header">
         <div class="left-header">
-          <span class="category-badge gh-badge">Python</span>
-          <span class="paper-id">⭐ 49,612 &nbsp;+76 today</span>
+          <span class="category-badge gh-badge">Go</span>
+          <span class="paper-id">⭐ 40,816 &nbsp;+369 today</span>
         </div>
-        <span class="score-badge">推荐度 30/100</span>
+        <span class="score-badge">推荐度 60/100</span>
       </div>
       <h3 class="paper-title">
-        <a href="https://github.com/shiyu-coder/Kronos" target="_blank">shiyu-coder/Kronos</a>
+        <a href="https://github.com/aquasecurity/trivy" target="_blank">aquasecurity/trivy</a>
       </h3>
       <p class="paper-authors">Star
 
@@ -761,15 +693,83 @@
 
 
       
-        shiyu-coder /
+        aquasecurity /
 
-      Kronos  
+      trivy  
 
     
-      Kronos: A Foundation Model for the Language of Financial Markets</p>
+      Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more</p>
       
       <div class="paper-links">
-        <a href="https://github.com/shiyu-coder/Kronos" target="_blank" class="link-btn">⭐ GitHub</a>
+        <a href="https://github.com/aquasecurity/trivy" target="_blank" class="link-btn">⭐ GitHub</a>
+      </div>
+    </article>
+    
+    <article class="paper-card gh-card" style="border-left: 3px solid var(--gh-color);">
+      <div class="paper-header">
+        <div class="left-header">
+          <span class="category-badge gh-badge">HTML</span>
+          <span class="paper-id">⭐ 72,540 &nbsp;+1265 today</span>
+        </div>
+        <span class="score-badge">推荐度 40/100</span>
+      </div>
+      <h3 class="paper-title">
+        <a href="https://github.com/shanraisshan/claude-code-best-practice" target="_blank">shanraisshan/claude-code-best-practice</a>
+      </h3>
+      <p class="paper-authors">Star
+
+
+  
+
+  
+    
+    
+
+
+      
+        shanraisshan /
+
+      claude-code-best-practice  
+
+    
+      from vibe coding to agentic engineering - practice makes claude perfect</p>
+      
+      <div class="paper-links">
+        <a href="https://github.com/shanraisshan/claude-code-best-practice" target="_blank" class="link-btn">⭐ GitHub</a>
+      </div>
+    </article>
+    
+    <article class="paper-card gh-card" style="border-left: 3px solid var(--gh-color);">
+      <div class="paper-header">
+        <div class="left-header">
+          <span class="category-badge gh-badge">Python</span>
+          <span class="paper-id">⭐ 65,348 &nbsp;+218 today</span>
+        </div>
+        <span class="score-badge">推荐度 30/100</span>
+      </div>
+      <h3 class="paper-title">
+        <a href="https://github.com/commaai/openpilot" target="_blank">commaai/openpilot</a>
+      </h3>
+      <p class="paper-authors">Star
+
+
+  
+
+  
+    
+    
+
+
+      
+        commaai /
+
+      openpilot  
+
+    
+      openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.</p>
+      
+      <div class="paper-links">
+        <a href="https://github.com/commaai/openpilot" target="_blank" class="link-btn">⭐ GitHub</a>
       </div>
     </article>
     
@@ -777,7 +777,7 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge gh-badge">Shell</span>
-          <span class="paper-id">⭐ 338,863 &nbsp;+588 today</span>
+          <span class="paper-id">⭐ 339,804 &nbsp;+571 today</span>
         </div>
         <span class="score-badge">推荐度 20/100</span>
       </div>
@@ -823,13 +823,60 @@
     <article class="paper-card gh-card" style="border-left: 3px solid var(--gh-color);">
       <div class="paper-header">
         <div class="left-header">
-          <span class="category-badge gh-badge">Python</span>
-          <span class="paper-id">⭐ 17,016 &nbsp;+1685 today</span>
+          <span class="category-badge gh-badge">Shell</span>
+          <span class="paper-id">⭐ 350,874 &nbsp;+1347 today</span>
         </div>
         <span class="score-badge">推荐度 0/100</span>
       </div>
       <h3 class="paper-title">
-        <a href="https://github.com/BitterSecurity/Decepticon" target="_blank">BitterSecurity/Decepticon</a>
+        <a href="https://github.com/sponsors/mattpocock" target="_blank">sponsors/mattpocock</a>
+      </h3>
+      <p class="paper-authors">Sponsor
+    
+  
+
+
+
+      
+            
+    
+
+    
+
+        
+          Star
+
+
+  
+
+  
+    
+    
+
+
+      
+        mattpocock /
+
+      skills  
+
+    
+      Skills for Real Engineers. Straight from my .agents directory.</p>
+      
+      <div class="paper-links">
+        <a href="https://github.com/sponsors/mattpocock" target="_blank" class="link-btn">⭐ GitHub</a>
+      </div>
+    </article>
+    
+    <article class="paper-card gh-card" style="border-left: 3px solid var(--gh-color);">
+      <div class="paper-header">
+        <div class="left-header">
+          <span class="category-badge gh-badge">Python</span>
+          <span class="paper-id">⭐ 5,974 &nbsp;+265 today</span>
+        </div>
+        <span class="score-badge">推荐度 0/100</span>
+      </div>
+      <h3 class="paper-title">
+        <a href="https://github.com/google-gemini/gemini-skills" target="_blank">google-gemini/gemini-skills</a>
       </h3>
       <p class="paper-authors">Star
 
@@ -842,15 +889,15 @@
 
 
       
-        BitterSecurity /
+        google-gemini /
 
-      Decepticon  
+      gemini-skills  
 
     
-      Autonomous Hacking Agent for Red Team</p>
+      Skills for the Gemini API, SDK and model/agent interactions</p>
       
       <div class="paper-links">
-        <a href="https://github.com/BitterSecurity/Decepticon" target="_blank" class="link-btn">⭐ GitHub</a>
+        <a href="https://github.com/google-gemini/gemini-skills" target="_blank" class="link-btn">⭐ GitHub</a>
       </div>
     </article>
     
@@ -858,14 +905,27 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge gh-badge">Rust</span>
-          <span class="paper-id">⭐ 14,386 &nbsp;+1216 today</span>
+          <span class="paper-id">⭐ 3,071 &nbsp;+670 today</span>
         </div>
         <span class="score-badge">推荐度 0/100</span>
       </div>
       <h3 class="paper-title">
-        <a href="https://github.com/horizon-rust/horizon" target="_blank">horizon-rust/horizon</a>
+        <a href="https://github.com/sponsors/danieldaeschle" target="_blank">sponsors/danieldaeschle</a>
       </h3>
-      <p class="paper-authors">Star
+      <p class="paper-authors">Sponsor
+    
+  
+
+
+
+      
+            
+    
+
+    
+
+        
+          Star
 
 
   
@@ -876,49 +936,15 @@
 
 
       
-        horizon-rust /
+        danieldaeschle /
 
-      horizon  
+      rusty-teams  
 
     
-      Minecraft 26.3 rewritten in Rust.</p>
+      A fast, native Microsoft Teams chat client.</p>
       
       <div class="paper-links">
-        <a href="https://github.com/horizon-rust/horizon" target="_blank" class="link-btn">⭐ GitHub</a>
-      </div>
-    </article>
-    
-    <article class="paper-card gh-card" style="border-left: 3px solid var(--gh-color);">
-      <div class="paper-header">
-        <div class="left-header">
-          <span class="category-badge gh-badge">TypeScript</span>
-          <span class="paper-id">⭐ 18,141 &nbsp;+2654 today</span>
-        </div>
-        <span class="score-badge">推荐度 0/100</span>
-      </div>
-      <h3 class="paper-title">
-        <a href="https://github.com/twobirdsfly/Hentai-Park" target="_blank">twobirdsfly/Hentai-Park</a>
-      </h3>
-      <p class="paper-authors">Star
-
-
-  
-
-  
-    
-    
-
-
-      
-        twobirdsfly /
-
-      Hentai-Park  
-
-    
-      跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls</p>
-      
-      <div class="paper-links">
-        <a href="https://github.com/twobirdsfly/Hentai-Park" target="_blank" class="link-btn">⭐ GitHub</a>
+        <a href="https://github.com/sponsors/danieldaeschle" target="_blank" class="link-btn">⭐ GitHub</a>
       </div>
     </article>
     
