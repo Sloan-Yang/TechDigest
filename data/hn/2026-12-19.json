@@ -1,0 +1,98 @@
+[
+  {
+    "id": 50958822,
+    "title": "Three bugs in Anthropic's verified Rattle parser",
+    "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+    "text": "",
+    "score": 186,
+    "comments": 45,
+    "by": "modulovalue",
+    "time": 1797635844,
+    "hn_url": "https://news.ycombinator.com/item?id=50958822",
+    "relevance_score": 0
+  },
+  {
+    "id": 50955002,
+    "title": "Anna's Archive Torrent Swarm Triage",
+    "url": "https://project-elyx.github.io/ATor/",
+    "text": "",
+    "score": 847,
+    "comments": 272,
+    "by": "rendx",
+    "time": 1797617161,
+    "hn_url": "https://news.ycombinator.com/item?id=50955002",
+    "relevance_score": 0
+  },
+  {
+    "id": 50957517,
+    "title": "Muse Glimmer 1.5",
+    "url": "https://dev.meta.ai/models/muse-glimmer",
+    "text": "<a href=\"https:&#x2F;&#x2F;huggingface.co&#x2F;meta-models&#x2F;Muse-Glimmer-1.5-30B\" rel=\"nofollow\">https:&#x2F;&#x2F;huggingface.co&#x2F;meta-models&#x2F;Muse-Glimmer-1.5-30B</a>",
+    "score": 273,
+    "comments": 93,
+    "by": "giancarlostoro",
+    "time": 1797629094,
+    "hn_url": "https://news.ycombinator.com/item?id=50957517",
+    "relevance_score": 0
+  },
+  {
+    "id": 50957204,
+    "title": "Redis confirms GitHub breach: Hijacked accounts hit signing key",
+    "url": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
+    "text": "",
+    "score": 161,
+    "comments": 61,
+    "by": "MadrasThorn",
+    "time": 1797627416,
+    "hn_url": "https://news.ycombinator.com/item?id=50957204",
+    "relevance_score": 0
+  },
+  {
+    "id": 50956530,
+    "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
+    "url": "https://github.com/V3sr/chonk.cpp",
+    "text": "",
+    "score": 196,
+    "comments": 71,
+    "by": "V3sr",
+    "time": 1797623838,
+    "hn_url": "https://news.ycombinator.com/item?id=50956530",
+    "relevance_score": 0
+  },
+  {
+    "id": 50957123,
+    "title": "New versions of CockroachDB are going to be closed source",
+    "url": "https://www.cockroachlabs.com/blog/source-code-protection/",
+    "text": "",
+    "score": 197,
+    "comments": 129,
+    "by": "aghuang",
+    "time": 1797627026,
+    "hn_url": "https://news.ycombinator.com/item?id=50957123",
+    "relevance_score": 0
+  },
+  {
+    "id": 50957790,
+    "title": "GTA VI Now Playable at 30 FPS on Linux",
+    "url": "https://portwatch-vi.xyz/",
+    "text": "",
+    "score": 195,
+    "comments": 161,
+    "by": "notfried",
+    "time": 1797630437,
+    "hn_url": "https://news.ycombinator.com/item?id=50957790",
+    "relevance_score": 0
+  },
+  {
+    "id": 50954980,
+    "title": "Swarmholler: Search Anna's Archive and other book and paper catalogs offline",
+    "url": "https://github.com/emberian/swarmholler",
+    "text": "<i>&quot;Swarmholler is a local search engine for books and papers. It builds SQLite indexes from Anna’s Archive database dumps and other catalogs. You can search them offline from a browser or terminal.<p>When you pick a file, Swarmholler can look up which torrent contains it, fetch the pieces it needs, and check the result against the catalog hash. For papers with a DOI, it can also look for an open-access PDF via OpenAlex.&quot;</i>",
+    "score": 195,
+    "comments": 13,
+    "by": "rendx",
+    "time": 1797617076,
+    "hn_url": "https://news.ycombinator.com/item?id=50954980",
+    "relevance_score": 0
+  }
+]
