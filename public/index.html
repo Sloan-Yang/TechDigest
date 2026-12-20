@@ -313,7 +313,7 @@
     </header>
 
     <div class="page-hero">
-        <div class="page-date">📅 2026-12-19</div>
+        <div class="page-date">📅 2026-12-20</div>
         <h2>每日精选 · arXiv · Hacker News · GitHub Trending</h2>
         <p class="page-stats">
             计算机视觉: 5
@@ -328,15 +328,15 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge">计算机视觉</span>
-          <span class="paper-id">2612.29449</span>
+          <span class="paper-id">2612.29446</span>
         </div>
         
       </div>
       <h3 class="paper-title">
-        <a href="https://arxiv.org/abs/2612.29449" target="_blank">AMoMo: The Future as a Query for World Motion Models</a>
+        <a href="https://arxiv.org/abs/2612.29446" target="_blank">What to Trust, What to Learn: A Grounded Learning Curriculum for Self-Evolving Large Multimodal Models</a>
       </h3>
       
-      <p class="paper-authors">Xiaoqian Liang, Hongyuan Chen, Yongshan Zhu, Binbin Huang, Anpei Chen</p>
+      <p class="paper-authors">Ritesh Thawkar, Sara Ghaboura, Omkar Thawakar, Salman Khan, Fahad Shahbaz Khan 等 (7 位作者)</p>
       
       <div class="paper-summary">
         
@@ -346,12 +346,12 @@
       
       <details class="paper-abstract">
         <summary>查看原文摘要</summary>
-        <p>We introduce AMoMo, a world motion model that uses the future as a query to predict contact and the subsequent metric 3D motion from a single RGB image and a language instruction. In one forward pass of a pretrained video diffusion transformer, we aggregate the attention from future tokens to the observed tokens on the image grid and fuse it with instruction-conditioned features from observed frame, without generating any future image. A decoder combines this readout with the observed depth to predict a heatmap and a depth map for each waypoint, and camera geometry lifts them into 3D. We train the decoder jointly with LoRA adapters in the video DiT, using trajectory supervision only. Across seven test sets, AMoMo lowers the average displacement error to 13.8 cm from 24.7 cm for the strongest baseline, and runs in 0.35 s per prediction. The code and data are available at https://yubel426.github.io/AMoMo</p>
+        <p>In the self-evolving paradigm of large multimodal models, a Proposer and a Solver derived from a shared backbone cooperate in a closed training loop: the Proposer generates questions from visual input, and the Solver's most frequent answer serves as a self-defined "golden label". This avoids human labels but raises a fundamental question: how is self-evolution steered, and can its self-rewarding signal be trusted? We identify two failure modes: Proposer bias, where question rewards favor invalid or unhelpful tasks, and Solver bias, where agreement-based supervision reinforces shared errors as self-generated ground truth. Across seven checkpoints on POPE and HallusionBench, unanimous errors account for 14.5% to 76.7% of wrong majority answers, while entropy-targeted question rewards can further increase invalid questions. We propose a grounded learning curriculum that separates what to trust from what to learn. A frozen detector grounds candidate questions in visual evidence and constructs supported answer sets in place of Solver consensus. The Solver learns from the full supported set, while the Proposer earns credit only when matched trial updates yield greater Solver progress on separate probe images. No task-specific QA labels, teacher model, or answer judge are used, preserving the self-evolving setting while grounding its signals in visual evidence. On eleven standard benchmarks, our curriculum raises Qwen3.5-9B's average accuracy from 75.58% to 78.61%, with the largest gains on CV-Bench (+4.85) and MMBench (+4.80), and consistently improves Qwen2.5-VL-7B (+2.88) and Qwen3-VL-8B (+2.60). Evidence-grounded targets drive most of the gain, outperforming majority-vote targets by 2.43 points, while a learned Proposer adds a consistent 1.30-point gain over a frozen one.</p>
       </details>
       
       <div class="paper-links">
-        <a href="https://arxiv.org/abs/2612.29449" target="_blank" class="link-btn">📄 arXiv</a>
-        <a href="https://arxiv.org/pdf/2612.29449.pdf" target="_blank" class="link-btn">📥 PDF</a>
+        <a href="https://arxiv.org/abs/2612.29446" target="_blank" class="link-btn">📄 arXiv</a>
+        <a href="https://arxiv.org/pdf/2612.29446.pdf" target="_blank" class="link-btn">📥 PDF</a>
       </div>
     </article>
     
@@ -360,15 +360,15 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge">计算机视觉</span>
-          <span class="paper-id">2612.29448</span>
+          <span class="paper-id">2612.29443</span>
         </div>
         
       </div>
       <h3 class="paper-title">
-        <a href="https://arxiv.org/abs/2612.29448" target="_blank">RankGPO: Efficient Reward Alignment for Video Flow Models via Listwise Ranking</a>
+        <a href="https://arxiv.org/abs/2612.29443" target="_blank">Feed-forward Novel View Synthesis using Latent Representations for In-the-Wild Images</a>
       </h3>
       
-      <p class="paper-authors">Connor Dunlop, Pinar Yanardag</p>
+      <p class="paper-authors">Jameel Hassan, Vishal M. Patel</p>
       
       <div class="paper-summary">
         
@@ -378,12 +378,12 @@
       
       <details class="paper-abstract">
         <summary>查看原文摘要</summary>
-        <p>Group Relative Policy Optimization (GRPO) has driven remarkable progress in aligning large language models, but extending it to video diffusion models remains a severe bottleneck. The most efficient video samplers are flow-matching models built on deterministic ODE-based generative processes, and this determinism fundamentally conflicts with the stochastic sampling that GRPO's policy-gradient framework requires. Existing work bridges the gap through ODE-to-SDE conversion, transforming the deterministic ODE into an equivalent SDE to inject the noise GRPO needs, but the resulting samplers are inefficient and converge slowly. We propose a groupwise policy optimization algorithm that directly learns from the relative ranking among samples drawn from the same prompt. Intuitively, the model is trained to rank: samples favored by the reward model should incur lower flow-matching velocity prediction error, and a cross-entropy between the reward-induced and model-induced ranking distributions over each group provides a smooth, differentiable objective that enforces this. Since the method does not need stochastic policy-gradient rollouts, it preserves the efficient deterministic ODE sampler throughout training, leading to substantially faster convergence. On video generation benchmarks, this approach requires far fewer GPU-hours than SDE-based GRPO baselines while achieving superior performance on both in-domain and out-of-domain metrics.</p>
+        <p>Recent feed-forward models have shown promise for novel view synthesis (NVS) from unconstrained photo collections. However, existing training setups offer limited coverage of real-world appearance variation, transient occlusion, or diverse source-view configurations, while differences in evaluation protocols complicate comparisons. We introduce the Wild-NVS dataset and benchmark, curated from internet photo collections, with a sampling strategy that constructs source--target view sets using bidirectional covisibility, joint target coverage, and viewpoint diversity. The benchmark provides scene-level splits and fixed evaluation protocols across multiple source-view counts. We also propose Wild-NVS, a feed-forward model that synthesizes target views from latent representations. It combines bottlenecked appearance conditioning with a learned transient prediction head that guides source-feature suppression before decoding. Experiments on Wild-NVS and PhotoTourism demonstrate consistent improvements over existing deterministic feed-forward methods for in-the-wild NVS, with improved appearance modeling and reduced transient artifacts. Our models and dataset will be made public.</p>
       </details>
       
       <div class="paper-links">
-        <a href="https://arxiv.org/abs/2612.29448" target="_blank" class="link-btn">📄 arXiv</a>
-        <a href="https://arxiv.org/pdf/2612.29448.pdf" target="_blank" class="link-btn">📥 PDF</a>
+        <a href="https://arxiv.org/abs/2612.29443" target="_blank" class="link-btn">📄 arXiv</a>
+        <a href="https://arxiv.org/pdf/2612.29443.pdf" target="_blank" class="link-btn">📥 PDF</a>
       </div>
     </article>
     
@@ -392,15 +392,15 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge">计算机视觉</span>
-          <span class="paper-id">2612.29447</span>
+          <span class="paper-id">2612.29442</span>
         </div>
         
       </div>
       <h3 class="paper-title">
-        <a href="https://arxiv.org/abs/2612.29447" target="_blank">Self-Sparsifying Representations in Joint-Embedding Predictive Architectures</a>
+        <a href="https://arxiv.org/abs/2612.29442" target="_blank">DriveMirror: Benchmarking Executable Driving Scene Construction from Video and Language</a>
       </h3>
       
-      <p class="paper-authors">Shravan Venkatraman, Abdelrahman Shaker, Rao Muhammad Anwer, Salman Khan, Fahad Khan</p>
+      <p class="paper-authors">Xin Zhou, Zongchuang Zhao, Zhibo Yang, Zhaohai Li, Dingkang Liang 等 (6 位作者)</p>
       
       <div class="paper-summary">
         
@@ -410,12 +410,12 @@
       
       <details class="paper-abstract">
         <summary>查看原文摘要</summary>
-        <p>Rectified LpJEPA enables direct control over representation sparsity in joint-embedding predictive architectures (JEPA), yet its performance degrades as representations approach extreme sparsity. We show that much of this degradation is an optimization cost rather than a limit of the sparse code, as aggressive sparsity shrinks gradients and limits early formation of informative features. We therefore introduce S$^2$-JEPA, a self-sparsifying JEPA that paces sparsification from loss curvature and corrects optimization strength from code density, adapting both throughout learning without labels or reference runs. At $\sim 96\%$ sparsity, reference-free S$^2$-JEPA improves frozen encoder and sparse projector accuracy over fixed-sparse training by up to $14.4$ and $14.5$ points, and exceeds its dense counterpart on CIFAR-100 and STL-10, while retaining $97.2\%$ of its accuracy on ImageNet-100. On ImageNet-1K, it improves encoder accuracy by $10.0$ points over fixed-sparse training at the same $95\%$ sparsity, with gains consistent across ResNet and ViT backbones and four optimizers. Pretrained on CIFAR-100, S$^2$-JEPA improves mean transfer accuracy across five datasets by $8.7$ points over fixed-sparse training, matches dense transfer accuracy, and outperforms dense JEPA codes in nearest-neighbor retrieval while using $12\times$ less storage. On the full ImageNet-1K gallery, its codes enable $11.4\times$ faster exact search on CPU and $3.1\times$ faster on GPU, with a $10\times$ smaller index.</p>
+        <p>Coding agents can build 3D scenes through executable programs, but their ability to construct dynamic driving scenes from visual and textual inputs has not been systematically evaluated. Unlike static objects or rooms, driving scenes require separating ego and participant motion, preserving traffic interactions, and keeping motion plausible beyond the camera view. We therefore introduce DriveMirror, a benchmark for constructing executable Blender scenes from complex real-world driving clips. Two tasks separate replication from imagination. Video-to-code (V2C) provides a front-camera video, while image-and-text-to-code (IT2C) provides the first frame, a detailed description, and the future ego trajectory. Each agent builds its scene from scratch and is scored by time-windowed fidelity rubrics, bird's-eye-view plausibility rubrics, and reference measures of geometry, appearance, and V2C ego trajectory. Across 15 frontier agents, fidelity rubric pass rates peak at 59.4% in V2C and 71.0% in IT2C, and plausibility at 40.0% and 53.7%. Metric 3D understanding and whole-scene consistency emerge as key bottlenecks for current foundation models. Closed-loop policy tests and fine-tuning further show that edited scenes can serve as controllable testbeds and targeted training data for driving policies. We hope DriveMirror will foster coding agents capable of rebuilding the physical world as executable scenes.</p>
       </details>
       
       <div class="paper-links">
-        <a href="https://arxiv.org/abs/2612.29447" target="_blank" class="link-btn">📄 arXiv</a>
-        <a href="https://arxiv.org/pdf/2612.29447.pdf" target="_blank" class="link-btn">📥 PDF</a>
+        <a href="https://arxiv.org/abs/2612.29442" target="_blank" class="link-btn">📄 arXiv</a>
+        <a href="https://arxiv.org/pdf/2612.29442.pdf" target="_blank" class="link-btn">📥 PDF</a>
       </div>
     </article>
     
@@ -424,15 +424,15 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge">计算机视觉</span>
-          <span class="paper-id">2612.29444</span>
+          <span class="paper-id">2612.29441</span>
         </div>
         
       </div>
       <h3 class="paper-title">
-        <a href="https://arxiv.org/abs/2612.29444" target="_blank">Accelerating Video World Models at the Edge via Defect-Adaptive Reanchoring</a>
+        <a href="https://arxiv.org/abs/2612.29441" target="_blank">MEO-WM: Multi-view Efficiency-Oriented World Model for Better Zero-Shot Robotic Planning</a>
       </h3>
       
-      <p class="paper-authors">Umair Nawaz, Ufaq Khan, Abdelrahman M. Shaker, Muhammad Haris Khan, Salman Khan 等 (6 位作者)</p>
+      <p class="paper-authors">Yiwei Lyu, Stefano Ambrogio, Ziyun Li, Anxhelo Diko, Honglak Lee 等 (9 位作者)</p>
       
       <div class="paper-summary">
         
@@ -442,12 +442,12 @@
       
       <details class="paper-abstract">
         <summary>查看原文摘要</summary>
-        <p>Video world models require many expensive neural evaluations along their sampling trajectories. Caching skips some of them, but each approximate output alters the subsequent trajectory, and its error is unobservable precisely when the evaluation is skipped. We introduce the Defect-Adaptive Reanchoring Controller (DARC), a training-free method that uses every fresh evaluation twice: as an anchor for predicting complete model outputs, and as feedback on the forecast it replaces. DARC predicts outputs from recent anchors using latent-state and timestep geometry, calibrates this predictor from pre-call forecast errors, and reanchors once accumulated exposure indicates that further prediction is unreliable. It adds no neural evaluation on skipped steps and leaves the native schedule and solver unchanged. Its routing signal tracks the reuse error more closely than those of prior caches (Spearman $ρ{=}0.95$ against each method's own error, versus at most $0.50$, and $0.61$ against a common error, versus at most $0.36$). Across four world-model families and seven benchmarks, DARC is faster and more energy-efficient than prior caches on every family, reaching 2.4-3.0$\times$ end-to-end speedup with 59-70\% lower energy on the edge-class Jetson AGX Thor and up to 3.8$\times$ across five GPU platforms, with near-reference quality. When all caches are tuned to the same speed, DARC stays closest to the unaccelerated model on all seven benchmarks.</p>
+        <p>Zero-shot robotic planning with latent world models is a promising approach towards enabling manipulation without task-specific training. Existing approaches typically rely on a single camera view, limiting the precision of three-dimensional perception and robustness to occlusion. Extending these models to multiple views can improve planning accuracy, but substantially increases computational cost, making repeated world-model inference prohibitively expensive. In this work, we introduce Multi-view Efficiency-Oriented World Model (MEO-WM), an efficient action-conditioned V-JEPA-based world model that jointly predicts future representations of multiple camera views using a computationally efficient predictor architecture. MEO-WM achieves approximately 6x lower predictor FLOPs than a naive three-view extension of V-JEPA-AC baseline, while requiring 2x less predictor computation than the original single-view V-JEPA-AC. Extensive experiments on both simulated and real-world robotic environments demonstrate that MEO-WM maintains strong planning accuracy and task success rates while reducing inference latency. Furthermore, we introduce Dynamic View Weighting (DVW), which adaptively adjusts the relative contributions of individual views to the planning objective to enable non-greedy, U-shaped manipulation trajectories without explicitly specified intermediate subgoals or hierarchical planning. Together, our results demonstrate that MEO-WM can simultaneously improve planning accuracy, computational efficiency, and task-solving capabilities for zero-shot robotic manipulation.</p>
       </details>
       
       <div class="paper-links">
-        <a href="https://arxiv.org/abs/2612.29444" target="_blank" class="link-btn">📄 arXiv</a>
-        <a href="https://arxiv.org/pdf/2612.29444.pdf" target="_blank" class="link-btn">📥 PDF</a>
+        <a href="https://arxiv.org/abs/2612.29441" target="_blank" class="link-btn">📄 arXiv</a>
+        <a href="https://arxiv.org/pdf/2612.29441.pdf" target="_blank" class="link-btn">📥 PDF</a>
       </div>
     </article>
     
@@ -456,15 +456,15 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge">计算机视觉</span>
-          <span class="paper-id">2612.29445</span>
+          <span class="paper-id">2612.29435</span>
         </div>
         
       </div>
       <h3 class="paper-title">
-        <a href="https://arxiv.org/abs/2612.29445" target="_blank">OctoPhys: Orthogonal Disentanglement of Concurrent Events for Physically Plausible Video Generation</a>
+        <a href="https://arxiv.org/abs/2612.29435" target="_blank">Inside a Visual Token: Modeling Bit Dependencies with Walsh Amplitudes</a>
       </h3>
       
-      <p class="paper-authors">Tahira Kazimi, Connor Dunlop, Shubhankar Borse, Munawar Hayat, Fatih Porikli 等 (6 位作者)</p>
+      <p class="paper-authors">Zehao Chen, Guojun Liu</p>
       
       <div class="paper-summary">
         
@@ -474,12 +474,12 @@
       
       <details class="paper-abstract">
         <summary>查看原文摘要</summary>
-        <p>Recent video generation models produce visually compelling videos, yet they often struggle to depict physically plausible dynamics. This challenge becomes more pronounced when multiple physical events unfold simultaneously: models may entangle distinct behaviors, assigning the effects of one event to the objects involved in another. For example, a scene depicting "smoke rising from an incense stick and honey dripping from a spoon" may instead show smoke emerging from the spoon. To address this, we introduce OctoPhys, a novel framework for disentangling concurrent physical events via an orthogonality objective that discourages interference between independent events and an alignment objective that promotes physically plausible dynamics for each event. Our experiments across VideoPhy2, OctoPhysBench, and Physics-IQ, covering both single and multiple physical events, show that OctoPhys substantially improves physical plausibility over the base model and outperforms existing approaches. We also release OctoPhysBench, a benchmark for evaluating the physical plausibility of generated videos depicting multiple concurrent physical events.</p>
+        <p>Multiplying exact bit marginals can still underestimate the probability of common visual tokens. WalshDeg2 models the bits jointly by reweighting a learned product distribution with squared degree-two Walsh amplitudes and a positive tail. One network pass per context branch supports exact likelihoods and $O(Mk^2)$ sampling for $M$ channels and $k$ bits. On two frozen Imagenette contexts, four channels recover about 74% of the validation NLL gain from independent bits to bit autoregression, versus 28% for a parameter-matched Bernoulli mixture. On frozen BitDance-B and H, the gated eight-channel head generates single images about four times as fast as official 20-step diffusion on an RTX 4090 at a cost of about one ImageNet-1k FID point.</p>
       </details>
       
       <div class="paper-links">
-        <a href="https://arxiv.org/abs/2612.29445" target="_blank" class="link-btn">📄 arXiv</a>
-        <a href="https://arxiv.org/pdf/2612.29445.pdf" target="_blank" class="link-btn">📥 PDF</a>
+        <a href="https://arxiv.org/abs/2612.29435" target="_blank" class="link-btn">📄 arXiv</a>
+        <a href="https://arxiv.org/pdf/2612.29435.pdf" target="_blank" class="link-btn">📥 PDF</a>
       </div>
     </article>
     
@@ -488,18 +488,18 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge hn-badge">HN</span>
-          <span class="paper-id">▲ 186 &nbsp;💬 45</span>
+          <span class="paper-id">▲ 275 &nbsp;💬 138</span>
         </div>
         <span class="score-badge">推荐度 0/100</span>
       </div>
       <h3 class="paper-title">
-        <a href="https://news.ycombinator.com/item?id=50958822" target="_blank">Three bugs in Anthropic's verified Rattle parser</a>
+        <a href="https://news.ycombinator.com/item?id=50971112" target="_blank">Don't Pay Claude API Rates</a>
       </h3>
-      <p class="paper-authors">by modulovalue</p>
+      <p class="paper-authors">by lukasschwab</p>
       
       <div class="paper-links">
-        <a href="https://news.ycombinator.com/item?id=50958822" target="_blank" class="link-btn">💬 HN 讨论</a>
-        <a href="https://modulovalue.com/blog/bugs-in-a-verified-parser/" target="_blank" class="link-btn">🔗 原文</a>
+        <a href="https://news.ycombinator.com/item?id=50971112" target="_blank" class="link-btn">💬 HN 讨论</a>
+        <a href="https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html" target="_blank" class="link-btn">🔗 原文</a>
       </div>
     </article>
     
@@ -507,18 +507,18 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge hn-badge">HN</span>
-          <span class="paper-id">▲ 847 &nbsp;💬 272</span>
+          <span class="paper-id">▲ 998 &nbsp;💬 344</span>
         </div>
         <span class="score-badge">推荐度 0/100</span>
       </div>
       <h3 class="paper-title">
-        <a href="https://news.ycombinator.com/item?id=50955002" target="_blank">Anna's Archive Torrent Swarm Triage</a>
+        <a href="https://news.ycombinator.com/item?id=50968353" target="_blank">Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code</a>
       </h3>
-      <p class="paper-authors">by rendx</p>
+      <p class="paper-authors">by f6v</p>
       
       <div class="paper-links">
-        <a href="https://news.ycombinator.com/item?id=50955002" target="_blank" class="link-btn">💬 HN 讨论</a>
-        <a href="https://project-elyx.github.io/ATor/" target="_blank" class="link-btn">🔗 原文</a>
+        <a href="https://news.ycombinator.com/item?id=50968353" target="_blank" class="link-btn">💬 HN 讨论</a>
+        
       </div>
     </article>
     
@@ -526,18 +526,18 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge hn-badge">HN</span>
-          <span class="paper-id">▲ 273 &nbsp;💬 93</span>
+          <span class="paper-id">▲ 172 &nbsp;💬 25</span>
         </div>
         <span class="score-badge">推荐度 0/100</span>
       </div>
       <h3 class="paper-title">
-        <a href="https://news.ycombinator.com/item?id=50957517" target="_blank">Muse Glimmer 1.5</a>
+        <a href="https://news.ycombinator.com/item?id=50965110" target="_blank">What code looks like when you're blind</a>
       </h3>
-      <p class="paper-authors">by giancarlostoro</p>
+      <p class="paper-authors">by mwcampbell</p>
       
       <div class="paper-links">
-        <a href="https://news.ycombinator.com/item?id=50957517" target="_blank" class="link-btn">💬 HN 讨论</a>
-        <a href="https://dev.meta.ai/models/muse-glimmer" target="_blank" class="link-btn">🔗 原文</a>
+        <a href="https://news.ycombinator.com/item?id=50965110" target="_blank" class="link-btn">💬 HN 讨论</a>
+        <a href="https://quin.fyi/posts/what-code-looks-like.html" target="_blank" class="link-btn">🔗 原文</a>
       </div>
     </article>
     
@@ -545,18 +545,18 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge hn-badge">HN</span>
-          <span class="paper-id">▲ 161 &nbsp;💬 61</span>
+          <span class="paper-id">▲ 139 &nbsp;💬 39</span>
         </div>
         <span class="score-badge">推荐度 0/100</span>
       </div>
       <h3 class="paper-title">
-        <a href="https://news.ycombinator.com/item?id=50957204" target="_blank">Redis confirms GitHub breach: Hijacked accounts hit signing key</a>
+        <a href="https://news.ycombinator.com/item?id=50955613" target="_blank">City Wikis could make the internet kinda fun again</a>
       </h3>
-      <p class="paper-authors">by MadrasThorn</p>
+      <p class="paper-authors">by cookmeplox</p>
       
       <div class="paper-links">
-        <a href="https://news.ycombinator.com/item?id=50957204" target="_blank" class="link-btn">💬 HN 讨论</a>
-        <a href="https://knoxcall.com/blog/article/redis-github-breach-package-signing-key" target="_blank" class="link-btn">🔗 原文</a>
+        <a href="https://news.ycombinator.com/item?id=50955613" target="_blank" class="link-btn">💬 HN 讨论</a>
+        <a href="https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again" target="_blank" class="link-btn">🔗 原文</a>
       </div>
     </article>
     
@@ -564,18 +564,18 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge hn-badge">HN</span>
-          <span class="paper-id">▲ 196 &nbsp;💬 71</span>
+          <span class="paper-id">▲ 162 &nbsp;💬 83</span>
         </div>
         <span class="score-badge">推荐度 0/100</span>
       </div>
       <h3 class="paper-title">
-        <a href="https://news.ycombinator.com/item?id=50956530" target="_blank">Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)</a>
+        <a href="https://news.ycombinator.com/item?id=50961166" target="_blank">Woman experienced 'hibernation-like' state in winter for more than 30 years</a>
       </h3>
-      <p class="paper-authors">by V3sr</p>
+      <p class="paper-authors">by thunderbong</p>
       
       <div class="paper-links">
-        <a href="https://news.ycombinator.com/item?id=50956530" target="_blank" class="link-btn">💬 HN 讨论</a>
-        <a href="https://github.com/V3sr/chonk.cpp" target="_blank" class="link-btn">🔗 原文</a>
+        <a href="https://news.ycombinator.com/item?id=50961166" target="_blank" class="link-btn">💬 HN 讨论</a>
+        <a href="https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter" target="_blank" class="link-btn">🔗 原文</a>
       </div>
     </article>
     
@@ -583,18 +583,18 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge hn-badge">HN</span>
-          <span class="paper-id">▲ 197 &nbsp;💬 129</span>
+          <span class="paper-id">▲ 115 &nbsp;💬 54</span>
         </div>
         <span class="score-badge">推荐度 0/100</span>
       </div>
       <h3 class="paper-title">
-        <a href="https://news.ycombinator.com/item?id=50957123" target="_blank">New versions of CockroachDB are going to be closed source</a>
+        <a href="https://news.ycombinator.com/item?id=50951469" target="_blank">Notes from atop the A.I. summit</a>
       </h3>
-      <p class="paper-authors">by aghuang</p>
+      <p class="paper-authors">by jashkenas</p>
       
       <div class="paper-links">
-        <a href="https://news.ycombinator.com/item?id=50957123" target="_blank" class="link-btn">💬 HN 讨论</a>
-        <a href="https://www.cockroachlabs.com/blog/source-code-protection/" target="_blank" class="link-btn">🔗 原文</a>
+        <a href="https://news.ycombinator.com/item?id=50951469" target="_blank" class="link-btn">💬 HN 讨论</a>
+        <a href="https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm" target="_blank" class="link-btn">🔗 原文</a>
       </div>
     </article>
     
@@ -602,18 +602,18 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge hn-badge">HN</span>
-          <span class="paper-id">▲ 195 &nbsp;💬 161</span>
+          <span class="paper-id">▲ 59 &nbsp;💬 3</span>
         </div>
         <span class="score-badge">推荐度 0/100</span>
       </div>
       <h3 class="paper-title">
-        <a href="https://news.ycombinator.com/item?id=50957790" target="_blank">GTA VI Now Playable at 30 FPS on Linux</a>
+        <a href="https://news.ycombinator.com/item?id=50969462" target="_blank">Mateo Flórez, 90-year-old inventor creating paintings with X-ray and a scalpel</a>
       </h3>
-      <p class="paper-authors">by notfried</p>
+      <p class="paper-authors">by embedding-shape</p>
       
       <div class="paper-links">
-        <a href="https://news.ycombinator.com/item?id=50957790" target="_blank" class="link-btn">💬 HN 讨论</a>
-        <a href="https://portwatch-vi.xyz/" target="_blank" class="link-btn">🔗 原文</a>
+        <a href="https://news.ycombinator.com/item?id=50969462" target="_blank" class="link-btn">💬 HN 讨论</a>
+        <a href="https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html" target="_blank" class="link-btn">🔗 原文</a>
       </div>
     </article>
     
@@ -621,18 +621,18 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge hn-badge">HN</span>
-          <span class="paper-id">▲ 195 &nbsp;💬 13</span>
+          <span class="paper-id">▲ 100 &nbsp;💬 35</span>
         </div>
         <span class="score-badge">推荐度 0/100</span>
       </div>
       <h3 class="paper-title">
-        <a href="https://news.ycombinator.com/item?id=50954980" target="_blank">Swarmholler: Search Anna's Archive and other book and paper catalogs offline</a>
+        <a href="https://news.ycombinator.com/item?id=50945868" target="_blank">FLAME: Modified LAME MP3 encoder</a>
       </h3>
-      <p class="paper-authors">by rendx</p>
+      <p class="paper-authors">by josephduffy</p>
       
       <div class="paper-links">
-        <a href="https://news.ycombinator.com/item?id=50954980" target="_blank" class="link-btn">💬 HN 讨论</a>
-        <a href="https://github.com/emberian/swarmholler" target="_blank" class="link-btn">🔗 原文</a>
+        <a href="https://news.ycombinator.com/item?id=50945868" target="_blank" class="link-btn">💬 HN 讨论</a>
+        <a href="https://github.com/marcoarment/flame" target="_blank" class="link-btn">🔗 原文</a>
       </div>
     </article>
     
@@ -641,12 +641,12 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge gh-badge">Python</span>
-          <span class="paper-id">⭐ 3,512 &nbsp;+22 today</span>
+          <span class="paper-id">⭐ 52,155 &nbsp;+91 today</span>
         </div>
-        <span class="score-badge">推荐度 95/100</span>
+        <span class="score-badge">推荐度 55/100</span>
       </div>
       <h3 class="paper-title">
-        <a href="https://github.com/sponsors/vllm-project" target="_blank">sponsors/vllm-project</a>
+        <a href="https://github.com/sponsors/sickn33" target="_blank">sponsors/sickn33</a>
       </h3>
       <p class="paper-authors">Sponsor
     
@@ -672,96 +672,28 @@
 
 
       
-        vllm-project /
+        sickn33 /
 
-      vllm-ascend  
+      agentic-awesome-skills  
 
     
-      Community maintained hardware plugin for vLLM on Huawei Ascend</p>
+      3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.</p>
       
       <div class="paper-links">
-        <a href="https://github.com/sponsors/vllm-project" target="_blank" class="link-btn">⭐ GitHub</a>
+        <a href="https://github.com/sponsors/sickn33" target="_blank" class="link-btn">⭐ GitHub</a>
       </div>
     </article>
     
     <article class="paper-card gh-card" style="border-left: 3px solid var(--gh-color);">
       <div class="paper-header">
         <div class="left-header">
-          <span class="category-badge gh-badge">JavaScript</span>
-          <span class="paper-id">⭐ 12,010 &nbsp;+1136 today</span>
-        </div>
-        <span class="score-badge">推荐度 60/100</span>
-      </div>
-      <h3 class="paper-title">
-        <a href="https://github.com/openai/plugins" target="_blank">openai/plugins</a>
-      </h3>
-      <p class="paper-authors">Star
-
-
-  
-
-  
-    
-    
-
-
-      
-        openai /
-
-      plugins  
-
-    
-      OpenAI Plugins</p>
-      
-      <div class="paper-links">
-        <a href="https://github.com/openai/plugins" target="_blank" class="link-btn">⭐ GitHub</a>
-      </div>
-    </article>
-    
-    <article class="paper-card gh-card" style="border-left: 3px solid var(--gh-color);">
-      <div class="paper-header">
-        <div class="left-header">
-          <span class="category-badge gh-badge">Go</span>
-          <span class="paper-id">⭐ 41,105 &nbsp;+323 today</span>
-        </div>
-        <span class="score-badge">推荐度 60/100</span>
-      </div>
-      <h3 class="paper-title">
-        <a href="https://github.com/aquasecurity/trivy" target="_blank">aquasecurity/trivy</a>
-      </h3>
-      <p class="paper-authors">Star
-
-
-  
-
-  
-    
-    
-
-
-      
-        aquasecurity /
-
-      trivy  
-
-    
-      Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more</p>
-      
-      <div class="paper-links">
-        <a href="https://github.com/aquasecurity/trivy" target="_blank" class="link-btn">⭐ GitHub</a>
-      </div>
-    </article>
-    
-    <article class="paper-card gh-card" style="border-left: 3px solid var(--gh-color);">
-      <div class="paper-header">
-        <div class="left-header">
-          <span class="category-badge gh-badge">HTML</span>
-          <span class="paper-id">⭐ 73,592 &nbsp;+1184 today</span>
+          <span class="category-badge gh-badge">TypeScript</span>
+          <span class="paper-id">⭐ 122,319 &nbsp;+165 today</span>
         </div>
         <span class="score-badge">推荐度 40/100</span>
       </div>
       <h3 class="paper-title">
-        <a href="https://github.com/shanraisshan/claude-code-best-practice" target="_blank">shanraisshan/claude-code-best-practice</a>
+        <a href="https://github.com/immich-app/immich" target="_blank">immich-app/immich</a>
       </h3>
       <p class="paper-authors">Star
 
@@ -774,15 +706,15 @@
 
 
       
-        shanraisshan /
+        immich-app /
 
-      claude-code-best-practice  
+      immich  
 
     
-      from vibe coding to agentic engineering - practice makes claude perfect</p>
+      High performance self-hosted photo and video management solution.</p>
       
       <div class="paper-links">
-        <a href="https://github.com/shanraisshan/claude-code-best-practice" target="_blank" class="link-btn">⭐ GitHub</a>
+        <a href="https://github.com/immich-app/immich" target="_blank" class="link-btn">⭐ GitHub</a>
       </div>
     </article>
     
@@ -790,7 +722,7 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge gh-badge">Python</span>
-          <span class="paper-id">⭐ 65,842 &nbsp;+719 today</span>
+          <span class="paper-id">⭐ 66,200 &nbsp;+382 today</span>
         </div>
         <span class="score-badge">推荐度 30/100</span>
       </div>
@@ -823,28 +755,15 @@
     <article class="paper-card gh-card" style="border-left: 3px solid var(--gh-color);">
       <div class="paper-header">
         <div class="left-header">
-          <span class="category-badge gh-badge">Shell</span>
-          <span class="paper-id">⭐ 340,446 &nbsp;+712 today</span>
+          <span class="category-badge gh-badge">Python</span>
+          <span class="paper-id">⭐ 40,705 &nbsp;+78 today</span>
         </div>
-        <span class="score-badge">推荐度 20/100</span>
+        <span class="score-badge">推荐度 10/100</span>
       </div>
       <h3 class="paper-title">
-        <a href="https://github.com/sponsors/obra" target="_blank">sponsors/obra</a>
+        <a href="https://github.com/HKUDS/Vibe-Trading" target="_blank">HKUDS/Vibe-Trading</a>
       </h3>
-      <p class="paper-authors">Sponsor
-    
-  
-
-
-
-      
-            
-    
-
-    
-
-        
-          Star
+      <p class="paper-authors">Star
 
 
   
@@ -855,43 +774,30 @@
 
 
       
-        obra /
+        HKUDS /
 
-      superpowers  
+      Vibe-Trading  
 
     
-      An agentic skills framework &amp; software development methodology that works.</p>
+      "Vibe-Trading: Your Personal Trading Agent"</p>
       
       <div class="paper-links">
-        <a href="https://github.com/sponsors/obra" target="_blank" class="link-btn">⭐ GitHub</a>
+        <a href="https://github.com/HKUDS/Vibe-Trading" target="_blank" class="link-btn">⭐ GitHub</a>
       </div>
     </article>
     
     <article class="paper-card gh-card" style="border-left: 3px solid var(--gh-color);">
       <div class="paper-header">
         <div class="left-header">
-          <span class="category-badge gh-badge">Shell</span>
-          <span class="paper-id">⭐ 352,063 &nbsp;+1243 today</span>
+          <span class="category-badge gh-badge">Python</span>
+          <span class="paper-id">⭐ 2,949 &nbsp;+351 today</span>
         </div>
         <span class="score-badge">推荐度 0/100</span>
       </div>
       <h3 class="paper-title">
-        <a href="https://github.com/sponsors/mattpocock" target="_blank">sponsors/mattpocock</a>
+        <a href="https://github.com/google/GNM" target="_blank">google/GNM</a>
       </h3>
-      <p class="paper-authors">Sponsor
-    
-  
-
-
-
-      
-            
-    
-
-    
-
-        
-          Star
+      <p class="paper-authors">Star
 
 
   
@@ -902,15 +808,15 @@
 
 
       
-        mattpocock /
+        google /
 
-      skills  
+      GNM  
 
     
-      Skills for Real Engineers. Straight from my .agents directory.</p>
+      An open ecosystem of parametric human models and perception stacks, starting with GNM Head.</p>
       
       <div class="paper-links">
-        <a href="https://github.com/sponsors/mattpocock" target="_blank" class="link-btn">⭐ GitHub</a>
+        <a href="https://github.com/google/GNM" target="_blank" class="link-btn">⭐ GitHub</a>
       </div>
     </article>
     
@@ -918,7 +824,7 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge gh-badge">TypeScript</span>
-          <span class="paper-id">⭐ 4,036 &nbsp;+677 today</span>
+          <span class="paper-id">⭐ 5,312 &nbsp;+1319 today</span>
         </div>
         <span class="score-badge">推荐度 0/100</span>
       </div>
@@ -958,6 +864,100 @@
       
       <div class="paper-links">
         <a href="https://github.com/sponsors/Leonxlnx" target="_blank" class="link-btn">⭐ GitHub</a>
+      </div>
+    </article>
+    
+    <article class="paper-card gh-card" style="border-left: 3px solid var(--gh-color);">
+      <div class="paper-header">
+        <div class="left-header">
+          <span class="category-badge gh-badge">JavaScript</span>
+          <span class="paper-id">⭐ 460 &nbsp;+21 today</span>
+        </div>
+        <span class="score-badge">推荐度 0/100</span>
+      </div>
+      <h3 class="paper-title">
+        <a href="https://github.com/sponsors/HiveForensics-AI" target="_blank">sponsors/HiveForensics-AI</a>
+      </h3>
+      <p class="paper-authors">Sponsor
+    
+  
+
+
+
+      
+            
+    
+
+    
+
+        
+          Star
+
+
+  
+
+  
+    
+    
+
+
+      
+        HiveForensics-AI /
+
+      knolo-core  
+
+    
+      The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.</p>
+      
+      <div class="paper-links">
+        <a href="https://github.com/sponsors/HiveForensics-AI" target="_blank" class="link-btn">⭐ GitHub</a>
+      </div>
+    </article>
+    
+    <article class="paper-card gh-card" style="border-left: 3px solid var(--gh-color);">
+      <div class="paper-header">
+        <div class="left-header">
+          <span class="category-badge gh-badge">Shell</span>
+          <span class="paper-id">⭐ 353,061 &nbsp;+1170 today</span>
+        </div>
+        <span class="score-badge">推荐度 0/100</span>
+      </div>
+      <h3 class="paper-title">
+        <a href="https://github.com/sponsors/mattpocock" target="_blank">sponsors/mattpocock</a>
+      </h3>
+      <p class="paper-authors">Sponsor
+    
+  
+
+
+
+      
+            
+    
+
+    
+
+        
+          Star
+
+
+  
+
+  
+    
+    
+
+
+      
+        mattpocock /
+
+      skills  
+
+    
+      Skills for Real Engineers. Straight from my .agents directory.</p>
+      
+      <div class="paper-links">
+        <a href="https://github.com/sponsors/mattpocock" target="_blank" class="link-btn">⭐ GitHub</a>
       </div>
     </article>
     

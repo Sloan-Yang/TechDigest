@@ -1,0 +1,98 @@
+[
+  {
+    "id": 50971112,
+    "title": "Don't Pay Claude API Rates",
+    "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+    "text": "",
+    "score": 275,
+    "comments": 138,
+    "by": "lukasschwab",
+    "time": 1797720427,
+    "hn_url": "https://news.ycombinator.com/item?id=50971112",
+    "relevance_score": 0
+  },
+  {
+    "id": 50968353,
+    "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
+    "url": "",
+    "text": "I&#x27;m a postdoc and work in biomedical research. Our group focuses on computational analysis of human blood cells and we routinely train deep learning models on our data.<p>I&#x27;ve been using OpenAI and OpenCode for most of my code for some time now. Recently, we got a Claude For Science where scientific teams get a 100$ pro sub with a massive discount. It&#x27;s a very good deal and it worked great for about two months. Many people in our institute signed up for the same package as well.<p>The quality deteriorated massively couple days ago though. Opus 5.5 just refuses to touch any of my code with a stick. I only get a message saying the safeguards flagged my session and:<p>&gt; Details: [bio]<p>There&#x27;s no reason to flag the work from the biosafety perspective, of course. I&#x27;m simply analyzing steady-state data from healthy donors. I&#x27;ve also seen Opus 5.5 fail trying to research a grant proposal for me where I was asking for compute resources for developing a very generic bioinformatics tool.<p>What&#x27;s surprising is that Fable 5.2 continues to work (for now).<p>There&#x27;s no moral of the story, I&#x27;ve got zero loyalty to any of the AI providers and know they can stop working at any time.<p>tl;dr Opus 5.5 refuses to work on any of my &quot;machine learning for biology&quot; code.",
+    "score": 998,
+    "comments": 344,
+    "by": "f6v",
+    "time": 1797704970,
+    "hn_url": "https://news.ycombinator.com/item?id=50968353",
+    "relevance_score": 0
+  },
+  {
+    "id": 50965110,
+    "title": "What code looks like when you're blind",
+    "url": "https://quin.fyi/posts/what-code-looks-like.html",
+    "text": "",
+    "score": 172,
+    "comments": 25,
+    "by": "mwcampbell",
+    "time": 1797689405,
+    "hn_url": "https://news.ycombinator.com/item?id=50965110",
+    "relevance_score": 0
+  },
+  {
+    "id": 50955613,
+    "title": "City Wikis could make the internet kinda fun again",
+    "url": "https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again",
+    "text": "",
+    "score": 139,
+    "comments": 39,
+    "by": "cookmeplox",
+    "time": 1797619630,
+    "hn_url": "https://news.ycombinator.com/item?id=50955613",
+    "relevance_score": 0
+  },
+  {
+    "id": 50961166,
+    "title": "Woman experienced 'hibernation-like' state in winter for more than 30 years",
+    "url": "https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter",
+    "text": "",
+    "score": 162,
+    "comments": 83,
+    "by": "thunderbong",
+    "time": 1797652115,
+    "hn_url": "https://news.ycombinator.com/item?id=50961166",
+    "relevance_score": 0
+  },
+  {
+    "id": 50951469,
+    "title": "Notes from atop the A.I. summit",
+    "url": "https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm",
+    "text": "",
+    "score": 115,
+    "comments": 54,
+    "by": "jashkenas",
+    "time": 1797601959,
+    "hn_url": "https://news.ycombinator.com/item?id=50951469",
+    "relevance_score": 0
+  },
+  {
+    "id": 50969462,
+    "title": "Mateo Flórez, 90-year-old inventor creating paintings with X-ray and a scalpel",
+    "url": "https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html",
+    "text": "",
+    "score": 59,
+    "comments": 3,
+    "by": "embedding-shape",
+    "time": 1797710521,
+    "hn_url": "https://news.ycombinator.com/item?id=50969462",
+    "relevance_score": 0
+  },
+  {
+    "id": 50945868,
+    "title": "FLAME: Modified LAME MP3 encoder",
+    "url": "https://github.com/marcoarment/flame",
+    "text": "<a href=\"https:&#x2F;&#x2F;mastodon.social&#x2F;@marcoarment&#x2F;117804529493248057\" rel=\"nofollow\">https:&#x2F;&#x2F;mastodon.social&#x2F;@marcoarment&#x2F;117804529493248057</a>",
+    "score": 100,
+    "comments": 35,
+    "by": "josephduffy",
+    "time": 1797558465,
+    "hn_url": "https://news.ycombinator.com/item?id=50945868",
+    "relevance_score": 0
+  }
+]
