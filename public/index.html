@@ -313,10 +313,10 @@
     </header>
 
     <div class="page-hero">
-        <div class="page-date">📅 2026-12-21</div>
+        <div class="page-date">📅 2026-12-22</div>
         <h2>每日精选 · arXiv · Hacker News · GitHub Trending</h2>
         <p class="page-stats">
-            计算机视觉: 4 | 机器学习: 1
+            计算机视觉: 5
             <a href="archive.html">归档 →</a>
         </p>
     </div>
@@ -328,15 +328,15 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge">计算机视觉</span>
-          <span class="paper-id">2612.29421</span>
+          <span class="paper-id">2612.31944</span>
         </div>
         
       </div>
       <h3 class="paper-title">
-        <a href="https://arxiv.org/abs/2612.29421" target="_blank">Tokens Where it Matters: Surprise-Driven Adaptive Tokenization for 3D Masked Autoencoding</a>
+        <a href="https://arxiv.org/abs/2612.31944" target="_blank">StrandLift: Real-Time Hair Simulation with Sparse Neural Prediction and Contact Correction</a>
       </h3>
       
-      <p class="paper-authors">Tommaso Galliena, Austin T. Wang, Angel X. Chang</p>
+      <p class="paper-authors">Mohamad Mohebifar</p>
       
       <div class="paper-summary">
         
@@ -346,12 +346,12 @@
       
       <details class="paper-abstract">
         <summary>查看原文摘要</summary>
-        <p>Most 3D point cloud encoders split a point cloud into tokens with fixed geometric priors, such as voxel grids or farthest point sampling, so the number of tokens in a region depends on its size rather than the complexity of its content. In this work, we study how the choice of tokens affects self-supervised learning of 3D scene representations. We propose ATOM (Adaptive TOkens for Masked autoencoders), which learns tokens that adapt to the scene content without labels. A lightweight model learns to predict masked points from their surroundings, and token boundaries are placed where its predictions change, so large uniform surfaces are partitioned into few tokens while detailed regions are split into many. We train a masked autoencoder using independent voxel masking to prevent masked tokens from leaking positional information. We achieve competitive performance on segmentation, visual grounding, and question answering, matching or outperforming other MAE and adaptive tokenization methods while requiring fewer GFLOPs and tokens than existing methods. At its most accurate setting, ATOM uses 5.5x fewer tokens and 5.7x fewer GFLOPs than Volt-B on ScanNet. 3D encoders can thus use far fewer tokens when the tokens follow the scene content.</p>
+        <p>A hair simulator can predict motion at a few sites along each strand, but the curve reconstructed between sites can pass through the body. We study where to correct these contacts in StrandLift, a recurrent model with 18,608 parameters that predicts displacement residuals at eight sites on each of 120,000 strands. On four development clips, one correction of the reconstructed output reduced the count of point samples more than 2 mm inside the body from 589,063 to 22,115. Correcting all 23 movable points during simulation left 1,529 such samples but reduced throughput from 1,091 to 619 updates/s. On two rapid motions applied to two characters, adding a facial contact surface to both the eight-site update and the output reduced crossings deeper than 4 mm in a head-relative front region from 116,443 to zero. A separate rotation-dependent adjustment reduced mean position error against a rod simulation from 30.69 to 26.71 mm. Combining the changes gave two such crossings and 26.80 mm error at 1,252 updates/s on an RTX 4090, including dense GPU output. Most of the improvement on high-acceleration frames occurred during running. Total hair travel fell from 87.0% to 83.3% of reference travel.</p>
       </details>
       
       <div class="paper-links">
-        <a href="https://arxiv.org/abs/2612.29421" target="_blank" class="link-btn">📄 arXiv</a>
-        <a href="https://arxiv.org/pdf/2612.29421.pdf" target="_blank" class="link-btn">📥 PDF</a>
+        <a href="https://arxiv.org/abs/2612.31944" target="_blank" class="link-btn">📄 arXiv</a>
+        <a href="https://arxiv.org/pdf/2612.31944.pdf" target="_blank" class="link-btn">📥 PDF</a>
       </div>
     </article>
     
@@ -360,15 +360,15 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge">计算机视觉</span>
-          <span class="paper-id">2612.29418</span>
+          <span class="paper-id">2612.31930</span>
         </div>
         
       </div>
       <h3 class="paper-title">
-        <a href="https://arxiv.org/abs/2612.29418" target="_blank">HierGeo: Place-Aware Image-Text Retrieval for Earth Observation</a>
+        <a href="https://arxiv.org/abs/2612.31930" target="_blank">GaussianTryOn: 2D Gaussian Splatting for Image-Based Virtual Try-On</a>
       </h3>
       
-      <p class="paper-authors">Shubham Patle, Muhammad Zaigham Zaheer, Salman Khan</p>
+      <p class="paper-authors">Xiangyu Mu, Haijun Zhang, Dongliang Zhou, Wandong Zhang, Zhao Zhang 等 (6 位作者)</p>
       
       <div class="paper-summary">
         
@@ -378,12 +378,12 @@
       
       <details class="paper-abstract">
         <summary>查看原文摘要</summary>
-        <p>Earth observation (EO) vision-language models have grown in popularity, yet two limitations remain. First, existing EO training data relies on short category labels or generic captions that describe a typical scene of a category and rarely state where an image was taken. This limits performance on queries beyond coarse scene categories. Second, existing EO vision-language models rank images by overall image-text similarity, which often overlooks the place named in a query. They struggle with queries that combine semantic intent with place constraints, such as a named country or city. To address these limitations, we propose HierGeo, a hierarchical retrieval framework that pairs geographically grounded data with a pipeline that resolves place constraints before semantic ranking. We also introduce HierGeo-Train, which combines public satellite imagery with crowdsourced points of interest across 140 countries and 2,460 country-city pairs. It contains 464,553 image-caption pairs whose captions state a category, visible attributes, city, and country. We also introduce HierGeo-Bench, a benchmark of 23,470 place-constrained text-to-image queries over a known collection with metadata-defined relevance. Fine-tuning with HierGeo-Train improves zero-shot classification and cross-modal retrieval for both CLIP and SigLIP2. Our best model, SigLIP2-(Ours), raises mean zero-shot classification accuracy on seven EO benchmarks by 3.49 percentage points over the pretrained SigLIP2. On HierGeo-Bench, first filtering the gallery to the place named in the query and then ranking by image-text similarity is far more accurate than ranking the whole gallery with the place written in the query text (0.59-0.66 against at most 0.184 nDCG@10 on held-out scenes). When images carry no place labels, a learned router that predicts the place from the image embeddings recovers 70-80% of the gain of country filtering.</p>
+        <p>Image-based virtual try-on (VTON) aims to synthesize a realistic image of a person wearing a target garment while faithfully preserving garment appearance and person identity. Existing methods mainly follow either warping-based or diffusion-based paradigms. Warping-based methods are highly sensitive to geometric misalignment, often producing artifacts around garment boundaries. In contrast, diffusion-based methods rely on computationally expensive iterative denoising and tend to lose fine-grained garment details due to latent-space generation. To address these limitations, we propose GaussianTryOn, a geometry-scaffolded render-and-refine framework that introduces 2D Gaussian splatting into image-based virtual try-on. Specifically, a coarse geometric scaffold first establishes explicit spatial correspondence, after which a progressive Gaussian rendering module accurately restores garment structures and textures. Subsequently, a lightweight region-gated refiner removes rendering artifacts and enhances local details, while multi-region supervision enables region-specific optimization. On VITON-HD and DressCode, GaussianTryOn is competitive with state-of-the-art methods and faster than diffusion-based approaches. Code is available at https://github.com/MML-Group/GaussianTryOn</p>
       </details>
       
       <div class="paper-links">
-        <a href="https://arxiv.org/abs/2612.29418" target="_blank" class="link-btn">📄 arXiv</a>
-        <a href="https://arxiv.org/pdf/2612.29418.pdf" target="_blank" class="link-btn">📥 PDF</a>
+        <a href="https://arxiv.org/abs/2612.31930" target="_blank" class="link-btn">📄 arXiv</a>
+        <a href="https://arxiv.org/pdf/2612.31930.pdf" target="_blank" class="link-btn">📥 PDF</a>
       </div>
     </article>
     
@@ -392,15 +392,15 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge">计算机视觉</span>
-          <span class="paper-id">2612.29413</span>
+          <span class="paper-id">2612.31924</span>
         </div>
         
       </div>
       <h3 class="paper-title">
-        <a href="https://arxiv.org/abs/2612.29413" target="_blank">CrowdDirector: Controllable Multi-Human Motion Generation via Sparse Social Coordination</a>
+        <a href="https://arxiv.org/abs/2612.31924" target="_blank">Does One Model Rule Them All? Energy vs. Quality in Image Generation Models</a>
       </h3>
       
-      <p class="paper-authors">Yiming Huang, Wojciech Zielonka, Siwei Zhang, Alexander Richard, Michael Zollhöfer 等 (6 位作者)</p>
+      <p class="paper-authors">Md. Masud Mazumder, Vahab Khoshdel, Shaiful Chowdhury</p>
       
       <div class="paper-summary">
         
@@ -410,12 +410,12 @@
       
       <details class="paper-abstract">
         <summary>查看原文摘要</summary>
-        <p>Generating multi-person motion requires modeling both individual behavior and group-level social coordination. Existing methods either compose pairwise interactions, limiting global coordination, or jointly generate full-body motion, increasing complexity with group size. Our key insight is that social coordination can be modeled jointly in a compact, socially expressive motion space without jointly synthesizing every person's full-body motion. We introduce CrowdDirector, a hierarchical generative framework that separates global social coordination from local body motion. In the first stage, SocialDiT, a social diffusion transformer, alternates temporal and social attention to jointly generate compact root, head, and wrist trajectories for all people, capturing spatial relationships and coarse body activities. It supports individual and scene descriptions for semantic guidance, and incorporates relational commands specifying proximity, gaze, and relative orientation into social attention for explicit group control. To bridge global coordination and local motion synthesis, we extract contextual social latents from SocialDiT that complement the explicit trajectories. Together, these trajectories and latents guide BodyDiT, a shared motion prior that generates expressive full-body motion independently for each person. Experiments on Embody3D demonstrate that CrowdDirector achieves state-of-the-art performance in text-to-motion generation, motion forecasting, and relational control, while scaling to larger crowds and achieving 24.4 FPS for 32-person scenes on a single NVIDIA A100.</p>
+        <p>Image generation models are usually chosen for their output quality, while their energy consumption is rarely reported and often approximated by proxies such as floating-point operations (FLOPs). Even measured values depend on how they are obtained. It therefore remains unclear whether such proxies reflect energy, how energy trades off against quality across models, and whether these comparisons hold under different measurement choices. In this paper, we conduct a controlled experiment on five image generation models from three families (AE, VAE, DCGAN, WGAN-GP, and DDPM), measuring training and inference energy with two tools under two training budgets (a fixed number of epochs and a quality target), and compare the models by quality per joule (QpJ). We find that energy differs most between networks, while the training paradigm adjusts it within a shared network. Parameter counts fail to rank the models by energy, and FLOPs rank them correctly but overstate the differences, whereas training time tracks energy on the same hardware. DCGAN achieves the highest QpJ in every setting, whereas DDPM, despite the best output quality, has up to 18$\times$ lower QpJ. The order of the others depends on the training budget and on which phases are counted. We recommend reporting energy with its measurement tool, the phases it covers, and the training budget, and choosing the least energy-intensive model that meets the required quality.</p>
       </details>
       
       <div class="paper-links">
-        <a href="https://arxiv.org/abs/2612.29413" target="_blank" class="link-btn">📄 arXiv</a>
-        <a href="https://arxiv.org/pdf/2612.29413.pdf" target="_blank" class="link-btn">📥 PDF</a>
+        <a href="https://arxiv.org/abs/2612.31924" target="_blank" class="link-btn">📄 arXiv</a>
+        <a href="https://arxiv.org/pdf/2612.31924.pdf" target="_blank" class="link-btn">📥 PDF</a>
       </div>
     </article>
     
@@ -424,15 +424,15 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge">计算机视觉</span>
-          <span class="paper-id">2612.29408</span>
+          <span class="paper-id">2612.31920</span>
         </div>
         
       </div>
       <h3 class="paper-title">
-        <a href="https://arxiv.org/abs/2612.29408" target="_blank">AutoCV-Bench: Can Frontier Models Autonomously Solve Computer Vision Problems?</a>
+        <a href="https://arxiv.org/abs/2612.31920" target="_blank">Breaking Ties for Free: Probability Read-Outs of Open Multimodal Judges for Best-of-N Text-to-Image Selection</a>
       </h3>
       
-      <p class="paper-authors">Hanoona Rasheed, Mohammed Irfan Kurpath, Mohamed Atef Abouelhadid, Ankan Deria, Diaa Addeen Abuhani 等 (15 位作者)</p>
+      <p class="paper-authors">Gia-Huy Thai, Van-Truong Le</p>
       
       <div class="paper-summary">
         
@@ -442,12 +442,12 @@
       
       <details class="paper-abstract">
         <summary>查看原文摘要</summary>
-        <p>Frontier models show strong semantic understanding, yet direct visual inference remains unreliable on precision-demanding tasks and costly at scale. Instead of using them as predictors, we study autonomous computer vision engineering, where frontier models build deployable vision systems. We introduce AutoCV-Bench , 46 application-level computer vision problems across six domains, diverse visual inputs, and practical challenges, each with a human expert reference and compute budget. We evaluate four frontier models as an Independent CV Agent handling end-to-end development and as a CV Expert guiding a fixed coding agent. Across the benchmark, frontier models surpass the coding-agent baseline and reach human references on average, yet rankings depend on the setting: Claude Fable 5.2 leads Independent CV Agent, whereas Gemini 4 Neon performs best in CV Expert, with delegation lifting scores from 68.9 to 69.5 at 59% lower token cost. Although 75% of lower-performing runs select a suitable specialist family, quality hinges on problem formulation, visual representations, spatial decomposition, and adaptation, leaving hidden shifts, noisy labels, and trained multi-model pipelines hard. Models also use direct vision to inspect data, masks, and error overlays to refine pipelines, showing a new role: not replacing dedicated vision models, but autonomously building better ones.</p>
+        <p>In best-of-N text-to-image generation, a multimodal judge keeps the best of several images by its Yes or No answer or probability of Yes. Probabilities are known to help, but for judges without fine-tuning we found no measure of how much, why, or at what cost. Qwen3-VL-8B and Gemma-3-12B choose among 16 SANA-1.6B images for each of 400 GenEval style prompts. GenEval's detector grades but never selects. Tests are pre-registered. At no extra call, the probability raises the pick's detector accuracy by a modest 3.2 and 4.0 points with four candidates, on a scale from a random pick's 58.4 percent to an oracle pick's 78.1. Gemma-3-12B's larger gain reflects its excess Yes answers. On our images, the answer is this probability cut at one half, so several images usually share the top answer. The gain comes from breaking these ties. Per-element questions (2.44 calls), a tie-breaking score question or another judge add no confirmed gain over the better judge's single call. One rater, an author, checked only Qwen3-VL-8B: where its read-outs keep images with opposite detector verdicts, the rater mostly gives both the same verdict, supporting the gain's direction, not its size.</p>
       </details>
       
       <div class="paper-links">
-        <a href="https://arxiv.org/abs/2612.29408" target="_blank" class="link-btn">📄 arXiv</a>
-        <a href="https://arxiv.org/pdf/2612.29408.pdf" target="_blank" class="link-btn">📥 PDF</a>
+        <a href="https://arxiv.org/abs/2612.31920" target="_blank" class="link-btn">📄 arXiv</a>
+        <a href="https://arxiv.org/pdf/2612.31920.pdf" target="_blank" class="link-btn">📥 PDF</a>
       </div>
     </article>
     
@@ -455,16 +455,16 @@
     <article class="paper-card">
       <div class="paper-header">
         <div class="left-header">
-          <span class="category-badge">机器学习</span>
-          <span class="paper-id">2612.29397</span>
+          <span class="category-badge">计算机视觉</span>
+          <span class="paper-id">2612.31919</span>
         </div>
         
       </div>
       <h3 class="paper-title">
-        <a href="https://arxiv.org/abs/2612.29397" target="_blank">EVidRL: Efficient Long-Video Reinforcement Learning through Cross-Stage Execution Orchestration</a>
+        <a href="https://arxiv.org/abs/2612.31919" target="_blank">Not Every Change Matters: Selective Visual Alignment in Multimodal Large Language Models</a>
       </h3>
       
-      <p class="paper-authors">Fanzhe Yan, An Wang, Hankun Dai, Ming Hu, Jiaqi Yu 等 (10 位作者)</p>
+      <p class="paper-authors">Gaofei Chen, Xi Xiao, Zhaohan Meng, Yige Wang, Tianyang Wang 等 (7 位作者)</p>
       
       <div class="paper-summary">
         
@@ -474,12 +474,12 @@
       
       <details class="paper-abstract">
         <summary>查看原文摘要</summary>
-        <p>Long-video reinforcement learning (RL) is essential for advancing the visual understanding capabilities of vision-language models in tasks such as movie comprehension and video question answering. However, group-based RL algorithms such as GRPO generate and optimize multiple trajectories sharing the same visual prompts, incurring substantial computational redundancy across execution stages. Existing systems lack a unified approach to reusing computation across training trajectories, execution engines, and inference replicas. In this paper, we present EVidRL, a redundancy-aware execution framework that coordinates computation reuse throughout the RL pipeline. To this end, EVidRL introduces three complementary techniques: distributed shared-prefix training tailored to compressed attention under context parallelism; cross-engine visual feature reuse between rollout and training; and prompt-affinity routing to improve visual feature and prefix KV cache reuse. Long-horizon evaluations on a 305B-scale DeepSeek-V4-Flash-Vision model across two distinct experimental configurations demonstrate that EVidRL achieves end-to-end speedups of $2.94\times$ and $2.90\times$, respectively, over a verl 0.9.1 baseline.</p>
+        <p>Reliable visual grounding starts from the question: it determines which parts of an image matter to the answer, and therefore whether a given edit should change that answer at all. A model must respond selectively, changing the answer when an edit touches the evidence the question depends on and leaving it alone otherwise. Counterfactual training usually pairs an edited image with an answer that should change, which lets a model succeed by noticing that the image was edited rather than by working out what the edit means for the question. We address this with Selective Visual Alignment, an offline preference objective for multimodal large language models. SVA crosses each edit with two questions, so the same edited image must change one answer and preserve the other. Noticing the edit is then no longer enough. The objective combines correct-answer supervision with explicit constraints on how predictions shift across images, rewarding sensitivity to relevant edits and invariance to irrelevant ones. A matched-data protocol evaluates both behaviors under unseen editors and unseen rendering or capture processes. SVA turns selectivity into an explicit learning target while keeping inference to a single image and a single question.</p>
       </details>
       
       <div class="paper-links">
-        <a href="https://arxiv.org/abs/2612.29397" target="_blank" class="link-btn">📄 arXiv</a>
-        <a href="https://arxiv.org/pdf/2612.29397.pdf" target="_blank" class="link-btn">📥 PDF</a>
+        <a href="https://arxiv.org/abs/2612.31919" target="_blank" class="link-btn">📄 arXiv</a>
+        <a href="https://arxiv.org/pdf/2612.31919.pdf" target="_blank" class="link-btn">📥 PDF</a>
       </div>
     </article>
     
@@ -488,18 +488,18 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge hn-badge">HN</span>
-          <span class="paper-id">▲ 423 &nbsp;💬 130</span>
+          <span class="paper-id">▲ 994 &nbsp;💬 321</span>
         </div>
         <span class="score-badge">推荐度 0/100</span>
       </div>
       <h3 class="paper-title">
-        <a href="https://news.ycombinator.com/item?id=50980867" target="_blank">I got a live feed of everyone's Gemini chat titles</a>
+        <a href="https://news.ycombinator.com/item?id=50999227" target="_blank">Opus 5.6 can't write a tokenizer</a>
       </h3>
-      <p class="paper-authors">by sdko</p>
+      <p class="paper-authors">by ubutler</p>
       
       <div class="paper-links">
-        <a href="https://news.ycombinator.com/item?id=50980867" target="_blank" class="link-btn">💬 HN 讨论</a>
-        <a href="https://paul.koeck.dev/writeups/gemini-chat-titles" target="_blank" class="link-btn">🔗 原文</a>
+        <a href="https://news.ycombinator.com/item?id=50999227" target="_blank" class="link-btn">💬 HN 讨论</a>
+        <a href="https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1" target="_blank" class="link-btn">🔗 原文</a>
       </div>
     </article>
     
@@ -507,18 +507,18 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge hn-badge">HN</span>
-          <span class="paper-id">▲ 70 &nbsp;💬 51</span>
+          <span class="paper-id">▲ 146 &nbsp;💬 38</span>
         </div>
         <span class="score-badge">推荐度 0/100</span>
       </div>
       <h3 class="paper-title">
-        <a href="https://news.ycombinator.com/item?id=50982994" target="_blank">Hacks went exponential in 2026 – CVEs hit a 32x pace</a>
+        <a href="https://news.ycombinator.com/item?id=51000756" target="_blank">Kimi K3.2 Flash</a>
       </h3>
-      <p class="paper-authors">by p-s-v</p>
+      <p class="paper-authors">by tocariimaa</p>
       
       <div class="paper-links">
-        <a href="https://news.ycombinator.com/item?id=50982994" target="_blank" class="link-btn">💬 HN 讨论</a>
-        <a href="https://www.petervijeh.com/projects/hacks-and-outages" target="_blank" class="link-btn">🔗 原文</a>
+        <a href="https://news.ycombinator.com/item?id=51000756" target="_blank" class="link-btn">💬 HN 讨论</a>
+        <a href="https://www.kimi.ai/blog/kimi-k3-2-flash" target="_blank" class="link-btn">🔗 原文</a>
       </div>
     </article>
     
@@ -526,18 +526,18 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge hn-badge">HN</span>
-          <span class="paper-id">▲ 331 &nbsp;💬 45</span>
+          <span class="paper-id">▲ 61 &nbsp;💬 20</span>
         </div>
         <span class="score-badge">推荐度 0/100</span>
       </div>
       <h3 class="paper-title">
-        <a href="https://news.ycombinator.com/item?id=50952276" target="_blank">Mistral 5 Architecture Notes</a>
+        <a href="https://news.ycombinator.com/item?id=51000839" target="_blank">DeepSeek prices may be causing Anthropic to influence government regulations</a>
       </h3>
-      <p class="paper-authors">by ModelForge</p>
+      <p class="paper-authors">by 0xbadcafebee</p>
       
       <div class="paper-links">
-        <a href="https://news.ycombinator.com/item?id=50952276" target="_blank" class="link-btn">💬 HN 讨论</a>
-        <a href="https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html" target="_blank" class="link-btn">🔗 原文</a>
+        <a href="https://news.ycombinator.com/item?id=51000839" target="_blank" class="link-btn">💬 HN 讨论</a>
+        <a href="https://mutable.cc/blog/deepseek-is-crushing-anthropic/" target="_blank" class="link-btn">🔗 原文</a>
       </div>
     </article>
     
@@ -545,18 +545,18 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge hn-badge">HN</span>
-          <span class="paper-id">▲ 363 &nbsp;💬 867</span>
+          <span class="paper-id">▲ 1029 &nbsp;💬 1184</span>
         </div>
         <span class="score-badge">推荐度 0/100</span>
       </div>
       <h3 class="paper-title">
-        <a href="https://news.ycombinator.com/item?id=50977627" target="_blank">Ask HN: What are your predictions for 2027?</a>
+        <a href="https://news.ycombinator.com/item?id=50995718" target="_blank">Opus 5.6 and Sonnet 5.6</a>
       </h3>
-      <p class="paper-authors">by csomar</p>
+      <p class="paper-authors">by _hmj</p>
       
       <div class="paper-links">
-        <a href="https://news.ycombinator.com/item?id=50977627" target="_blank" class="link-btn">💬 HN 讨论</a>
-        
+        <a href="https://news.ycombinator.com/item?id=50995718" target="_blank" class="link-btn">💬 HN 讨论</a>
+        <a href="https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6" target="_blank" class="link-btn">🔗 原文</a>
       </div>
     </article>
     
@@ -564,18 +564,18 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge hn-badge">HN</span>
-          <span class="paper-id">▲ 130 &nbsp;💬 42</span>
+          <span class="paper-id">▲ 704 &nbsp;💬 149</span>
         </div>
         <span class="score-badge">推荐度 0/100</span>
       </div>
       <h3 class="paper-title">
-        <a href="https://news.ycombinator.com/item?id=50935846" target="_blank">The Load Choker: An Australian Invention That Makes Tie-Down Faster and Safer</a>
+        <a href="https://news.ycombinator.com/item?id=50997088" target="_blank">Don't cancel your subscriptions, open-source your traces</a>
       </h3>
-      <p class="paper-authors">by surprisetalk</p>
+      <p class="paper-authors">by davidyli</p>
       
       <div class="paper-links">
-        <a href="https://news.ycombinator.com/item?id=50935846" target="_blank" class="link-btn">💬 HN 讨论</a>
-        <a href="https://www.core77.com/posts/145995/The-Load-Choker-An-Australian-Invention-That-Makes-Tie-Down-Faster-and-Safer" target="_blank" class="link-btn">🔗 原文</a>
+        <a href="https://news.ycombinator.com/item?id=50997088" target="_blank" class="link-btn">💬 HN 讨论</a>
+        <a href="https://www.jonat.li/writing/share-your-traces" target="_blank" class="link-btn">🔗 原文</a>
       </div>
     </article>
     
@@ -583,18 +583,18 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge hn-badge">HN</span>
-          <span class="paper-id">▲ 145 &nbsp;💬 19</span>
+          <span class="paper-id">▲ 137 &nbsp;💬 32</span>
         </div>
         <span class="score-badge">推荐度 0/100</span>
       </div>
       <h3 class="paper-title">
-        <a href="https://news.ycombinator.com/item?id=50979750" target="_blank">A 17 year old macOS bug</a>
+        <a href="https://news.ycombinator.com/item?id=50999634" target="_blank">Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you</a>
       </h3>
-      <p class="paper-authors">by todsacerdoti</p>
+      <p class="paper-authors">by acossta</p>
       
       <div class="paper-links">
-        <a href="https://news.ycombinator.com/item?id=50979750" target="_blank" class="link-btn">💬 HN 讨论</a>
-        <a href="https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug" target="_blank" class="link-btn">🔗 原文</a>
+        <a href="https://news.ycombinator.com/item?id=50999634" target="_blank" class="link-btn">💬 HN 讨论</a>
+        <a href="https://simonwillison.net/2026/Dec/21/claude-5-6/" target="_blank" class="link-btn">🔗 原文</a>
       </div>
     </article>
     
@@ -602,18 +602,18 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge hn-badge">HN</span>
-          <span class="paper-id">▲ 48 &nbsp;💬 3</span>
+          <span class="paper-id">▲ 500 &nbsp;💬 55</span>
         </div>
         <span class="score-badge">推荐度 0/100</span>
       </div>
       <h3 class="paper-title">
-        <a href="https://news.ycombinator.com/item?id=50981562" target="_blank">Iskierka – programming language for synthetic data generation</a>
+        <a href="https://news.ycombinator.com/item?id=50996047" target="_blank">Upload your agent logs to accelerate open-source LLM research</a>
       </h3>
-      <p class="paper-authors">by wojfilgames</p>
+      <p class="paper-authors">by MonLiH</p>
       
       <div class="paper-links">
-        <a href="https://news.ycombinator.com/item?id=50981562" target="_blank" class="link-btn">💬 HN 讨论</a>
-        <a href="https://github.com/wojfil/iskierka" target="_blank" class="link-btn">🔗 原文</a>
+        <a href="https://news.ycombinator.com/item?id=50996047" target="_blank" class="link-btn">💬 HN 讨论</a>
+        <a href="https://commontraces.org/" target="_blank" class="link-btn">🔗 原文</a>
       </div>
     </article>
     
@@ -621,18 +621,18 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge hn-badge">HN</span>
-          <span class="paper-id">▲ 17 &nbsp;💬 1</span>
+          <span class="paper-id">▲ 137 &nbsp;💬 22</span>
         </div>
         <span class="score-badge">推荐度 0/100</span>
       </div>
       <h3 class="paper-title">
-        <a href="https://news.ycombinator.com/item?id=50982646" target="_blank">Mixture-of-Loops Transformer</a>
+        <a href="https://news.ycombinator.com/item?id=50999318" target="_blank">Apple Container (2025)</a>
       </h3>
-      <p class="paper-authors">by frozenseven</p>
+      <p class="paper-authors">by based2</p>
       
       <div class="paper-links">
-        <a href="https://news.ycombinator.com/item?id=50982646" target="_blank" class="link-btn">💬 HN 讨论</a>
-        <a href="https://arxiv.org/abs/2611.34923" target="_blank" class="link-btn">🔗 原文</a>
+        <a href="https://news.ycombinator.com/item?id=50999318" target="_blank" class="link-btn">💬 HN 讨论</a>
+        <a href="https://github.com/apple/container" target="_blank" class="link-btn">🔗 原文</a>
       </div>
     </article>
     
@@ -641,7 +641,7 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge gh-badge">Python</span>
-          <span class="paper-id">⭐ 52,787 &nbsp;+613 today</span>
+          <span class="paper-id">⭐ 53,534 &nbsp;+753 today</span>
         </div>
         <span class="score-badge">推荐度 55/100</span>
       </div>
@@ -677,7 +677,7 @@
       agentic-awesome-skills  
 
     
-      3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.</p>
+      3,899+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.</p>
       
       <div class="paper-links">
         <a href="https://github.com/sponsors/sickn33" target="_blank" class="link-btn">⭐ GitHub</a>
@@ -687,81 +687,13 @@
     <article class="paper-card gh-card" style="border-left: 3px solid var(--gh-color);">
       <div class="paper-header">
         <div class="left-header">
-          <span class="category-badge gh-badge">TypeScript</span>
-          <span class="paper-id">⭐ 122,977 &nbsp;+682 today</span>
-        </div>
-        <span class="score-badge">推荐度 40/100</span>
-      </div>
-      <h3 class="paper-title">
-        <a href="https://github.com/immich-app/immich" target="_blank">immich-app/immich</a>
-      </h3>
-      <p class="paper-authors">Star
-
-
-  
-
-  
-    
-    
-
-
-      
-        immich-app /
-
-      immich  
-
-    
-      High performance self-hosted photo and video management solution.</p>
-      
-      <div class="paper-links">
-        <a href="https://github.com/immich-app/immich" target="_blank" class="link-btn">⭐ GitHub</a>
-      </div>
-    </article>
-    
-    <article class="paper-card gh-card" style="border-left: 3px solid var(--gh-color);">
-      <div class="paper-header">
-        <div class="left-header">
-          <span class="category-badge gh-badge">Python</span>
-          <span class="paper-id">⭐ 4,252 &nbsp;+1240 today</span>
-        </div>
-        <span class="score-badge">推荐度 0/100</span>
-      </div>
-      <h3 class="paper-title">
-        <a href="https://github.com/google/GNM" target="_blank">google/GNM</a>
-      </h3>
-      <p class="paper-authors">Star
-
-
-  
-
-  
-    
-    
-
-
-      
-        google /
-
-      GNM  
-
-    
-      An open ecosystem of parametric human models and perception stacks, starting with GNM Head.</p>
-      
-      <div class="paper-links">
-        <a href="https://github.com/google/GNM" target="_blank" class="link-btn">⭐ GitHub</a>
-      </div>
-    </article>
-    
-    <article class="paper-card gh-card" style="border-left: 3px solid var(--gh-color);">
-      <div class="paper-header">
-        <div class="left-header">
           <span class="category-badge gh-badge">JavaScript</span>
-          <span class="paper-id">⭐ 823 &nbsp;+327 today</span>
+          <span class="paper-id">⭐ 326,374 &nbsp;+616 today</span>
         </div>
-        <span class="score-badge">推荐度 0/100</span>
+        <span class="score-badge">推荐度 30/100</span>
       </div>
       <h3 class="paper-title">
-        <a href="https://github.com/sponsors/HiveForensics-AI" target="_blank">sponsors/HiveForensics-AI</a>
+        <a href="https://github.com/sponsors/affaan-m" target="_blank">sponsors/affaan-m</a>
       </h3>
       <p class="paper-authors">Sponsor
     
@@ -787,15 +719,49 @@
 
 
       
-        HiveForensics-AI /
+        affaan-m /
 
-      knolo-core  
+      ECC  
 
     
-      The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.</p>
+      The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.</p>
       
       <div class="paper-links">
-        <a href="https://github.com/sponsors/HiveForensics-AI" target="_blank" class="link-btn">⭐ GitHub</a>
+        <a href="https://github.com/sponsors/affaan-m" target="_blank" class="link-btn">⭐ GitHub</a>
+      </div>
+    </article>
+    
+    <article class="paper-card gh-card" style="border-left: 3px solid var(--gh-color);">
+      <div class="paper-header">
+        <div class="left-header">
+          <span class="category-badge gh-badge">Python</span>
+          <span class="paper-id">⭐ 41,805 &nbsp;+311 today</span>
+        </div>
+        <span class="score-badge">推荐度 10/100</span>
+      </div>
+      <h3 class="paper-title">
+        <a href="https://github.com/HKUDS/Vibe-Trading" target="_blank">HKUDS/Vibe-Trading</a>
+      </h3>
+      <p class="paper-authors">Star
+
+
+  
+
+  
+    
+    
+
+
+      
+        HKUDS /
+
+      Vibe-Trading  
+
+    
+      "Vibe-Trading: Your Personal Trading Agent"</p>
+      
+      <div class="paper-links">
+        <a href="https://github.com/HKUDS/Vibe-Trading" target="_blank" class="link-btn">⭐ GitHub</a>
       </div>
     </article>
     
@@ -803,7 +769,7 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge gh-badge">TypeScript</span>
-          <span class="paper-id">⭐ 6,895 &nbsp;+1369 today</span>
+          <span class="paper-id">⭐ 9,130 &nbsp;+1926 today</span>
         </div>
         <span class="score-badge">推荐度 0/100</span>
       </div>
@@ -849,13 +815,13 @@
     <article class="paper-card gh-card" style="border-left: 3px solid var(--gh-color);">
       <div class="paper-header">
         <div class="left-header">
-          <span class="category-badge gh-badge">TypeScript</span>
-          <span class="paper-id">⭐ 23,349 &nbsp;+57 today</span>
+          <span class="category-badge gh-badge">Python</span>
+          <span class="paper-id">⭐ 6,921 &nbsp;+1839 today</span>
         </div>
         <span class="score-badge">推荐度 0/100</span>
       </div>
       <h3 class="paper-title">
-        <a href="https://github.com/ag-ui-protocol/ag-ui" target="_blank">ag-ui-protocol/ag-ui</a>
+        <a href="https://github.com/google/GNM" target="_blank">google/GNM</a>
       </h3>
       <p class="paper-authors">Star
 
@@ -868,28 +834,62 @@
 
 
       
-        ag-ui-protocol /
+        google /
 
-      ag-ui  
+      GNM  
 
     
-      AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.</p>
+      An open ecosystem of parametric human models and perception stacks, starting with GNM Head.</p>
       
       <div class="paper-links">
-        <a href="https://github.com/ag-ui-protocol/ag-ui" target="_blank" class="link-btn">⭐ GitHub</a>
+        <a href="https://github.com/google/GNM" target="_blank" class="link-btn">⭐ GitHub</a>
       </div>
     </article>
     
     <article class="paper-card gh-card" style="border-left: 3px solid var(--gh-color);">
       <div class="paper-header">
         <div class="left-header">
-          <span class="category-badge gh-badge">Rust</span>
-          <span class="paper-id">⭐ 23,065 &nbsp;+180 today</span>
+          <span class="category-badge gh-badge">TypeScript</span>
+          <span class="paper-id">⭐ 4,200 &nbsp;+1134 today</span>
         </div>
         <span class="score-badge">推荐度 0/100</span>
       </div>
       <h3 class="paper-title">
-        <a href="https://github.com/sponsors/1jehuang" target="_blank">sponsors/1jehuang</a>
+        <a href="https://github.com/openhackai/OpenHack" target="_blank">openhackai/OpenHack</a>
+      </h3>
+      <p class="paper-authors">Star
+
+
+  
+
+  
+    
+    
+
+
+      
+        openhackai /
+
+      OpenHack  
+
+    
+      The #1 Open Source Pentest Harness</p>
+      
+      <div class="paper-links">
+        <a href="https://github.com/openhackai/OpenHack" target="_blank" class="link-btn">⭐ GitHub</a>
+      </div>
+    </article>
+    
+    <article class="paper-card gh-card" style="border-left: 3px solid var(--gh-color);">
+      <div class="paper-header">
+        <div class="left-header">
+          <span class="category-badge gh-badge">Python</span>
+          <span class="paper-id">⭐ 133,326 &nbsp;+1640 today</span>
+        </div>
+        <span class="score-badge">推荐度 0/100</span>
+      </div>
+      <h3 class="paper-title">
+        <a href="https://github.com/sponsors/debpalash" target="_blank">sponsors/debpalash</a>
       </h3>
       <p class="paper-authors">Sponsor
     
@@ -915,30 +915,43 @@
 
 
       
-        1jehuang /
+        debpalash /
 
-      jcode  
+      VoiceStudio  
 
     
-      High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows</p>
+      VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription &amp; audiobook creation in 646 languages.</p>
       
       <div class="paper-links">
-        <a href="https://github.com/sponsors/1jehuang" target="_blank" class="link-btn">⭐ GitHub</a>
+        <a href="https://github.com/sponsors/debpalash" target="_blank" class="link-btn">⭐ GitHub</a>
       </div>
     </article>
     
     <article class="paper-card gh-card" style="border-left: 3px solid var(--gh-color);">
       <div class="paper-header">
         <div class="left-header">
-          <span class="category-badge gh-badge">C</span>
-          <span class="paper-id">⭐ 25,048 &nbsp;+202 today</span>
+          <span class="category-badge gh-badge">Rust</span>
+          <span class="paper-id">⭐ 12,651 &nbsp;+793 today</span>
         </div>
         <span class="score-badge">推荐度 0/100</span>
       </div>
       <h3 class="paper-title">
-        <a href="https://github.com/antirez/ds4" target="_blank">antirez/ds4</a>
+        <a href="https://github.com/sponsors/fastrepl" target="_blank">sponsors/fastrepl</a>
       </h3>
-      <p class="paper-authors">Star
+      <p class="paper-authors">Sponsor
+    
+  
+
+
+
+      
+            
+    
+
+    
+
+        
+          Star
 
 
   
@@ -949,15 +962,15 @@
 
 
       
-        antirez /
+        fastrepl /
 
-      ds4  
+      anarlog  
 
     
-      DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm</p>
+      Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK &amp; native Rust/GPUI alternative to Granola.</p>
       
       <div class="paper-links">
-        <a href="https://github.com/antirez/ds4" target="_blank" class="link-btn">⭐ GitHub</a>
+        <a href="https://github.com/sponsors/fastrepl" target="_blank" class="link-btn">⭐ GitHub</a>
       </div>
     </article>
     
