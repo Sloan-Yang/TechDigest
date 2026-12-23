@@ -1,0 +1,113 @@
+[
+  {
+    "id": "2612.35528",
+    "title": "Atlas: Persistent Spatial Memory for Map-Grounded World Generation",
+    "abstract": "Recent developments in video world modeling allow for interactive exploration of generated environments. However, those models struggle to maintain a consistent memory of the world: when returning to a previously explored area, they generate a different world from the one observed before. Retrieving past frames only partially solves this issue as its cost grows with generation length rather than world size, and stored frames become stale as the world changes. We propose Atlas to learn an implicit, map-grounded world memory. Atlas jointly generates the first-person view and an abstract top-down map of the world, conditioned on an expandable memory that spans the explored world. Because the model generates its own map, memory cells can be tied to map locations, so the memory is read and updated recurrently by location rather than by time. On Minecraft villages, Atlas outperforms baselines based on frame retrieval, 3D world states and latent registers, restoring the identity of the mob seen before in 77% of returns within the map, against at most 21% for the baselines. We further show that Atlas extends to dynamic scenes, updating its memory as the world changes. Anchored to the map, the same memory can also be shared between multiple characters.",
+    "authors": [
+      "Alexander Pondaven",
+      "Jenny Seidenschwarz",
+      "Sirish Srinivasan",
+      "Philip Torr",
+      "Jeffrey Hawke",
+      "Fabio Pizzati",
+      "Jesse Allardice"
+    ],
+    "published": "2026-12-21",
+    "updated": "2026-12-21",
+    "categories": [
+      "cs.CV",
+      "cs.AI",
+      "cs.LG"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.35528.pdf",
+    "abs_url": "https://arxiv.org/abs/2612.35528",
+    "primary_category": "cs.CV"
+  },
+  {
+    "id": "2612.35525",
+    "title": "TRACER: Temporal Response-Aware Calibration for Error Reduction in Quantized Causal World Models",
+    "abstract": "Causal world models enable interactive video generation under camera and action control, yet their Diffusion Transformer (DiT) backbones incur prohibitive memory footprints and strict latency bottlenecks. While weight-activation quantization effectively alleviates both costs in bi-directional video diffusion models, directly applying it to causal world models causes severe visual degradation over long-horizon rollouts. We trace this temporal drift to causal context propagation: key/value (K/V) projections commit each video chunk into the KV cache once, which is then repeatedly queried by subsequent chunks across multiple denoising steps while continuous latent rollouts progressively compound errors forward. Relying on local, chunk-independent reconstruction objectives, standard quantizers and uniform low-rank compensation overlook this cross-chunk propagation structure, reconstructing all channels equally. To address this, we propose TRACER (Temporal Response-Aware Calibration for Error Reduction), a post-quantization K/V calibration method guided by causal attention sensitivity. Specifically, TRACER quantifies how strongly future chunks' attention outputs respond to perturbations in each cached channel, leveraging this sensitivity to allocate a finite low-rank budget toward the most impactful error directions. Guided by causal attention sensitivity, the low-rank correction branch is calibrated in closed form against full-precision targets on self-generated quantized trajectories via two-pass recollection. Experiments across four world models and four quantizers show that TRACER consistently improves visual quality and visual plausibility. Under W4A8, TRACER reduces end-to-end latency by up to 30.7% and peak memory by 59.0% over BF16.",
+    "authors": [
+      "Yufeng Yuan",
+      "Shuaiting Li",
+      "Jiahao Wang",
+      "Jingye Chen",
+      "Qiuyu Wang",
+      "Hao Ouyang",
+      "Yujun Shen",
+      "Haibin Shen",
+      "Yao Yao"
+    ],
+    "published": "2026-12-21",
+    "updated": "2026-12-21",
+    "categories": [
+      "cs.CV"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.35525.pdf",
+    "abs_url": "https://arxiv.org/abs/2612.35525",
+    "primary_category": "cs.CV"
+  },
+  {
+    "id": "2612.35524",
+    "title": "Omni-Agent: Harnessing Agents for Any Modality",
+    "abstract": "The data that people and instruments produce extend far beyond text, images, audio and video: medical volumes, physiological and seismic signals, radar, 3D scans, and their combinations. Native omni-modal models ingest only 15 of the 126 modalities in the atlas we compile, and coding agents open almost any file yet often misread its content. We present Omni-Agent, an open-source agent harness that lets any LLM perceive, understand and reason over arbitrary modalities without training. It builds on one observation: modalities form an open set, whereas the data forms that carry them are closed. Its Sense layer attaches perception operators to eleven such forms; they verify on the bytes how a file is decoded and read its content from coarse to fine. Its Mind layer solves each question along independent trajectories and, wherever these disagree, measures the files again. We score perception and answers separately on ten backbones, three GPT models and seven open-weight models from 9B to 552B parameters. Over a tools-only agent, Omni-Agent improves perception on hard tasks by 10.1 points and overall answer accuracy by 8.8 points on average, with gains on every backbone. With GPT-6.2-sol it reaches 98.1% perception accuracy and surpasses Claude Code with Claude Opus 5 by 12.5 points on hard tasks.",
+    "authors": [
+      "Hao Fei",
+      "Mingyang Hao",
+      "Tianjie Ju",
+      "Bobo Li",
+      "Shengqiong Wu"
+    ],
+    "published": "2026-12-21",
+    "updated": "2026-12-21",
+    "categories": [
+      "cs.CV"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.35524.pdf",
+    "abs_url": "https://arxiv.org/abs/2612.35524",
+    "primary_category": "cs.CV"
+  },
+  {
+    "id": "2612.35523",
+    "title": "States Before Pixels: Large-scale Text-to-Video Generation in Representation Space",
+    "abstract": "Video representations learned by vision foundation models encode scene semantics and dynamics as spatiotemporal world states beyond pixel appearance. While representation autoencoders have shown promise for image generation, representation-space video generation remains largely underexplored, with the higher dimensionality of video representations posing additional challenges. In this paper, we demonstrate that native video representations can serve as effective modeling targets for large-scale, open-domain text-to-video generation. Our approach, WorldFlow, separates world-state modeling from visual rendering: a text-conditioned flow model first generates latent world states directly in native V-JEPA space, and a second-stage flow model then renders these states into high-quality videos in VAE space. This design retains the learned semantic structure of pretrained video representations as the basis for generation, while allowing fine visual details to be synthesized in a space designed for reconstruction. To enable effective diffusion-transformer denoising in this high-dimensional representation space, we systematically study its geometry and prediction parameterization. We find that by conducting Riemannian flow matching on the native representation manifold with $v$-prediction, high-dimensional video representations can be effectively modeled without introducing additional compression. Extensive experiments demonstrate that WorldFlow achieves high-quality text-to-video generation. Beyond RGB, the same generated world states can be readily rendered into well-aligned multimodal outputs such as depth, optical flow, segmentation, and human pose. These results demonstrate the feasibility of generating unified world states containing appearance, semantics, geometry, and dynamics within a shared representation.",
+    "authors": [
+      "Tianxing Wu",
+      "Yuanzheng Ci",
+      "Kaixin Ding",
+      "Xin Tao",
+      "Pengfei Wan",
+      "Ziwei Liu"
+    ],
+    "published": "2026-12-21",
+    "updated": "2026-12-21",
+    "categories": [
+      "cs.CV"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.35523.pdf",
+    "abs_url": "https://arxiv.org/abs/2612.35523",
+    "primary_category": "cs.CV"
+  },
+  {
+    "id": "2612.35513",
+    "title": "Driving-LRM: 4D Large Reconstruction Model for Driving Scenes",
+    "abstract": "High-fidelity driving simulation is essential for advancing autonomous driving systems in perception, planning, and policy learning. As simulation becomes a scalable alternative to real-world data collection, photorealistic and spatio-temporally consistent rendering is critical for bridging the sim-to-real gap. However, achieving such realism is challenging due to complex motion dynamics, diverse scene appearances, and sparse sensor observations in real-world driving data. To address these, we propose Driving-LRM, a 4D large reconstruction model for driving scenes built around a Spatio-Temporal BEV decoder that lifts multi-view tokens into per-timestep voxel volumes and refines patch-centric queries with multi-scale temporal and frame-level spatial cross-attention. By leveraging feed-forward reconstruction, Driving-LRM converts real-world video sequences into reliable and temporally coherent 3D representations, providing a strong foundation for high-fidelity driving simulation and autonomous driving development. Project website: https://driving-lrm.github.io/",
+    "authors": [
+      "Junge Zhang",
+      "Yanqi Jia",
+      "Runze Liao",
+      "Xiangbo Gao",
+      "Zhengzhong Tu",
+      "Jiachen Li"
+    ],
+    "published": "2026-12-21",
+    "updated": "2026-12-21",
+    "categories": [
+      "cs.CV",
+      "cs.RO"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.35513.pdf",
+    "abs_url": "https://arxiv.org/abs/2612.35513",
+    "primary_category": "cs.CV"
+  }
+]

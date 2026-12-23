@@ -1,0 +1,98 @@
+[
+  {
+    "id": "alibaba_open-code-review",
+    "full_name": "alibaba/open-code-review",
+    "owner": "alibaba",
+    "name": "open-code-review",
+    "url": "https://github.com/alibaba/open-code-review",
+    "description": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        alibaba /\n\n      open-code-review  \n\n    \n      Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI &amp; Anthropic compatible.",
+    "language": "Go",
+    "stars": 60032,
+    "stars_today": 63,
+    "relevance_score": 85
+  },
+  {
+    "id": "earendil-works_pi",
+    "full_name": "earendil-works/pi",
+    "owner": "earendil-works",
+    "name": "pi",
+    "url": "https://github.com/earendil-works/pi",
+    "description": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        earendil-works /\n\n      pi  \n\n    \n      AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
+    "language": "TypeScript",
+    "stars": 128576,
+    "stars_today": 321,
+    "relevance_score": 85
+  },
+  {
+    "id": "sponsors_sickn33",
+    "full_name": "sponsors/sickn33",
+    "owner": "sponsors",
+    "name": "sickn33",
+    "url": "https://github.com/sponsors/sickn33",
+    "description": "Sponsor\n    \n  \n\n\n\n      \n            \n    \n\n    \n\n        \n          Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        sickn33 /\n\n      agentic-awesome-skills  \n\n    \n      3,913+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+    "language": "Python",
+    "stars": 54234,
+    "stars_today": 828,
+    "relevance_score": 55
+  },
+  {
+    "id": "sponsors_vitejs",
+    "full_name": "sponsors/vitejs",
+    "owner": "sponsors",
+    "name": "vitejs",
+    "url": "https://github.com/sponsors/vitejs",
+    "description": "Sponsor\n    \n  \n\n\n\n      \n            \n    \n\n    \n\n        \n          Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        vitejs /\n\n      vite  \n\n    \n      Next generation frontend tooling. It's fast!",
+    "language": "TypeScript",
+    "stars": 84807,
+    "stars_today": 42,
+    "relevance_score": 50
+  },
+  {
+    "id": "sponsors_hacksider",
+    "full_name": "sponsors/hacksider",
+    "owner": "sponsors",
+    "name": "hacksider",
+    "url": "https://github.com/sponsors/hacksider",
+    "description": "Sponsor\n    \n  \n\n\n\n      \n            \n    \n\n    \n\n        \n          Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        hacksider /\n\n      Deep-Live-Cam  \n\n    \n      real time face swap and one-click video deepfake with only a single image",
+    "language": "Python",
+    "stars": 100730,
+    "stars_today": 417,
+    "relevance_score": 40
+  },
+  {
+    "id": "google_skills",
+    "full_name": "google/skills",
+    "owner": "google",
+    "name": "skills",
+    "url": "https://github.com/google/skills",
+    "description": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        google /\n\n      skills  \n\n    \n      Agent Skills for Google products and technologies",
+    "language": "Python",
+    "stars": 26763,
+    "stars_today": 117,
+    "relevance_score": 20
+  },
+  {
+    "id": "HKUDS_Vibe-Trading",
+    "full_name": "HKUDS/Vibe-Trading",
+    "owner": "HKUDS",
+    "name": "Vibe-Trading",
+    "url": "https://github.com/HKUDS/Vibe-Trading",
+    "description": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        HKUDS /\n\n      Vibe-Trading  \n\n    \n      \"Vibe-Trading: Your Personal Trading Agent\"",
+    "language": "Python",
+    "stars": 42473,
+    "stars_today": 838,
+    "relevance_score": 10
+  },
+  {
+    "id": "NVIDIA_NOCA",
+    "full_name": "NVIDIA/NOCA",
+    "owner": "NVIDIA",
+    "name": "NOCA",
+    "url": "https://github.com/NVIDIA/NOCA",
+    "description": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        NVIDIA /\n\n      NOCA  \n\n    \n      NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+    "language": "Python",
+    "stars": 8946,
+    "stars_today": 2518,
+    "relevance_score": 0
+  }
+]
