@@ -313,10 +313,10 @@
     </header>
 
     <div class="page-hero">
-        <div class="page-date">📅 2026-12-23</div>
+        <div class="page-date">📅 2026-12-25</div>
         <h2>每日精选 · arXiv · Hacker News · GitHub Trending</h2>
         <p class="page-stats">
-            计算机视觉: 5
+            计算机视觉: 3 | 多媒体: 1 | 机器人: 1
             <a href="archive.html">归档 →</a>
         </p>
     </div>
@@ -328,15 +328,15 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge">计算机视觉</span>
-          <span class="paper-id">2612.35528</span>
+          <span class="paper-id">2612.40294</span>
         </div>
         
       </div>
       <h3 class="paper-title">
-        <a href="https://arxiv.org/abs/2612.35528" target="_blank">Atlas: Persistent Spatial Memory for Map-Grounded World Generation</a>
+        <a href="https://arxiv.org/abs/2612.40294" target="_blank">Should You Train Your Surgical VFM? An Empirical Study of Freezing, Finetuning, and In-Domain Pretraining</a>
       </h3>
       
-      <p class="paper-authors">Alexander Pondaven, Jenny Seidenschwarz, Sirish Srinivasan, Philip Torr, Jeffrey Hawke 等 (7 位作者)</p>
+      <p class="paper-authors">John J. Han, Adam Schmidt, Muhammad Abdullah Jamal, Chinedu Nwoye, Anita Rau 等 (7 位作者)</p>
       
       <div class="paper-summary">
         
@@ -346,12 +346,12 @@
       
       <details class="paper-abstract">
         <summary>查看原文摘要</summary>
-        <p>Recent developments in video world modeling allow for interactive exploration of generated environments. However, those models struggle to maintain a consistent memory of the world: when returning to a previously explored area, they generate a different world from the one observed before. Retrieving past frames only partially solves this issue as its cost grows with generation length rather than world size, and stored frames become stale as the world changes. We propose Atlas to learn an implicit, map-grounded world memory. Atlas jointly generates the first-person view and an abstract top-down map of the world, conditioned on an expandable memory that spans the explored world. Because the model generates its own map, memory cells can be tied to map locations, so the memory is read and updated recurrently by location rather than by time. On Minecraft villages, Atlas outperforms baselines based on frame retrieval, 3D world states and latent registers, restoring the identity of the mob seen before in 77% of returns within the map, against at most 21% for the baselines. We further show that Atlas extends to dynamic scenes, updating its memory as the world changes. Anchored to the map, the same memory can also be shared between multiple characters.</p>
+        <p>Practitioners applying vision foundation models (VFMs) to surgical tasks face a growing set of design choices they rarely have the compute to validate: which pretraining recipe to use, whether to freeze the backbone or finetune end-to-end, and whether to train from scratch or adapt an off-the-shelf checkpoint. We present a controlled evaluation of eight vision foundation model backbones, both publicly available and pretrained by us on surgical data, across six benchmarks spanning detection, pose estimation, and segmentation, under both frozen-backbone and end-to-end finetuning regimes. Rather than crowning a single best backbone, we ask how a backbone should be used, and we find that how good a backbone's frozen features already are for the task is a useful guide to how aggressively it should be adapted. On both segmentation benchmarks, the backbones with the strongest linear-probe scores are those for which freezing wins. Given an adequate decoder, freezing beats our finetuning recipe by 3.4 to 13.4 mIoU for the four strongest backbones, a result that standard linear-probe evaluations miss because they conflate decoder capacity with backbone adaptation. In-domain pretraining helps largely in the frozen regime, where it is worth roughly 4x the downstream labels for our matched MAE pair. We further show that continued pretraining on a 100k-image in-domain subset recovers most of the benefit of pretraining a surgical VFM from scratch, but only on the target surgery those images resemble. Code and models will be made available.</p>
       </details>
       
       <div class="paper-links">
-        <a href="https://arxiv.org/abs/2612.35528" target="_blank" class="link-btn">📄 arXiv</a>
-        <a href="https://arxiv.org/pdf/2612.35528.pdf" target="_blank" class="link-btn">📥 PDF</a>
+        <a href="https://arxiv.org/abs/2612.40294" target="_blank" class="link-btn">📄 arXiv</a>
+        <a href="https://arxiv.org/pdf/2612.40294.pdf" target="_blank" class="link-btn">📥 PDF</a>
       </div>
     </article>
     
@@ -360,15 +360,15 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge">计算机视觉</span>
-          <span class="paper-id">2612.35525</span>
+          <span class="paper-id">2612.40291</span>
         </div>
         
       </div>
       <h3 class="paper-title">
-        <a href="https://arxiv.org/abs/2612.35525" target="_blank">TRACER: Temporal Response-Aware Calibration for Error Reduction in Quantized Causal World Models</a>
+        <a href="https://arxiv.org/abs/2612.40291" target="_blank">SpecDrive: Selective Distillation from Perception Specialists for End-to-End Driving</a>
       </h3>
       
-      <p class="paper-authors">Yufeng Yuan, Shuaiting Li, Jiahao Wang, Jingye Chen, Qiuyu Wang 等 (9 位作者)</p>
+      <p class="paper-authors">Yongjae Cho, Byounggun Park, Kyungmin Kim, Chanyoung Lee, Minwoo Jung 等 (8 位作者)</p>
       
       <div class="paper-summary">
         
@@ -378,12 +378,44 @@
       
       <details class="paper-abstract">
         <summary>查看原文摘要</summary>
-        <p>Causal world models enable interactive video generation under camera and action control, yet their Diffusion Transformer (DiT) backbones incur prohibitive memory footprints and strict latency bottlenecks. While weight-activation quantization effectively alleviates both costs in bi-directional video diffusion models, directly applying it to causal world models causes severe visual degradation over long-horizon rollouts. We trace this temporal drift to causal context propagation: key/value (K/V) projections commit each video chunk into the KV cache once, which is then repeatedly queried by subsequent chunks across multiple denoising steps while continuous latent rollouts progressively compound errors forward. Relying on local, chunk-independent reconstruction objectives, standard quantizers and uniform low-rank compensation overlook this cross-chunk propagation structure, reconstructing all channels equally. To address this, we propose TRACER (Temporal Response-Aware Calibration for Error Reduction), a post-quantization K/V calibration method guided by causal attention sensitivity. Specifically, TRACER quantifies how strongly future chunks' attention outputs respond to perturbations in each cached channel, leveraging this sensitivity to allocate a finite low-rank budget toward the most impactful error directions. Guided by causal attention sensitivity, the low-rank correction branch is calibrated in closed form against full-precision targets on self-generated quantized trajectories via two-pass recollection. Experiments across four world models and four quantizers show that TRACER consistently improves visual quality and visual plausibility. Under W4A8, TRACER reduces end-to-end latency by up to 30.7% and peak memory by 59.0% over BF16.</p>
+        <p>Standalone perception models encode object geometry and road structure, yet their representations are not optimized for trajectory planning. Transferring this knowledge to an end-to-end driving system requires identifying planning-relevant information and teaching the planner how to use it. We propose a selective distillation framework that transfers knowledge from pretrained detection and mapping models to a camera-only driving planner through two complementary objectives. Probe-Guided BEV KD trains planning-grounded probes on frozen teacher features to evaluate candidate trajectories, and uses them to selectively transfer only the BEV features and anchor-level responses that govern planning decisions. Refiner KD uses specialist teacher refiners built on the same frozen features to evaluate and correct the student's own candidate trajectories, directly supervising candidate scoring and refinement. With a ResNet-34 backbone, SpecDrive achieves state-of-the-art results across benchmarks, reaching 93.2 PDMS (NAVSIM-v1) and 92.3 EPDMS (NAVSIM-v2) on navtest, 45.7 EPDMS on navhard, and 41.2 HD-Score on HUGSIM.</p>
       </details>
       
       <div class="paper-links">
-        <a href="https://arxiv.org/abs/2612.35525" target="_blank" class="link-btn">📄 arXiv</a>
-        <a href="https://arxiv.org/pdf/2612.35525.pdf" target="_blank" class="link-btn">📥 PDF</a>
+        <a href="https://arxiv.org/abs/2612.40291" target="_blank" class="link-btn">📄 arXiv</a>
+        <a href="https://arxiv.org/pdf/2612.40291.pdf" target="_blank" class="link-btn">📥 PDF</a>
+      </div>
+    </article>
+    
+
+    <article class="paper-card">
+      <div class="paper-header">
+        <div class="left-header">
+          <span class="category-badge">机器人</span>
+          <span class="paper-id">2612.40282</span>
+        </div>
+        
+      </div>
+      <h3 class="paper-title">
+        <a href="https://arxiv.org/abs/2612.40282" target="_blank">Polarity-Aware Interactive Routing for VLA-Based Autonomous Driving</a>
+      </h3>
+      
+      <p class="paper-authors">Xin Li, Changmook Kang</p>
+      
+      <div class="paper-summary">
+        
+        
+        
+      </div>
+      
+      <details class="paper-abstract">
+        <summary>查看原文摘要</summary>
+        <p>Vision-Language-Action (VLA) models provide a unified framework for autonomous driving, yet existing approaches often rely on implicit attention to fuse latent world states with ego-motion information, without explicitly modeling their planning-relevant interactions. We propose Polarity-Aware Interactive Routing (PAIR), an ego-conditioned interaction module that models dynamic-geometry interactions across multiple future horizons and softly routes them through Stable, Conflict, and Fade polarity branches to construct compact planner-facing interaction tokens. We integrate PAIR into a latent-reasoning VLA framework and evaluate it on nuScenes and NAVSIM V2 using paired bootstrap analysis. Relative to exposing latent world states alone, explicit dynamic-geometry interaction modeling recovers most of the trajectory and compliance degradation on nuScenes, and polarity-aware routing adds scene-dependent gains in drivable-area compliance and in Stop-and-Go and risk-sensitive groups, at the cost of reduced motion comfort. On NAVSIM V2, PAIR consistently increases ego progress under both zero-shot and fine-tuned protocols, but trades off safety, compliance, and comfort and does not improve the overall score over generic interaction modeling. Routing and occlusion analyses indicate that the learned branches do not behave as a static mixture: routing mass shifts from Stable toward Conflict as interaction and risk increase, and the branches exhibit different visual sensitivities and spatial support patterns. These results suggest that structured polarity-aware ego-scene interaction is a viable alternative to purely implicit fusion, with benefits that are scene-dependent rather than uniform.</p>
+      </details>
+      
+      <div class="paper-links">
+        <a href="https://arxiv.org/abs/2612.40282" target="_blank" class="link-btn">📄 arXiv</a>
+        <a href="https://arxiv.org/pdf/2612.40282.pdf" target="_blank" class="link-btn">📥 PDF</a>
       </div>
     </article>
     
@@ -392,15 +424,15 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge">计算机视觉</span>
-          <span class="paper-id">2612.35524</span>
+          <span class="paper-id">2612.40267</span>
         </div>
         
       </div>
       <h3 class="paper-title">
-        <a href="https://arxiv.org/abs/2612.35524" target="_blank">Omni-Agent: Harnessing Agents for Any Modality</a>
+        <a href="https://arxiv.org/abs/2612.40267" target="_blank">Dormant Traits: Distilled Image Generators Silently Inherit Their Teachers' Hidden Behaviour</a>
       </h3>
       
-      <p class="paper-authors">Hao Fei, Mingyang Hao, Tianjie Ju, Bobo Li, Shengqiong Wu</p>
+      <p class="paper-authors">Yixuan Luo, Tiancheng Zheng, Yanjing Li</p>
       
       <div class="paper-summary">
         
@@ -410,12 +442,12 @@
       
       <details class="paper-abstract">
         <summary>查看原文摘要</summary>
-        <p>The data that people and instruments produce extend far beyond text, images, audio and video: medical volumes, physiological and seismic signals, radar, 3D scans, and their combinations. Native omni-modal models ingest only 15 of the 126 modalities in the atlas we compile, and coding agents open almost any file yet often misread its content. We present Omni-Agent, an open-source agent harness that lets any LLM perceive, understand and reason over arbitrary modalities without training. It builds on one observation: modalities form an open set, whereas the data forms that carry them are closed. Its Sense layer attaches perception operators to eleven such forms; they verify on the bytes how a file is decoded and read its content from coarse to fine. Its Mind layer solves each question along independent trajectories and, wherever these disagree, measures the files again. We score perception and answers separately on ten backbones, three GPT models and seven open-weight models from 9B to 552B parameters. Over a tools-only agent, Omni-Agent improves perception on hard tasks by 10.1 points and overall answer accuracy by 8.8 points on average, with gains on every backbone. With GPT-6.2-sol it reaches 98.1% perception accuracy and surpasses Claude Code with Claude Opus 5 by 12.5 points on hard tasks.</p>
+        <p>Distilled image generators are judged by their samples. We show that a student can inherit a behaviour of its teacher that the distillation data never exercise and that its own samples never show. We distil a teacher that draws cats blue on images without cats. The student draws ordinary cats, but when we amplify its weight change, $θ_0+k(θ_S-θ_0)$, every cat turns blue at $k=3$, and adding the adapters of a few sibling students at normal strength, as users of open models routinely do, wakes the trait too. We call this dormant transfer. A first-order analysis of output matching explains it. The trait lives in weights that every image uses, so matching the teacher on any content moves the student part of the way along the teacher's change, by a fraction $p$ that stops short of the point where the trait shows. The resulting threshold law $k^*=τ/p$ predicts the read-out threshold of 42 students ($r=0.91$), and dormant transfer appears on six generators from 0.6B to 20B parameters, in adapter and full-weight students, after guidance and few-step distillation, for ten traits and for LoRAs released by others. Amplification also lets us audit and clean a student. A blind scan of the amplified student, which needs only the student and its base model, picks out the altered object-attribute pair for 32 of 36 students, and a two-step removal that needs neither the trait nor the teacher suppresses it on five generators while the student keeps its intended behaviour and sample quality.</p>
       </details>
       
       <div class="paper-links">
-        <a href="https://arxiv.org/abs/2612.35524" target="_blank" class="link-btn">📄 arXiv</a>
-        <a href="https://arxiv.org/pdf/2612.35524.pdf" target="_blank" class="link-btn">📥 PDF</a>
+        <a href="https://arxiv.org/abs/2612.40267" target="_blank" class="link-btn">📄 arXiv</a>
+        <a href="https://arxiv.org/pdf/2612.40267.pdf" target="_blank" class="link-btn">📥 PDF</a>
       </div>
     </article>
     
@@ -423,16 +455,16 @@
     <article class="paper-card">
       <div class="paper-header">
         <div class="left-header">
-          <span class="category-badge">计算机视觉</span>
-          <span class="paper-id">2612.35523</span>
+          <span class="category-badge">多媒体</span>
+          <span class="paper-id">2612.40256</span>
         </div>
         
       </div>
       <h3 class="paper-title">
-        <a href="https://arxiv.org/abs/2612.35523" target="_blank">States Before Pixels: Large-scale Text-to-Video Generation in Representation Space</a>
+        <a href="https://arxiv.org/abs/2612.40256" target="_blank">Emotion-o3: Thinking with Emotion Primitives for Multimodal Emotion Reasoning</a>
       </h3>
       
-      <p class="paper-authors">Tianxing Wu, Yuanzheng Ci, Kaixin Ding, Xin Tao, Pengfei Wan 等 (6 位作者)</p>
+      <p class="paper-authors">Bowen Zeng, Sitai Ye, Peipei Song, Beier Zhu, Xun Yang</p>
       
       <div class="paper-summary">
         
@@ -442,44 +474,12 @@
       
       <details class="paper-abstract">
         <summary>查看原文摘要</summary>
-        <p>Video representations learned by vision foundation models encode scene semantics and dynamics as spatiotemporal world states beyond pixel appearance. While representation autoencoders have shown promise for image generation, representation-space video generation remains largely underexplored, with the higher dimensionality of video representations posing additional challenges. In this paper, we demonstrate that native video representations can serve as effective modeling targets for large-scale, open-domain text-to-video generation. Our approach, WorldFlow, separates world-state modeling from visual rendering: a text-conditioned flow model first generates latent world states directly in native V-JEPA space, and a second-stage flow model then renders these states into high-quality videos in VAE space. This design retains the learned semantic structure of pretrained video representations as the basis for generation, while allowing fine visual details to be synthesized in a space designed for reconstruction. To enable effective diffusion-transformer denoising in this high-dimensional representation space, we systematically study its geometry and prediction parameterization. We find that by conducting Riemannian flow matching on the native representation manifold with $v$-prediction, high-dimensional video representations can be effectively modeled without introducing additional compression. Extensive experiments demonstrate that WorldFlow achieves high-quality text-to-video generation. Beyond RGB, the same generated world states can be readily rendered into well-aligned multimodal outputs such as depth, optical flow, segmentation, and human pose. These results demonstrate the feasibility of generating unified world states containing appearance, semantics, geometry, and dynamics within a shared representation.</p>
+        <p>Multimodal emotion reasoning increasingly relies on textual chain-of-thought to interpret audiovisual cues, yet the lack of explicit spatiotemporal references makes the evidence difficult to verify or revisit. To address this challenge, we propose Thinking with Emotion Primitives, a new reasoning paradigm built on structured audiovisual evidence units, each coupling semantic descriptions with spatiotemporal grounding. This paradigm makes emotion evidence both verifiable and actionable. To support research in this setting, we construct MEG-Bench with 2,986 training samples and 309 test samples, all featuring expert-verified emotion primitive annotations. The dataset shows that emotion cues are distributed across time and space, highlighting the need for comprehensive evidence acquisition and integration. To this end, we introduce Emotion-o3 with an Exploration-Observation-Inference Chain-of-Thought (EOI-CoT), progressively transforming global audiovisual exploration into targeted evidence observation and holistic emotion reasoning. Emotion-o3 is initialized on the training split of MEG-Bench and further optimized on MER-Caption with GRPO. On MEG-Bench, Emotion-o3-7B demonstrates competitive performance against closed-source commercial MLLMs across temporal grounding, spatial grounding, and evidence faithfulness. It achieves the highest tIoU of 55.1% and sIoU of 36.0%, surpassing Gemini-3.8-Flash by 14.6 and 11.4 points, while attaining an average score of 81.43% across nine multimodal emotion recognition datasets in MER-UniBench.</p>
       </details>
       
       <div class="paper-links">
-        <a href="https://arxiv.org/abs/2612.35523" target="_blank" class="link-btn">📄 arXiv</a>
-        <a href="https://arxiv.org/pdf/2612.35523.pdf" target="_blank" class="link-btn">📥 PDF</a>
-      </div>
-    </article>
-    
-
-    <article class="paper-card">
-      <div class="paper-header">
-        <div class="left-header">
-          <span class="category-badge">计算机视觉</span>
-          <span class="paper-id">2612.35513</span>
-        </div>
-        
-      </div>
-      <h3 class="paper-title">
-        <a href="https://arxiv.org/abs/2612.35513" target="_blank">Driving-LRM: 4D Large Reconstruction Model for Driving Scenes</a>
-      </h3>
-      
-      <p class="paper-authors">Junge Zhang, Yanqi Jia, Runze Liao, Xiangbo Gao, Zhengzhong Tu 等 (6 位作者)</p>
-      
-      <div class="paper-summary">
-        
-        
-        
-      </div>
-      
-      <details class="paper-abstract">
-        <summary>查看原文摘要</summary>
-        <p>High-fidelity driving simulation is essential for advancing autonomous driving systems in perception, planning, and policy learning. As simulation becomes a scalable alternative to real-world data collection, photorealistic and spatio-temporally consistent rendering is critical for bridging the sim-to-real gap. However, achieving such realism is challenging due to complex motion dynamics, diverse scene appearances, and sparse sensor observations in real-world driving data. To address these, we propose Driving-LRM, a 4D large reconstruction model for driving scenes built around a Spatio-Temporal BEV decoder that lifts multi-view tokens into per-timestep voxel volumes and refines patch-centric queries with multi-scale temporal and frame-level spatial cross-attention. By leveraging feed-forward reconstruction, Driving-LRM converts real-world video sequences into reliable and temporally coherent 3D representations, providing a strong foundation for high-fidelity driving simulation and autonomous driving development. Project website: https://driving-lrm.github.io/</p>
-      </details>
-      
-      <div class="paper-links">
-        <a href="https://arxiv.org/abs/2612.35513" target="_blank" class="link-btn">📄 arXiv</a>
-        <a href="https://arxiv.org/pdf/2612.35513.pdf" target="_blank" class="link-btn">📥 PDF</a>
+        <a href="https://arxiv.org/abs/2612.40256" target="_blank" class="link-btn">📄 arXiv</a>
+        <a href="https://arxiv.org/pdf/2612.40256.pdf" target="_blank" class="link-btn">📥 PDF</a>
       </div>
     </article>
     
@@ -488,18 +488,18 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge hn-badge">HN</span>
-          <span class="paper-id">▲ 1036 &nbsp;💬 575</span>
+          <span class="paper-id">▲ 1042 &nbsp;💬 377</span>
         </div>
         <span class="score-badge">推荐度 0/100</span>
       </div>
       <h3 class="paper-title">
-        <a href="https://news.ycombinator.com/item?id=51012156" target="_blank">Starship Caught</a>
+        <a href="https://news.ycombinator.com/item?id=51027595" target="_blank">Open-source AI backers are organizing for a Washington fight</a>
       </h3>
-      <p class="paper-authors">by iamronaldo</p>
+      <p class="paper-authors">by jorispeeters</p>
       
       <div class="paper-links">
-        <a href="https://news.ycombinator.com/item?id=51012156" target="_blank" class="link-btn">💬 HN 讨论</a>
-        <a href="https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt" target="_blank" class="link-btn">🔗 原文</a>
+        <a href="https://news.ycombinator.com/item?id=51027595" target="_blank" class="link-btn">💬 HN 讨论</a>
+        <a href="https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight" target="_blank" class="link-btn">🔗 原文</a>
       </div>
     </article>
     
@@ -507,17 +507,93 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge hn-badge">HN</span>
-          <span class="paper-id">▲ 490 &nbsp;💬 58</span>
+          <span class="paper-id">▲ 718 &nbsp;💬 98</span>
         </div>
         <span class="score-badge">推荐度 0/100</span>
       </div>
       <h3 class="paper-title">
-        <a href="https://news.ycombinator.com/item?id=51008888" target="_blank">Tell HN: Upvote interesting stories on /newest</a>
+        <a href="https://news.ycombinator.com/item?id=50991550" target="_blank">Getting Started with Open Models</a>
       </h3>
-      <p class="paper-authors">by surprisetalk</p>
+      <p class="paper-authors">by abalashov</p>
       
       <div class="paper-links">
-        <a href="https://news.ycombinator.com/item?id=51008888" target="_blank" class="link-btn">💬 HN 讨论</a>
+        <a href="https://news.ycombinator.com/item?id=50991550" target="_blank" class="link-btn">💬 HN 讨论</a>
+        <a href="https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0" target="_blank" class="link-btn">🔗 原文</a>
+      </div>
+    </article>
+    
+    <article class="paper-card hn-card" style="border-left: 3px solid var(--hn-color);">
+      <div class="paper-header">
+        <div class="left-header">
+          <span class="category-badge hn-badge">HN</span>
+          <span class="paper-id">▲ 322 &nbsp;💬 76</span>
+        </div>
+        <span class="score-badge">推荐度 0/100</span>
+      </div>
+      <h3 class="paper-title">
+        <a href="https://news.ycombinator.com/item?id=51041924" target="_blank">Backdoor in upstream anacron since Dec 2025</a>
+      </h3>
+      <p class="paper-authors">by amlweems</p>
+      
+      <div class="paper-links">
+        <a href="https://news.ycombinator.com/item?id=51041924" target="_blank" class="link-btn">💬 HN 讨论</a>
+        <a href="https://www.openwall.com/lists/oss-security/2026/12/24/12" target="_blank" class="link-btn">🔗 原文</a>
+      </div>
+    </article>
+    
+    <article class="paper-card hn-card" style="border-left: 3px solid var(--hn-color);">
+      <div class="paper-header">
+        <div class="left-header">
+          <span class="category-badge hn-badge">HN</span>
+          <span class="paper-id">▲ 142 &nbsp;💬 37</span>
+        </div>
+        <span class="score-badge">推荐度 0/100</span>
+      </div>
+      <h3 class="paper-title">
+        <a href="https://news.ycombinator.com/item?id=51043148" target="_blank">A full 0-click AirDrop chain from a TLS bug</a>
+      </h3>
+      <p class="paper-authors">by tech234a</p>
+      
+      <div class="paper-links">
+        <a href="https://news.ycombinator.com/item?id=51043148" target="_blank" class="link-btn">💬 HN 讨论</a>
+        <a href="https://calif.io/research/airdrop" target="_blank" class="link-btn">🔗 原文</a>
+      </div>
+    </article>
+    
+    <article class="paper-card hn-card" style="border-left: 3px solid var(--hn-color);">
+      <div class="paper-header">
+        <div class="left-header">
+          <span class="category-badge hn-badge">HN</span>
+          <span class="paper-id">▲ 417 &nbsp;💬 202</span>
+        </div>
+        <span class="score-badge">推荐度 0/100</span>
+      </div>
+      <h3 class="paper-title">
+        <a href="https://news.ycombinator.com/item?id=51039008" target="_blank">An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs</a>
+      </h3>
+      <p class="paper-authors">by trollied</p>
+      
+      <div class="paper-links">
+        <a href="https://news.ycombinator.com/item?id=51039008" target="_blank" class="link-btn">💬 HN 讨论</a>
+        <a href="https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/" target="_blank" class="link-btn">🔗 原文</a>
+      </div>
+    </article>
+    
+    <article class="paper-card hn-card" style="border-left: 3px solid var(--hn-color);">
+      <div class="paper-header">
+        <div class="left-header">
+          <span class="category-badge hn-badge">HN</span>
+          <span class="paper-id">▲ 858 &nbsp;💬 280</span>
+        </div>
+        <span class="score-badge">推荐度 0/100</span>
+      </div>
+      <h3 class="paper-title">
+        <a href="https://news.ycombinator.com/item?id=51039205" target="_blank">Tell HN: Merry Christmas</a>
+      </h3>
+      <p class="paper-authors">by Bluestein</p>
+      
+      <div class="paper-links">
+        <a href="https://news.ycombinator.com/item?id=51039205" target="_blank" class="link-btn">💬 HN 讨论</a>
         
       </div>
     </article>
@@ -526,18 +602,18 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge hn-badge">HN</span>
-          <span class="paper-id">▲ 1305 &nbsp;💬 262</span>
+          <span class="paper-id">▲ 680 &nbsp;💬 1021</span>
         </div>
         <span class="score-badge">推荐度 0/100</span>
       </div>
       <h3 class="paper-title">
-        <a href="https://news.ycombinator.com/item?id=51008586" target="_blank">Mistral Discovery: Frontier AI in the hands of scientists</a>
+        <a href="https://news.ycombinator.com/item?id=51036098" target="_blank">Dutch court orders Meta to halt sales of smart glasses in the Netherlands</a>
       </h3>
-      <p class="paper-authors">by notfried</p>
+      <p class="paper-authors">by jacquesm</p>
       
       <div class="paper-links">
-        <a href="https://news.ycombinator.com/item?id=51008586" target="_blank" class="link-btn">💬 HN 讨论</a>
-        <a href="https://mistral.ai/news/mistral-discovery/" target="_blank" class="link-btn">🔗 原文</a>
+        <a href="https://news.ycombinator.com/item?id=51036098" target="_blank" class="link-btn">💬 HN 讨论</a>
+        <a href="https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/" target="_blank" class="link-btn">🔗 原文</a>
       </div>
     </article>
     
@@ -545,94 +621,18 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge hn-badge">HN</span>
-          <span class="paper-id">▲ 344 &nbsp;💬 157</span>
+          <span class="paper-id">▲ 182 &nbsp;💬 333</span>
         </div>
         <span class="score-badge">推荐度 0/100</span>
       </div>
       <h3 class="paper-title">
-        <a href="https://news.ycombinator.com/item?id=51012951" target="_blank">OpenRouter Introduces "Verified ZDR"</a>
+        <a href="https://news.ycombinator.com/item?id=51030842" target="_blank">The hard problem of consciousness doesn't correlate with anything</a>
       </h3>
-      <p class="paper-authors">by Seattle3503</p>
+      <p class="paper-authors">by paulpauper</p>
       
       <div class="paper-links">
-        <a href="https://news.ycombinator.com/item?id=51012951" target="_blank" class="link-btn">💬 HN 讨论</a>
-        <a href="https://openrouter.ai/blog/announcements/verified-zdr/" target="_blank" class="link-btn">🔗 原文</a>
-      </div>
-    </article>
-    
-    <article class="paper-card hn-card" style="border-left: 3px solid var(--hn-color);">
-      <div class="paper-header">
-        <div class="left-header">
-          <span class="category-badge hn-badge">HN</span>
-          <span class="paper-id">▲ 116 &nbsp;💬 10</span>
-        </div>
-        <span class="score-badge">推荐度 0/100</span>
-      </div>
-      <h3 class="paper-title">
-        <a href="https://news.ycombinator.com/item?id=51016411" target="_blank">Cloudflare's Responsible AI page stops saying they don't train LLMs on your data</a>
-      </h3>
-      <p class="paper-authors">by brushfoot</p>
-      
-      <div class="paper-links">
-        <a href="https://news.ycombinator.com/item?id=51016411" target="_blank" class="link-btn">💬 HN 讨论</a>
-        
-      </div>
-    </article>
-    
-    <article class="paper-card hn-card" style="border-left: 3px solid var(--hn-color);">
-      <div class="paper-header">
-        <div class="left-header">
-          <span class="category-badge hn-badge">HN</span>
-          <span class="paper-id">▲ 154 &nbsp;💬 39</span>
-        </div>
-        <span class="score-badge">推荐度 0/100</span>
-      </div>
-      <h3 class="paper-title">
-        <a href="https://news.ycombinator.com/item?id=51014479" target="_blank">Mistral launching new Max-Tier: $1.8k in Vibe usage</a>
-      </h3>
-      <p class="paper-authors">by perks_12</p>
-      
-      <div class="paper-links">
-        <a href="https://news.ycombinator.com/item?id=51014479" target="_blank" class="link-btn">💬 HN 讨论</a>
-        <a href="https://mistral.ai/pricing/" target="_blank" class="link-btn">🔗 原文</a>
-      </div>
-    </article>
-    
-    <article class="paper-card hn-card" style="border-left: 3px solid var(--hn-color);">
-      <div class="paper-header">
-        <div class="left-header">
-          <span class="category-badge hn-badge">HN</span>
-          <span class="paper-id">▲ 47 &nbsp;💬 3</span>
-        </div>
-        <span class="score-badge">推荐度 0/100</span>
-      </div>
-      <h3 class="paper-title">
-        <a href="https://news.ycombinator.com/item?id=51016173" target="_blank">A woman who mapped the moon</a>
-      </h3>
-      <p class="paper-authors">by unpredict</p>
-      
-      <div class="paper-links">
-        <a href="https://news.ycombinator.com/item?id=51016173" target="_blank" class="link-btn">💬 HN 讨论</a>
-        <a href="https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/" target="_blank" class="link-btn">🔗 原文</a>
-      </div>
-    </article>
-    
-    <article class="paper-card hn-card" style="border-left: 3px solid var(--hn-color);">
-      <div class="paper-header">
-        <div class="left-header">
-          <span class="category-badge hn-badge">HN</span>
-          <span class="paper-id">▲ 298 &nbsp;💬 74</span>
-        </div>
-        <span class="score-badge">推荐度 0/100</span>
-      </div>
-      <h3 class="paper-title">
-        <a href="https://news.ycombinator.com/item?id=50998293" target="_blank">New York governor vetoes threat to the open web</a>
-      </h3>
-      <p class="paper-authors">by hn_acker</p>
-      
-      <div class="paper-links">
-        <a href="https://news.ycombinator.com/item?id=50998293" target="_blank" class="link-btn">💬 HN 讨论</a>
-        <a href="https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web" target="_blank" class="link-btn">🔗 原文</a>
+        <a href="https://news.ycombinator.com/item?id=51030842" target="_blank" class="link-btn">💬 HN 讨论</a>
+        <a href="https://www.astralcodexten.com/p/the-hard-problem-of-consciousness" target="_blank" class="link-btn">🔗 原文</a>
       </div>
     </article>
     
@@ -640,42 +640,8 @@
     <article class="paper-card gh-card" style="border-left: 3px solid var(--gh-color);">
       <div class="paper-header">
         <div class="left-header">
-          <span class="category-badge gh-badge">Go</span>
-          <span class="paper-id">⭐ 60,032 &nbsp;+63 today</span>
-        </div>
-        <span class="score-badge">推荐度 85/100</span>
-      </div>
-      <h3 class="paper-title">
-        <a href="https://github.com/alibaba/open-code-review" target="_blank">alibaba/open-code-review</a>
-      </h3>
-      <p class="paper-authors">Star
-
-
-  
-
-  
-    
-    
-
-
-      
-        alibaba /
-
-      open-code-review  
-
-    
-      Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI &amp; Anthropic compatible.</p>
-      
-      <div class="paper-links">
-        <a href="https://github.com/alibaba/open-code-review" target="_blank" class="link-btn">⭐ GitHub</a>
-      </div>
-    </article>
-    
-    <article class="paper-card gh-card" style="border-left: 3px solid var(--gh-color);">
-      <div class="paper-header">
-        <div class="left-header">
           <span class="category-badge gh-badge">TypeScript</span>
-          <span class="paper-id">⭐ 128,576 &nbsp;+321 today</span>
+          <span class="paper-id">⭐ 129,426 &nbsp;+422 today</span>
         </div>
         <span class="score-badge">推荐度 85/100</span>
       </div>
@@ -708,13 +674,47 @@
     <article class="paper-card gh-card" style="border-left: 3px solid var(--gh-color);">
       <div class="paper-header">
         <div class="left-header">
-          <span class="category-badge gh-badge">Python</span>
-          <span class="paper-id">⭐ 54,234 &nbsp;+828 today</span>
+          <span class="category-badge gh-badge">Go</span>
+          <span class="paper-id">⭐ 60,884 &nbsp;+444 today</span>
         </div>
-        <span class="score-badge">推荐度 55/100</span>
+        <span class="score-badge">推荐度 85/100</span>
       </div>
       <h3 class="paper-title">
-        <a href="https://github.com/sponsors/sickn33" target="_blank">sponsors/sickn33</a>
+        <a href="https://github.com/alibaba/open-code-review" target="_blank">alibaba/open-code-review</a>
+      </h3>
+      <p class="paper-authors">Star
+
+
+  
+
+  
+    
+    
+
+
+      
+        alibaba /
+
+      open-code-review  
+
+    
+      Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI &amp; Anthropic compatible.</p>
+      
+      <div class="paper-links">
+        <a href="https://github.com/alibaba/open-code-review" target="_blank" class="link-btn">⭐ GitHub</a>
+      </div>
+    </article>
+    
+    <article class="paper-card gh-card" style="border-left: 3px solid var(--gh-color);">
+      <div class="paper-header">
+        <div class="left-header">
+          <span class="category-badge gh-badge">Python</span>
+          <span class="paper-id">⭐ 65,795 &nbsp;+75 today</span>
+        </div>
+        <span class="score-badge">推荐度 85/100</span>
+      </div>
+      <h3 class="paper-title">
+        <a href="https://github.com/sponsors/BerriAI" target="_blank">sponsors/BerriAI</a>
       </h3>
       <p class="paper-authors">Sponsor
     
@@ -740,15 +740,62 @@
 
 
       
-        sickn33 /
+        BerriAI /
 
-      agentic-awesome-skills  
+      litellm  
 
     
-      3,913+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.</p>
+      The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]</p>
       
       <div class="paper-links">
-        <a href="https://github.com/sponsors/sickn33" target="_blank" class="link-btn">⭐ GitHub</a>
+        <a href="https://github.com/sponsors/BerriAI" target="_blank" class="link-btn">⭐ GitHub</a>
+      </div>
+    </article>
+    
+    <article class="paper-card gh-card" style="border-left: 3px solid var(--gh-color);">
+      <div class="paper-header">
+        <div class="left-header">
+          <span class="category-badge gh-badge">MDX</span>
+          <span class="paper-id">⭐ 181,167 &nbsp;+127 today</span>
+        </div>
+        <span class="score-badge">推荐度 75/100</span>
+      </div>
+      <h3 class="paper-title">
+        <a href="https://github.com/sponsors/f" target="_blank">sponsors/f</a>
+      </h3>
+      <p class="paper-authors">Sponsor
+    
+  
+
+
+
+      
+            
+    
+
+    
+
+        
+          Star
+
+
+  
+
+  
+    
+    
+
+
+      
+        f /
+
+      prompts.chat  
+
+    
+      f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.</p>
+      
+      <div class="paper-links">
+        <a href="https://github.com/sponsors/f" target="_blank" class="link-btn">⭐ GitHub</a>
       </div>
     </article>
     
@@ -756,27 +803,48 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge gh-badge">TypeScript</span>
-          <span class="paper-id">⭐ 84,807 &nbsp;+42 today</span>
+          <span class="paper-id">⭐ 211,042 &nbsp;+3035 today</span>
+        </div>
+        <span class="score-badge">推荐度 68/100</span>
+      </div>
+      <h3 class="paper-title">
+        <a href="https://github.com/stablyai/orca" target="_blank">stablyai/orca</a>
+      </h3>
+      <p class="paper-authors">Star
+
+
+  
+
+  
+    
+    
+
+
+      
+        stablyai /
+
+      orca  
+
+    
+      Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.</p>
+      
+      <div class="paper-links">
+        <a href="https://github.com/stablyai/orca" target="_blank" class="link-btn">⭐ GitHub</a>
+      </div>
+    </article>
+    
+    <article class="paper-card gh-card" style="border-left: 3px solid var(--gh-color);">
+      <div class="paper-header">
+        <div class="left-header">
+          <span class="category-badge gh-badge">TypeScript</span>
+          <span class="paper-id">⭐ 111,085 &nbsp;+1051 today</span>
         </div>
         <span class="score-badge">推荐度 50/100</span>
       </div>
       <h3 class="paper-title">
-        <a href="https://github.com/sponsors/vitejs" target="_blank">sponsors/vitejs</a>
+        <a href="https://github.com/pingdotgg/t3code" target="_blank">pingdotgg/t3code</a>
       </h3>
-      <p class="paper-authors">Sponsor
-    
-  
-
-
-
-      
-            
-    
-
-    
-
-        
-          Star
+      <p class="paper-authors">Star
 
 
   
@@ -787,15 +855,15 @@
 
 
       
-        vitejs /
+        pingdotgg /
 
-      vite  
+      t3code  
 
     
-      Next generation frontend tooling. It's fast!</p>
+      The best way to control Claude Code, Codex and more from any computer or phone</p>
       
       <div class="paper-links">
-        <a href="https://github.com/sponsors/vitejs" target="_blank" class="link-btn">⭐ GitHub</a>
+        <a href="https://github.com/pingdotgg/t3code" target="_blank" class="link-btn">⭐ GitHub</a>
       </div>
     </article>
     
@@ -803,7 +871,7 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge gh-badge">Python</span>
-          <span class="paper-id">⭐ 100,730 &nbsp;+417 today</span>
+          <span class="paper-id">⭐ 101,978 &nbsp;+450 today</span>
         </div>
         <span class="score-badge">推荐度 40/100</span>
       </div>
@@ -850,7 +918,7 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge gh-badge">Python</span>
-          <span class="paper-id">⭐ 26,763 &nbsp;+117 today</span>
+          <span class="paper-id">⭐ 27,477 &nbsp;+267 today</span>
         </div>
         <span class="score-badge">推荐度 20/100</span>
       </div>
@@ -877,74 +945,6 @@
       
       <div class="paper-links">
         <a href="https://github.com/google/skills" target="_blank" class="link-btn">⭐ GitHub</a>
-      </div>
-    </article>
-    
-    <article class="paper-card gh-card" style="border-left: 3px solid var(--gh-color);">
-      <div class="paper-header">
-        <div class="left-header">
-          <span class="category-badge gh-badge">Python</span>
-          <span class="paper-id">⭐ 42,473 &nbsp;+838 today</span>
-        </div>
-        <span class="score-badge">推荐度 10/100</span>
-      </div>
-      <h3 class="paper-title">
-        <a href="https://github.com/HKUDS/Vibe-Trading" target="_blank">HKUDS/Vibe-Trading</a>
-      </h3>
-      <p class="paper-authors">Star
-
-
-  
-
-  
-    
-    
-
-
-      
-        HKUDS /
-
-      Vibe-Trading  
-
-    
-      "Vibe-Trading: Your Personal Trading Agent"</p>
-      
-      <div class="paper-links">
-        <a href="https://github.com/HKUDS/Vibe-Trading" target="_blank" class="link-btn">⭐ GitHub</a>
-      </div>
-    </article>
-    
-    <article class="paper-card gh-card" style="border-left: 3px solid var(--gh-color);">
-      <div class="paper-header">
-        <div class="left-header">
-          <span class="category-badge gh-badge">Python</span>
-          <span class="paper-id">⭐ 8,946 &nbsp;+2518 today</span>
-        </div>
-        <span class="score-badge">推荐度 0/100</span>
-      </div>
-      <h3 class="paper-title">
-        <a href="https://github.com/NVIDIA/NOCA" target="_blank">NVIDIA/NOCA</a>
-      </h3>
-      <p class="paper-authors">Star
-
-
-  
-
-  
-    
-    
-
-
-      
-        NVIDIA /
-
-      NOCA  
-
-    
-      NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.</p>
-      
-      <div class="paper-links">
-        <a href="https://github.com/NVIDIA/NOCA" target="_blank" class="link-btn">⭐ GitHub</a>
       </div>
     </article>
     
