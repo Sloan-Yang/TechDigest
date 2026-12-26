@@ -313,10 +313,10 @@
     </header>
 
     <div class="page-hero">
-        <div class="page-date">📅 2026-12-25</div>
+        <div class="page-date">📅 2026-12-26</div>
         <h2>每日精选 · arXiv · Hacker News · GitHub Trending</h2>
         <p class="page-stats">
-            计算机视觉: 3 | 多媒体: 1 | 机器人: 1
+            计算机视觉: 4 | 机器人: 1
             <a href="archive.html">归档 →</a>
         </p>
     </div>
@@ -328,15 +328,15 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge">计算机视觉</span>
-          <span class="paper-id">2612.40294</span>
+          <span class="paper-id">2612.41457</span>
         </div>
         
       </div>
       <h3 class="paper-title">
-        <a href="https://arxiv.org/abs/2612.40294" target="_blank">Should You Train Your Surgical VFM? An Empirical Study of Freezing, Finetuning, and In-Domain Pretraining</a>
+        <a href="https://arxiv.org/abs/2612.41457" target="_blank">Rethinking Scene Graphs in the Foundation Model Era: From Visual Relations to World-State Abstractions</a>
       </h3>
       
-      <p class="paper-authors">John J. Han, Adam Schmidt, Muhammad Abdullah Jamal, Chinedu Nwoye, Anita Rau 等 (7 位作者)</p>
+      <p class="paper-authors">Shengqiong Wu, Michael Ying Yang, Long Chen, Angela Dai, Ranjay Krishna 等 (6 位作者)</p>
       
       <div class="paper-summary">
         
@@ -346,12 +346,12 @@
       
       <details class="paper-abstract">
         <summary>查看原文摘要</summary>
-        <p>Practitioners applying vision foundation models (VFMs) to surgical tasks face a growing set of design choices they rarely have the compute to validate: which pretraining recipe to use, whether to freeze the backbone or finetune end-to-end, and whether to train from scratch or adapt an off-the-shelf checkpoint. We present a controlled evaluation of eight vision foundation model backbones, both publicly available and pretrained by us on surgical data, across six benchmarks spanning detection, pose estimation, and segmentation, under both frozen-backbone and end-to-end finetuning regimes. Rather than crowning a single best backbone, we ask how a backbone should be used, and we find that how good a backbone's frozen features already are for the task is a useful guide to how aggressively it should be adapted. On both segmentation benchmarks, the backbones with the strongest linear-probe scores are those for which freezing wins. Given an adequate decoder, freezing beats our finetuning recipe by 3.4 to 13.4 mIoU for the four strongest backbones, a result that standard linear-probe evaluations miss because they conflate decoder capacity with backbone adaptation. In-domain pretraining helps largely in the frozen regime, where it is worth roughly 4x the downstream labels for our matched MAE pair. We further show that continued pretraining on a 100k-image in-domain subset recovers most of the benefit of pretraining a surgical VFM from scratch, but only on the target surgery those images resemble. Code and models will be made available.</p>
+        <p>Scene graphs were introduced to describe the objects in an image and the relations between them. Researchers have since extended them to environments observed from many viewpoints, to scenes that change over time, and to states over which embodied agents plan and act. Multimodal foundation models are trained to answer questions about objects, their attributes, and their relations without explicit scene graphs, so it is not evident when an explicit scene graph is worth building. This survey examines that question for scene graphs extracted at test time to reason or act, and for those used in training. We study scene graphs of images, text, videos, 3D scenes, and 4D sequences, how they represent space and time, and how they support downstream tasks. For each task, we ask whether a scene graph keeps all the information that the task needs, which we call state sufficiency, and how far published experiments show it. For construction, foundation models supply the vocabulary and the commonsense knowledge, whereas associating entities across observations and updating their states remain open. For use, controlled comparisons show that scene graphs contribute to retrieval, question answering, generation, and simulated navigation, and in the few studies that test it, a model that reads the scene graph alone scores lower than one that reads the raw input. The object states that manipulation needs come mostly from annotation or simulators, and no system yet learns to predict how a scene graph that it estimates itself changes under its own actions. For evaluation, existing metrics measure agreement with sparse annotation, and no standard protocol tests consistency across views or the correctness of updates. We conclude that explicit scene graphs remain worth maintaining for content that has to be checked independently of a foundation model, queried over time, edited, or reused across tasks.</p>
       </details>
       
       <div class="paper-links">
-        <a href="https://arxiv.org/abs/2612.40294" target="_blank" class="link-btn">📄 arXiv</a>
-        <a href="https://arxiv.org/pdf/2612.40294.pdf" target="_blank" class="link-btn">📥 PDF</a>
+        <a href="https://arxiv.org/abs/2612.41457" target="_blank" class="link-btn">📄 arXiv</a>
+        <a href="https://arxiv.org/pdf/2612.41457.pdf" target="_blank" class="link-btn">📥 PDF</a>
       </div>
     </article>
     
@@ -360,15 +360,15 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge">计算机视觉</span>
-          <span class="paper-id">2612.40291</span>
+          <span class="paper-id">2612.41456</span>
         </div>
         
       </div>
       <h3 class="paper-title">
-        <a href="https://arxiv.org/abs/2612.40291" target="_blank">SpecDrive: Selective Distillation from Perception Specialists for End-to-End Driving</a>
+        <a href="https://arxiv.org/abs/2612.41456" target="_blank">One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction</a>
       </h3>
       
-      <p class="paper-authors">Yongjae Cho, Byounggun Park, Kyungmin Kim, Chanyoung Lee, Minwoo Jung 等 (8 位作者)</p>
+      <p class="paper-authors">Yiran Guan, Cheng Wang, Yuhan Liu, Pei Fu, Zhenbo Luo 等 (8 位作者)</p>
       
       <div class="paper-summary">
         
@@ -378,12 +378,44 @@
       
       <details class="paper-abstract">
         <summary>查看原文摘要</summary>
-        <p>Standalone perception models encode object geometry and road structure, yet their representations are not optimized for trajectory planning. Transferring this knowledge to an end-to-end driving system requires identifying planning-relevant information and teaching the planner how to use it. We propose a selective distillation framework that transfers knowledge from pretrained detection and mapping models to a camera-only driving planner through two complementary objectives. Probe-Guided BEV KD trains planning-grounded probes on frozen teacher features to evaluate candidate trajectories, and uses them to selectively transfer only the BEV features and anchor-level responses that govern planning decisions. Refiner KD uses specialist teacher refiners built on the same frozen features to evaluate and correct the student's own candidate trajectories, directly supervising candidate scoring and refinement. With a ResNet-34 backbone, SpecDrive achieves state-of-the-art results across benchmarks, reaching 93.2 PDMS (NAVSIM-v1) and 92.3 EPDMS (NAVSIM-v2) on navtest, 45.7 EPDMS on navhard, and 41.2 HD-Score on HUGSIM.</p>
+        <p>Answering spatial questions about a video stream requires understanding its geometry, and recovering depth and camera pose makes this understanding explicit. Yet 3D reconstruction models only recover geometry without reasoning, whereas multimodal large language models (MLLMs) output no or only partial geometry, or rely on a separate 3D module. We present Uspace, a native MLLM that unifies streaming spatial reasoning and 3D reconstruction. In a single causal pass over the incoming video, prediction heads decode per-frame dense depth and camera pose directly from the MLLM's hidden states, while the model draws on the same states to answer questions and decide when to respond as frames arrive. Uspace thus requires no external geometry module, as the MLLM itself serves as the online 3D reconstructor. Since online geometry relies on correspondence across frames while standard ViTs process frames independently, we introduce StreamLink, which adds early temporal modeling to the vision encoder and links each frame to past frames before its tokens enter the LLM. We train Uspace on a mixture of geometric and spatial instruction data, and find that geometric supervision in turn improves spatial reasoning. Uspace-4B matches the streaming reconstruction model CUT3R in Co3Dv2 pose and surpasses it in KITTI video depth, while the same weights reach 74.2 on VSI-Bench, the best among the compared spatial MLLMs. It further attains an answer-timing accuracy of 96.1% on Stream3D-Bench and processes each streamed frame in about 33 ms on a single GPU. These results suggest that 3D reconstruction and spatial reasoning, long handled by separate models, can be served by one simple MLLM.</p>
       </details>
       
       <div class="paper-links">
-        <a href="https://arxiv.org/abs/2612.40291" target="_blank" class="link-btn">📄 arXiv</a>
-        <a href="https://arxiv.org/pdf/2612.40291.pdf" target="_blank" class="link-btn">📥 PDF</a>
+        <a href="https://arxiv.org/abs/2612.41456" target="_blank" class="link-btn">📄 arXiv</a>
+        <a href="https://arxiv.org/pdf/2612.41456.pdf" target="_blank" class="link-btn">📥 PDF</a>
+      </div>
+    </article>
+    
+
+    <article class="paper-card">
+      <div class="paper-header">
+        <div class="left-header">
+          <span class="category-badge">计算机视觉</span>
+          <span class="paper-id">2612.41455</span>
+        </div>
+        
+      </div>
+      <h3 class="paper-title">
+        <a href="https://arxiv.org/abs/2612.41455" target="_blank">WorldShop: Training-Free Scene Editing for Interactive World Models</a>
+      </h3>
+      
+      <p class="paper-authors">Kiymet Akdemir, Yusuf Dalva, Pinar Yanardag</p>
+      
+      <div class="paper-summary">
+        
+        
+        
+      </div>
+      
+      <details class="paper-abstract">
+        <summary>查看原文摘要</summary>
+        <p>Autoregressive world models turn a single reference image into an explorable environment, generating unseen content chunk by chunk as the user navigates. However, while these models allow users to control how a world is explored, revising content that has already been generated remains challenging. Existing approaches either require specialized training or rely on offline editing pipelines that disrupt interactive generation. We introduce WorldShop, a training-free framework for in-rollout world editing, enabling persistent modifications to previously generated content during ongoing exploration. Our key insight is to treat the model's context memory as the editing interface. WorldShop projects overlapping memory observations into a unified panorama, applies the requested edit, and synchronizes the changes across the stored latent history. The updated memory then guides subsequent generations through the model's existing autoregressive retrieval mechanism, allowing edits to persist across camera motion and revisits. Without requiring additional training or architectural modifications, WorldShop supports object replacement, insertion, removal, and restyling guided by text or reference images. Experiments demonstrate substantial improvements over existing baselines, achieving 97.0% local and 99.0% global edit success, compared with 80.0% and 38.0% for the strongest baseline, respectively.</p>
+      </details>
+      
+      <div class="paper-links">
+        <a href="https://arxiv.org/abs/2612.41455" target="_blank" class="link-btn">📄 arXiv</a>
+        <a href="https://arxiv.org/pdf/2612.41455.pdf" target="_blank" class="link-btn">📥 PDF</a>
       </div>
     </article>
     
@@ -392,15 +424,15 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge">机器人</span>
-          <span class="paper-id">2612.40282</span>
+          <span class="paper-id">2612.41454</span>
         </div>
         
       </div>
       <h3 class="paper-title">
-        <a href="https://arxiv.org/abs/2612.40282" target="_blank">Polarity-Aware Interactive Routing for VLA-Based Autonomous Driving</a>
+        <a href="https://arxiv.org/abs/2612.41454" target="_blank">WAM Beats VLA on Most Tasks in a Controlled Comparison</a>
       </h3>
       
-      <p class="paper-authors">Xin Li, Changmook Kang</p>
+      <p class="paper-authors">Ying Wu, Boxuan Dong, Heshuai Li, Xuanchen Liu, Yuanhao Guo 等 (9 位作者)</p>
       
       <div class="paper-summary">
         
@@ -410,12 +442,12 @@
       
       <details class="paper-abstract">
         <summary>查看原文摘要</summary>
-        <p>Vision-Language-Action (VLA) models provide a unified framework for autonomous driving, yet existing approaches often rely on implicit attention to fuse latent world states with ego-motion information, without explicitly modeling their planning-relevant interactions. We propose Polarity-Aware Interactive Routing (PAIR), an ego-conditioned interaction module that models dynamic-geometry interactions across multiple future horizons and softly routes them through Stable, Conflict, and Fade polarity branches to construct compact planner-facing interaction tokens. We integrate PAIR into a latent-reasoning VLA framework and evaluate it on nuScenes and NAVSIM V2 using paired bootstrap analysis. Relative to exposing latent world states alone, explicit dynamic-geometry interaction modeling recovers most of the trajectory and compliance degradation on nuScenes, and polarity-aware routing adds scene-dependent gains in drivable-area compliance and in Stop-and-Go and risk-sensitive groups, at the cost of reduced motion comfort. On NAVSIM V2, PAIR consistently increases ego progress under both zero-shot and fine-tuned protocols, but trades off safety, compliance, and comfort and does not improve the overall score over generic interaction modeling. Routing and occlusion analyses indicate that the learned branches do not behave as a static mixture: routing mass shifts from Stable toward Conflict as interaction and risk increase, and the branches exhibit different visual sensitivities and spatial support patterns. These results suggest that structured polarity-aware ego-scene interaction is a viable alternative to purely implicit fusion, with benefits that are scene-dependent rather than uniform.</p>
+        <p>Comparisons between vision-language-action models (VLAs) and world action models (WAMs) usually conflate differences in pretrained backbones, action experts, and training data. We present a controlled comparison built on two pretrained backbones of comparable scale: Qwen3-VL-8B, and Wan2.2-TI2V-5B with its frozen 5.7B UMT5-XXL text encoder. We pair each backbone with an independently trained 638M-parameter flow-matching action expert of identical design, and train the resulting policies, Q-VLA and W-WAM, on the same robot demonstrations and training schedules. Following Fast-WAM, W-WAM predicts future frames only during training, so both policies generate actions directly from the current observation at inference. W-WAM beats Q-VLA on most tasks: it wins 62 of 114 tasks across LIBERO, RoboTwin, and RoboCasa, with 20 ties, and achieves higher overall success on all three benchmarks. Under perturbations, it wins 29 of 40 tasks on LIBERO-Plus and 32 of 40 on LIBERO-Pro, and its lead in overall success grows from 1.05 percentage points on LIBERO to 6.43 and 9.08, respectively. Across four real-world tasks, W-WAM completes 78% of standard trials versus 72% for Q-VLA, and 40% versus 26.67% with distractors. The gap also widens with more data: on RoboCasa, doubling the demonstrations while halving the epochs raises W-WAM success from 60.25% to 64.92%, while Q-VLA declines from 57.25% to 51.50%. The advantage comes from video supervision: it raises success by 10.65-16.00 points across six benchmark and data-scale settings, and without it W-WAM trails Q-VLA in all six. Letting W-WAM's action expert also attend to future video tokens during both training and inference adds a further 0.50-4.67 points over standard W-WAM. Code repository: https://github.com/iPPLab/WAM-vs-VLA</p>
       </details>
       
       <div class="paper-links">
-        <a href="https://arxiv.org/abs/2612.40282" target="_blank" class="link-btn">📄 arXiv</a>
-        <a href="https://arxiv.org/pdf/2612.40282.pdf" target="_blank" class="link-btn">📥 PDF</a>
+        <a href="https://arxiv.org/abs/2612.41454" target="_blank" class="link-btn">📄 arXiv</a>
+        <a href="https://arxiv.org/pdf/2612.41454.pdf" target="_blank" class="link-btn">📥 PDF</a>
       </div>
     </article>
     
@@ -424,15 +456,15 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge">计算机视觉</span>
-          <span class="paper-id">2612.40267</span>
+          <span class="paper-id">2612.41453</span>
         </div>
         
       </div>
       <h3 class="paper-title">
-        <a href="https://arxiv.org/abs/2612.40267" target="_blank">Dormant Traits: Distilled Image Generators Silently Inherit Their Teachers' Hidden Behaviour</a>
+        <a href="https://arxiv.org/abs/2612.41453" target="_blank">StreamFork: Ultra-Fast Parallel Streaming Video Reasoning</a>
       </h3>
       
-      <p class="paper-authors">Yixuan Luo, Tiancheng Zheng, Yanjing Li</p>
+      <p class="paper-authors">You Qin, Bobo Li, Roger Zimmermann, Hao Fei</p>
       
       <div class="paper-summary">
         
@@ -442,44 +474,12 @@
       
       <details class="paper-abstract">
         <summary>查看原文摘要</summary>
-        <p>Distilled image generators are judged by their samples. We show that a student can inherit a behaviour of its teacher that the distillation data never exercise and that its own samples never show. We distil a teacher that draws cats blue on images without cats. The student draws ordinary cats, but when we amplify its weight change, $θ_0+k(θ_S-θ_0)$, every cat turns blue at $k=3$, and adding the adapters of a few sibling students at normal strength, as users of open models routinely do, wakes the trait too. We call this dormant transfer. A first-order analysis of output matching explains it. The trait lives in weights that every image uses, so matching the teacher on any content moves the student part of the way along the teacher's change, by a fraction $p$ that stops short of the point where the trait shows. The resulting threshold law $k^*=τ/p$ predicts the read-out threshold of 42 students ($r=0.91$), and dormant transfer appears on six generators from 0.6B to 20B parameters, in adapter and full-weight students, after guidance and few-step distillation, for ten traits and for LoRAs released by others. Amplification also lets us audit and clean a student. A blind scan of the amplified student, which needs only the student and its base model, picks out the altered object-attribute pair for 32 of 36 students, and a two-step removal that needs neither the trait nor the teacher suppresses it on five generators while the student keeps its intended behaviour and sample quality.</p>
+        <p>Streaming video assistants decide at every update whether to stay silent, record or reply, but replies are rare, so their cost is dominated by waiting. Common proactive designs call the answer generator for each waiting decision, and separate monitors for concurrent requests re-encode the same frames. We present StreamFork, a dual-system framework for parallel streaming video reasoning. A lightweight monitor scores each decision without decoding and calls a frozen responder only when needed. Each update is encoded once into a bounded cache shared by all requests, and AV-Fork Attention gives each request a private branch that matches a separate pass in exact arithmetic. A cumulative-sum rule and episode tuning time the first alert. With a visual 4B monitor, StreamFork improved all four proactive benchmarks with 41.4% to 99.4% fewer calls to OneStreamer-4B and raised OmniMMI-PA first-alert accuracy from 50.5% to 64.0%. It cut service time per update by 3.53$\times$ on ProactiveVideoQA, and shared encoding made monitoring 8.36$\times$ faster with 16 concurrent requests.</p>
       </details>
       
       <div class="paper-links">
-        <a href="https://arxiv.org/abs/2612.40267" target="_blank" class="link-btn">📄 arXiv</a>
-        <a href="https://arxiv.org/pdf/2612.40267.pdf" target="_blank" class="link-btn">📥 PDF</a>
-      </div>
-    </article>
-    
-
-    <article class="paper-card">
-      <div class="paper-header">
-        <div class="left-header">
-          <span class="category-badge">多媒体</span>
-          <span class="paper-id">2612.40256</span>
-        </div>
-        
-      </div>
-      <h3 class="paper-title">
-        <a href="https://arxiv.org/abs/2612.40256" target="_blank">Emotion-o3: Thinking with Emotion Primitives for Multimodal Emotion Reasoning</a>
-      </h3>
-      
-      <p class="paper-authors">Bowen Zeng, Sitai Ye, Peipei Song, Beier Zhu, Xun Yang</p>
-      
-      <div class="paper-summary">
-        
-        
-        
-      </div>
-      
-      <details class="paper-abstract">
-        <summary>查看原文摘要</summary>
-        <p>Multimodal emotion reasoning increasingly relies on textual chain-of-thought to interpret audiovisual cues, yet the lack of explicit spatiotemporal references makes the evidence difficult to verify or revisit. To address this challenge, we propose Thinking with Emotion Primitives, a new reasoning paradigm built on structured audiovisual evidence units, each coupling semantic descriptions with spatiotemporal grounding. This paradigm makes emotion evidence both verifiable and actionable. To support research in this setting, we construct MEG-Bench with 2,986 training samples and 309 test samples, all featuring expert-verified emotion primitive annotations. The dataset shows that emotion cues are distributed across time and space, highlighting the need for comprehensive evidence acquisition and integration. To this end, we introduce Emotion-o3 with an Exploration-Observation-Inference Chain-of-Thought (EOI-CoT), progressively transforming global audiovisual exploration into targeted evidence observation and holistic emotion reasoning. Emotion-o3 is initialized on the training split of MEG-Bench and further optimized on MER-Caption with GRPO. On MEG-Bench, Emotion-o3-7B demonstrates competitive performance against closed-source commercial MLLMs across temporal grounding, spatial grounding, and evidence faithfulness. It achieves the highest tIoU of 55.1% and sIoU of 36.0%, surpassing Gemini-3.8-Flash by 14.6 and 11.4 points, while attaining an average score of 81.43% across nine multimodal emotion recognition datasets in MER-UniBench.</p>
-      </details>
-      
-      <div class="paper-links">
-        <a href="https://arxiv.org/abs/2612.40256" target="_blank" class="link-btn">📄 arXiv</a>
-        <a href="https://arxiv.org/pdf/2612.40256.pdf" target="_blank" class="link-btn">📥 PDF</a>
+        <a href="https://arxiv.org/abs/2612.41453" target="_blank" class="link-btn">📄 arXiv</a>
+        <a href="https://arxiv.org/pdf/2612.41453.pdf" target="_blank" class="link-btn">📥 PDF</a>
       </div>
     </article>
     
@@ -488,18 +488,18 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge hn-badge">HN</span>
-          <span class="paper-id">▲ 1042 &nbsp;💬 377</span>
+          <span class="paper-id">▲ 746 &nbsp;💬 249</span>
         </div>
         <span class="score-badge">推荐度 0/100</span>
       </div>
       <h3 class="paper-title">
-        <a href="https://news.ycombinator.com/item?id=51027595" target="_blank">Open-source AI backers are organizing for a Washington fight</a>
+        <a href="https://news.ycombinator.com/item?id=51052051" target="_blank">Freenet 1.0</a>
       </h3>
-      <p class="paper-authors">by jorispeeters</p>
+      <p class="paper-authors">by theanonymousone</p>
       
       <div class="paper-links">
-        <a href="https://news.ycombinator.com/item?id=51027595" target="_blank" class="link-btn">💬 HN 讨论</a>
-        <a href="https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight" target="_blank" class="link-btn">🔗 原文</a>
+        <a href="https://news.ycombinator.com/item?id=51052051" target="_blank" class="link-btn">💬 HN 讨论</a>
+        <a href="https://freenet.org/about/news/freenet-1-0/" target="_blank" class="link-btn">🔗 原文</a>
       </div>
     </article>
     
@@ -507,93 +507,17 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge hn-badge">HN</span>
-          <span class="paper-id">▲ 718 &nbsp;💬 98</span>
+          <span class="paper-id">▲ 165 &nbsp;💬 330</span>
         </div>
         <span class="score-badge">推荐度 0/100</span>
       </div>
       <h3 class="paper-title">
-        <a href="https://news.ycombinator.com/item?id=50991550" target="_blank">Getting Started with Open Models</a>
+        <a href="https://news.ycombinator.com/item?id=51053147" target="_blank">Ask HN: What fiction books have you been reading in 2026?</a>
       </h3>
-      <p class="paper-authors">by abalashov</p>
+      <p class="paper-authors">by floweronthehill</p>
       
       <div class="paper-links">
-        <a href="https://news.ycombinator.com/item?id=50991550" target="_blank" class="link-btn">💬 HN 讨论</a>
-        <a href="https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0" target="_blank" class="link-btn">🔗 原文</a>
-      </div>
-    </article>
-    
-    <article class="paper-card hn-card" style="border-left: 3px solid var(--hn-color);">
-      <div class="paper-header">
-        <div class="left-header">
-          <span class="category-badge hn-badge">HN</span>
-          <span class="paper-id">▲ 322 &nbsp;💬 76</span>
-        </div>
-        <span class="score-badge">推荐度 0/100</span>
-      </div>
-      <h3 class="paper-title">
-        <a href="https://news.ycombinator.com/item?id=51041924" target="_blank">Backdoor in upstream anacron since Dec 2025</a>
-      </h3>
-      <p class="paper-authors">by amlweems</p>
-      
-      <div class="paper-links">
-        <a href="https://news.ycombinator.com/item?id=51041924" target="_blank" class="link-btn">💬 HN 讨论</a>
-        <a href="https://www.openwall.com/lists/oss-security/2026/12/24/12" target="_blank" class="link-btn">🔗 原文</a>
-      </div>
-    </article>
-    
-    <article class="paper-card hn-card" style="border-left: 3px solid var(--hn-color);">
-      <div class="paper-header">
-        <div class="left-header">
-          <span class="category-badge hn-badge">HN</span>
-          <span class="paper-id">▲ 142 &nbsp;💬 37</span>
-        </div>
-        <span class="score-badge">推荐度 0/100</span>
-      </div>
-      <h3 class="paper-title">
-        <a href="https://news.ycombinator.com/item?id=51043148" target="_blank">A full 0-click AirDrop chain from a TLS bug</a>
-      </h3>
-      <p class="paper-authors">by tech234a</p>
-      
-      <div class="paper-links">
-        <a href="https://news.ycombinator.com/item?id=51043148" target="_blank" class="link-btn">💬 HN 讨论</a>
-        <a href="https://calif.io/research/airdrop" target="_blank" class="link-btn">🔗 原文</a>
-      </div>
-    </article>
-    
-    <article class="paper-card hn-card" style="border-left: 3px solid var(--hn-color);">
-      <div class="paper-header">
-        <div class="left-header">
-          <span class="category-badge hn-badge">HN</span>
-          <span class="paper-id">▲ 417 &nbsp;💬 202</span>
-        </div>
-        <span class="score-badge">推荐度 0/100</span>
-      </div>
-      <h3 class="paper-title">
-        <a href="https://news.ycombinator.com/item?id=51039008" target="_blank">An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs</a>
-      </h3>
-      <p class="paper-authors">by trollied</p>
-      
-      <div class="paper-links">
-        <a href="https://news.ycombinator.com/item?id=51039008" target="_blank" class="link-btn">💬 HN 讨论</a>
-        <a href="https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/" target="_blank" class="link-btn">🔗 原文</a>
-      </div>
-    </article>
-    
-    <article class="paper-card hn-card" style="border-left: 3px solid var(--hn-color);">
-      <div class="paper-header">
-        <div class="left-header">
-          <span class="category-badge hn-badge">HN</span>
-          <span class="paper-id">▲ 858 &nbsp;💬 280</span>
-        </div>
-        <span class="score-badge">推荐度 0/100</span>
-      </div>
-      <h3 class="paper-title">
-        <a href="https://news.ycombinator.com/item?id=51039205" target="_blank">Tell HN: Merry Christmas</a>
-      </h3>
-      <p class="paper-authors">by Bluestein</p>
-      
-      <div class="paper-links">
-        <a href="https://news.ycombinator.com/item?id=51039205" target="_blank" class="link-btn">💬 HN 讨论</a>
+        <a href="https://news.ycombinator.com/item?id=51053147" target="_blank" class="link-btn">💬 HN 讨论</a>
         
       </div>
     </article>
@@ -602,18 +526,18 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge hn-badge">HN</span>
-          <span class="paper-id">▲ 680 &nbsp;💬 1021</span>
+          <span class="paper-id">▲ 22 &nbsp;💬 3</span>
         </div>
         <span class="score-badge">推荐度 0/100</span>
       </div>
       <h3 class="paper-title">
-        <a href="https://news.ycombinator.com/item?id=51036098" target="_blank">Dutch court orders Meta to halt sales of smart glasses in the Netherlands</a>
+        <a href="https://news.ycombinator.com/item?id=51055724" target="_blank">Dolphin Progress Release 2612</a>
       </h3>
-      <p class="paper-authors">by jacquesm</p>
+      <p class="paper-authors">by exploraz</p>
       
       <div class="paper-links">
-        <a href="https://news.ycombinator.com/item?id=51036098" target="_blank" class="link-btn">💬 HN 讨论</a>
-        <a href="https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/" target="_blank" class="link-btn">🔗 原文</a>
+        <a href="https://news.ycombinator.com/item?id=51055724" target="_blank" class="link-btn">💬 HN 讨论</a>
+        <a href="https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/" target="_blank" class="link-btn">🔗 原文</a>
       </div>
     </article>
     
@@ -621,18 +545,94 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge hn-badge">HN</span>
-          <span class="paper-id">▲ 182 &nbsp;💬 333</span>
+          <span class="paper-id">▲ 56 &nbsp;💬 41</span>
         </div>
         <span class="score-badge">推荐度 0/100</span>
       </div>
       <h3 class="paper-title">
-        <a href="https://news.ycombinator.com/item?id=51030842" target="_blank">The hard problem of consciousness doesn't correlate with anything</a>
+        <a href="https://news.ycombinator.com/item?id=51055600" target="_blank">Bash is the only tool a coding agent needs</a>
       </h3>
-      <p class="paper-authors">by paulpauper</p>
+      <p class="paper-authors">by hkpatel</p>
       
       <div class="paper-links">
-        <a href="https://news.ycombinator.com/item?id=51030842" target="_blank" class="link-btn">💬 HN 讨论</a>
-        <a href="https://www.astralcodexten.com/p/the-hard-problem-of-consciousness" target="_blank" class="link-btn">🔗 原文</a>
+        <a href="https://news.ycombinator.com/item?id=51055600" target="_blank" class="link-btn">💬 HN 讨论</a>
+        <a href="https://ytimesy.com/blog/bash-only" target="_blank" class="link-btn">🔗 原文</a>
+      </div>
+    </article>
+    
+    <article class="paper-card hn-card" style="border-left: 3px solid var(--hn-color);">
+      <div class="paper-header">
+        <div class="left-header">
+          <span class="category-badge hn-badge">HN</span>
+          <span class="paper-id">▲ 61 &nbsp;💬 21</span>
+        </div>
+        <span class="score-badge">推荐度 0/100</span>
+      </div>
+      <h3 class="paper-title">
+        <a href="https://news.ycombinator.com/item?id=51054983" target="_blank">Evil Attractor States in LLMs</a>
+      </h3>
+      <p class="paper-authors">by crab2</p>
+      
+      <div class="paper-links">
+        <a href="https://news.ycombinator.com/item?id=51054983" target="_blank" class="link-btn">💬 HN 讨论</a>
+        <a href="https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms" target="_blank" class="link-btn">🔗 原文</a>
+      </div>
+    </article>
+    
+    <article class="paper-card hn-card" style="border-left: 3px solid var(--hn-color);">
+      <div class="paper-header">
+        <div class="left-header">
+          <span class="category-badge hn-badge">HN</span>
+          <span class="paper-id">▲ 52 &nbsp;💬 13</span>
+        </div>
+        <span class="score-badge">推荐度 0/100</span>
+      </div>
+      <h3 class="paper-title">
+        <a href="https://news.ycombinator.com/item?id=51054657" target="_blank">150 Years of the Telephone</a>
+      </h3>
+      <p class="paper-authors">by sohkamyung</p>
+      
+      <div class="paper-links">
+        <a href="https://news.ycombinator.com/item?id=51054657" target="_blank" class="link-btn">💬 HN 讨论</a>
+        <a href="https://spectrum.ieee.org/ieee-150-years-telephone" target="_blank" class="link-btn">🔗 原文</a>
+      </div>
+    </article>
+    
+    <article class="paper-card hn-card" style="border-left: 3px solid var(--hn-color);">
+      <div class="paper-header">
+        <div class="left-header">
+          <span class="category-badge hn-badge">HN</span>
+          <span class="paper-id">▲ 294 &nbsp;💬 111</span>
+        </div>
+        <span class="score-badge">推荐度 0/100</span>
+      </div>
+      <h3 class="paper-title">
+        <a href="https://news.ycombinator.com/item?id=51050669" target="_blank">Inference Cooperative</a>
+      </h3>
+      <p class="paper-authors">by ntnsndr</p>
+      
+      <div class="paper-links">
+        <a href="https://news.ycombinator.com/item?id=51050669" target="_blank" class="link-btn">💬 HN 讨论</a>
+        <a href="https://docs.inference.coop/" target="_blank" class="link-btn">🔗 原文</a>
+      </div>
+    </article>
+    
+    <article class="paper-card hn-card" style="border-left: 3px solid var(--hn-color);">
+      <div class="paper-header">
+        <div class="left-header">
+          <span class="category-badge hn-badge">HN</span>
+          <span class="paper-id">▲ 121 &nbsp;💬 5</span>
+        </div>
+        <span class="score-badge">推荐度 0/100</span>
+      </div>
+      <h3 class="paper-title">
+        <a href="https://news.ycombinator.com/item?id=51052363" target="_blank">Astronauts conduct Christmas Eve spacewalk to repair ISS</a>
+      </h3>
+      <p class="paper-authors">by tosh</p>
+      
+      <div class="paper-links">
+        <a href="https://news.ycombinator.com/item?id=51052363" target="_blank" class="link-btn">💬 HN 讨论</a>
+        <a href="https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/" target="_blank" class="link-btn">🔗 原文</a>
       </div>
     </article>
     
@@ -640,42 +640,8 @@
     <article class="paper-card gh-card" style="border-left: 3px solid var(--gh-color);">
       <div class="paper-header">
         <div class="left-header">
-          <span class="category-badge gh-badge">TypeScript</span>
-          <span class="paper-id">⭐ 129,426 &nbsp;+422 today</span>
-        </div>
-        <span class="score-badge">推荐度 85/100</span>
-      </div>
-      <h3 class="paper-title">
-        <a href="https://github.com/earendil-works/pi" target="_blank">earendil-works/pi</a>
-      </h3>
-      <p class="paper-authors">Star
-
-
-  
-
-  
-    
-    
-
-
-      
-        earendil-works /
-
-      pi  
-
-    
-      AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI</p>
-      
-      <div class="paper-links">
-        <a href="https://github.com/earendil-works/pi" target="_blank" class="link-btn">⭐ GitHub</a>
-      </div>
-    </article>
-    
-    <article class="paper-card gh-card" style="border-left: 3px solid var(--gh-color);">
-      <div class="paper-header">
-        <div class="left-header">
           <span class="category-badge gh-badge">Go</span>
-          <span class="paper-id">⭐ 60,884 &nbsp;+444 today</span>
+          <span class="paper-id">⭐ 61,290 &nbsp;+469 today</span>
         </div>
         <span class="score-badge">推荐度 85/100</span>
       </div>
@@ -709,7 +675,7 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge gh-badge">Python</span>
-          <span class="paper-id">⭐ 65,795 &nbsp;+75 today</span>
+          <span class="paper-id">⭐ 66,069 &nbsp;+271 today</span>
         </div>
         <span class="score-badge">推荐度 85/100</span>
       </div>
@@ -755,89 +721,8 @@
     <article class="paper-card gh-card" style="border-left: 3px solid var(--gh-color);">
       <div class="paper-header">
         <div class="left-header">
-          <span class="category-badge gh-badge">MDX</span>
-          <span class="paper-id">⭐ 181,167 &nbsp;+127 today</span>
-        </div>
-        <span class="score-badge">推荐度 75/100</span>
-      </div>
-      <h3 class="paper-title">
-        <a href="https://github.com/sponsors/f" target="_blank">sponsors/f</a>
-      </h3>
-      <p class="paper-authors">Sponsor
-    
-  
-
-
-
-      
-            
-    
-
-    
-
-        
-          Star
-
-
-  
-
-  
-    
-    
-
-
-      
-        f /
-
-      prompts.chat  
-
-    
-      f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.</p>
-      
-      <div class="paper-links">
-        <a href="https://github.com/sponsors/f" target="_blank" class="link-btn">⭐ GitHub</a>
-      </div>
-    </article>
-    
-    <article class="paper-card gh-card" style="border-left: 3px solid var(--gh-color);">
-      <div class="paper-header">
-        <div class="left-header">
           <span class="category-badge gh-badge">TypeScript</span>
-          <span class="paper-id">⭐ 211,042 &nbsp;+3035 today</span>
-        </div>
-        <span class="score-badge">推荐度 68/100</span>
-      </div>
-      <h3 class="paper-title">
-        <a href="https://github.com/stablyai/orca" target="_blank">stablyai/orca</a>
-      </h3>
-      <p class="paper-authors">Star
-
-
-  
-
-  
-    
-    
-
-
-      
-        stablyai /
-
-      orca  
-
-    
-      Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.</p>
-      
-      <div class="paper-links">
-        <a href="https://github.com/stablyai/orca" target="_blank" class="link-btn">⭐ GitHub</a>
-      </div>
-    </article>
-    
-    <article class="paper-card gh-card" style="border-left: 3px solid var(--gh-color);">
-      <div class="paper-header">
-        <div class="left-header">
-          <span class="category-badge gh-badge">TypeScript</span>
-          <span class="paper-id">⭐ 111,085 &nbsp;+1051 today</span>
+          <span class="paper-id">⭐ 112,338 &nbsp;+1281 today</span>
         </div>
         <span class="score-badge">推荐度 50/100</span>
       </div>
@@ -871,59 +756,12 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge gh-badge">Python</span>
-          <span class="paper-id">⭐ 101,978 &nbsp;+450 today</span>
+          <span class="paper-id">⭐ 18,174 &nbsp;+950 today</span>
         </div>
-        <span class="score-badge">推荐度 40/100</span>
+        <span class="score-badge">推荐度 0/100</span>
       </div>
       <h3 class="paper-title">
-        <a href="https://github.com/sponsors/hacksider" target="_blank">sponsors/hacksider</a>
-      </h3>
-      <p class="paper-authors">Sponsor
-    
-  
-
-
-
-      
-            
-    
-
-    
-
-        
-          Star
-
-
-  
-
-  
-    
-    
-
-
-      
-        hacksider /
-
-      Deep-Live-Cam  
-
-    
-      real time face swap and one-click video deepfake with only a single image</p>
-      
-      <div class="paper-links">
-        <a href="https://github.com/sponsors/hacksider" target="_blank" class="link-btn">⭐ GitHub</a>
-      </div>
-    </article>
-    
-    <article class="paper-card gh-card" style="border-left: 3px solid var(--gh-color);">
-      <div class="paper-header">
-        <div class="left-header">
-          <span class="category-badge gh-badge">Python</span>
-          <span class="paper-id">⭐ 27,477 &nbsp;+267 today</span>
-        </div>
-        <span class="score-badge">推荐度 20/100</span>
-      </div>
-      <h3 class="paper-title">
-        <a href="https://github.com/google/skills" target="_blank">google/skills</a>
+        <a href="https://github.com/Thysrael/Horizon" target="_blank">Thysrael/Horizon</a>
       </h3>
       <p class="paper-authors">Star
 
@@ -936,15 +774,151 @@
 
 
       
-        google /
+        Thysrael /
 
-      skills  
+      Horizon  
 
     
-      Agent Skills for Google products and technologies</p>
+      📡 Your own AI-powered news radar. Generates daily briefings in English &amp; Chinese. | 用 AI 构建你专属的新闻雷达</p>
       
       <div class="paper-links">
-        <a href="https://github.com/google/skills" target="_blank" class="link-btn">⭐ GitHub</a>
+        <a href="https://github.com/Thysrael/Horizon" target="_blank" class="link-btn">⭐ GitHub</a>
+      </div>
+    </article>
+    
+    <article class="paper-card gh-card" style="border-left: 3px solid var(--gh-color);">
+      <div class="paper-header">
+        <div class="left-header">
+          <span class="category-badge gh-badge">Dart</span>
+          <span class="paper-id">⭐ 77,792 &nbsp;+2375 today</span>
+        </div>
+        <span class="score-badge">推荐度 0/100</span>
+      </div>
+      <h3 class="paper-title">
+        <a href="https://github.com/ccch1mneyyy/dsh-Go" target="_blank">ccch1mneyyy/dsh-Go</a>
+      </h3>
+      <p class="paper-authors">Star
+
+
+  
+
+  
+    
+    
+
+
+      
+        ccch1mneyyy /
+
+      dsh-Go  
+
+    
+      dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。</p>
+      
+      <div class="paper-links">
+        <a href="https://github.com/ccch1mneyyy/dsh-Go" target="_blank" class="link-btn">⭐ GitHub</a>
+      </div>
+    </article>
+    
+    <article class="paper-card gh-card" style="border-left: 3px solid var(--gh-color);">
+      <div class="paper-header">
+        <div class="left-header">
+          <span class="category-badge gh-badge">JavaScript</span>
+          <span class="paper-id">⭐ 10,235 &nbsp;+870 today</span>
+        </div>
+        <span class="score-badge">推荐度 0/100</span>
+      </div>
+      <h3 class="paper-title">
+        <a href="https://github.com/google-gemini/demolab" target="_blank">google-gemini/demolab</a>
+      </h3>
+      <p class="paper-authors">Star
+
+
+  
+
+  
+    
+    
+
+
+      
+        google-gemini /
+
+      demolab  
+
+    
+      Skills, prompts, and scripts used to build and reproduce Gemini model demos</p>
+      
+      <div class="paper-links">
+        <a href="https://github.com/google-gemini/demolab" target="_blank" class="link-btn">⭐ GitHub</a>
+      </div>
+    </article>
+    
+    <article class="paper-card gh-card" style="border-left: 3px solid var(--gh-color);">
+      <div class="paper-header">
+        <div class="left-header">
+          <span class="category-badge gh-badge">Python</span>
+          <span class="paper-id">⭐ 30,328 &nbsp;+69 today</span>
+        </div>
+        <span class="score-badge">推荐度 0/100</span>
+      </div>
+      <h3 class="paper-title">
+        <a href="https://github.com/mlflow/mlflow" target="_blank">mlflow/mlflow</a>
+      </h3>
+      <p class="paper-authors">Star
+
+
+  
+
+  
+    
+    
+
+
+      
+        mlflow /
+
+      mlflow  
+
+    
+      The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.</p>
+      
+      <div class="paper-links">
+        <a href="https://github.com/mlflow/mlflow" target="_blank" class="link-btn">⭐ GitHub</a>
+      </div>
+    </article>
+    
+    <article class="paper-card gh-card" style="border-left: 3px solid var(--gh-color);">
+      <div class="paper-header">
+        <div class="left-header">
+          <span class="category-badge gh-badge">Python</span>
+          <span class="paper-id">⭐ 171,844 &nbsp;+1962 today</span>
+        </div>
+        <span class="score-badge">推荐度 0/100</span>
+      </div>
+      <h3 class="paper-title">
+        <a href="https://github.com/nextlevelbuilder/ui-ux-pro-max-skill" target="_blank">nextlevelbuilder/ui-ux-pro-max-skill</a>
+      </h3>
+      <p class="paper-authors">Star
+
+
+  
+
+  
+    
+    
+
+
+      
+        nextlevelbuilder /
+
+      ui-ux-pro-max-skill  
+
+    
+      An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.</p>
+      
+      <div class="paper-links">
+        <a href="https://github.com/nextlevelbuilder/ui-ux-pro-max-skill" target="_blank" class="link-btn">⭐ GitHub</a>
       </div>
     </article>
     

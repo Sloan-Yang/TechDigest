@@ -1,0 +1,98 @@
+[
+  {
+    "id": "alibaba_open-code-review",
+    "full_name": "alibaba/open-code-review",
+    "owner": "alibaba",
+    "name": "open-code-review",
+    "url": "https://github.com/alibaba/open-code-review",
+    "description": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        alibaba /\n\n      open-code-review  \n\n    \n      Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI &amp; Anthropic compatible.",
+    "language": "Go",
+    "stars": 61290,
+    "stars_today": 469,
+    "relevance_score": 85
+  },
+  {
+    "id": "sponsors_BerriAI",
+    "full_name": "sponsors/BerriAI",
+    "owner": "sponsors",
+    "name": "BerriAI",
+    "url": "https://github.com/sponsors/BerriAI",
+    "description": "Sponsor\n    \n  \n\n\n\n      \n            \n    \n\n    \n\n        \n          Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        BerriAI /\n\n      litellm  \n\n    \n      The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
+    "language": "Python",
+    "stars": 66069,
+    "stars_today": 271,
+    "relevance_score": 85
+  },
+  {
+    "id": "pingdotgg_t3code",
+    "full_name": "pingdotgg/t3code",
+    "owner": "pingdotgg",
+    "name": "t3code",
+    "url": "https://github.com/pingdotgg/t3code",
+    "description": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        pingdotgg /\n\n      t3code  \n\n    \n      The best way to control Claude Code, Codex and more from any computer or phone",
+    "language": "TypeScript",
+    "stars": 112338,
+    "stars_today": 1281,
+    "relevance_score": 50
+  },
+  {
+    "id": "Thysrael_Horizon",
+    "full_name": "Thysrael/Horizon",
+    "owner": "Thysrael",
+    "name": "Horizon",
+    "url": "https://github.com/Thysrael/Horizon",
+    "description": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        Thysrael /\n\n      Horizon  \n\n    \n      📡 Your own AI-powered news radar. Generates daily briefings in English &amp; Chinese. | 用 AI 构建你专属的新闻雷达",
+    "language": "Python",
+    "stars": 18174,
+    "stars_today": 950,
+    "relevance_score": 0
+  },
+  {
+    "id": "ccch1mneyyy_dsh-Go",
+    "full_name": "ccch1mneyyy/dsh-Go",
+    "owner": "ccch1mneyyy",
+    "name": "dsh-Go",
+    "url": "https://github.com/ccch1mneyyy/dsh-Go",
+    "description": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        ccch1mneyyy /\n\n      dsh-Go  \n\n    \n      dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
+    "language": "Dart",
+    "stars": 77792,
+    "stars_today": 2375,
+    "relevance_score": 0
+  },
+  {
+    "id": "google-gemini_demolab",
+    "full_name": "google-gemini/demolab",
+    "owner": "google-gemini",
+    "name": "demolab",
+    "url": "https://github.com/google-gemini/demolab",
+    "description": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        google-gemini /\n\n      demolab  \n\n    \n      Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+    "language": "JavaScript",
+    "stars": 10235,
+    "stars_today": 870,
+    "relevance_score": 0
+  },
+  {
+    "id": "mlflow_mlflow",
+    "full_name": "mlflow/mlflow",
+    "owner": "mlflow",
+    "name": "mlflow",
+    "url": "https://github.com/mlflow/mlflow",
+    "description": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        mlflow /\n\n      mlflow  \n\n    \n      The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
+    "language": "Python",
+    "stars": 30328,
+    "stars_today": 69,
+    "relevance_score": 0
+  },
+  {
+    "id": "nextlevelbuilder_ui-ux-pro-max-skill",
+    "full_name": "nextlevelbuilder/ui-ux-pro-max-skill",
+    "owner": "nextlevelbuilder",
+    "name": "ui-ux-pro-max-skill",
+    "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+    "description": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        nextlevelbuilder /\n\n      ui-ux-pro-max-skill  \n\n    \n      An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+    "language": "Python",
+    "stars": 171844,
+    "stars_today": 1962,
+    "relevance_score": 0
+  }
+]
