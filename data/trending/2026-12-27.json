@@ -1,0 +1,98 @@
+[
+  {
+    "id": "alibaba_open-code-review",
+    "full_name": "alibaba/open-code-review",
+    "owner": "alibaba",
+    "name": "open-code-review",
+    "url": "https://github.com/alibaba/open-code-review",
+    "description": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        alibaba /\n\n      open-code-review  \n\n    \n      Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI &amp; Anthropic compatible.",
+    "language": "Go",
+    "stars": 61902,
+    "stars_today": 433,
+    "relevance_score": 85
+  },
+  {
+    "id": "agegr_pi-web",
+    "full_name": "agegr/pi-web",
+    "owner": "agegr",
+    "name": "pi-web",
+    "url": "https://github.com/agegr/pi-web",
+    "description": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        agegr /\n\n      pi-web  \n\n    \n      Web UI for the pi coding agent",
+    "language": "TypeScript",
+    "stars": 9309,
+    "stars_today": 157,
+    "relevance_score": 85
+  },
+  {
+    "id": "opendatalab_MinerU",
+    "full_name": "opendatalab/MinerU",
+    "owner": "opendatalab",
+    "name": "MinerU",
+    "url": "https://github.com/opendatalab/MinerU",
+    "description": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        opendatalab /\n\n      MinerU  \n\n    \n      Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+    "language": "Python",
+    "stars": 86342,
+    "stars_today": 71,
+    "relevance_score": 75
+  },
+  {
+    "id": "Thysrael_Horizon",
+    "full_name": "Thysrael/Horizon",
+    "owner": "Thysrael",
+    "name": "Horizon",
+    "url": "https://github.com/Thysrael/Horizon",
+    "description": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        Thysrael /\n\n      Horizon  \n\n    \n      📡 Your own AI-powered news radar. Generates daily briefings in English &amp; Chinese. | 用 AI 构建你专属的新闻雷达",
+    "language": "Python",
+    "stars": 19636,
+    "stars_today": 1276,
+    "relevance_score": 0
+  },
+  {
+    "id": "0x0funky_agent-sprite-forge",
+    "full_name": "0x0funky/agent-sprite-forge",
+    "owner": "0x0funky",
+    "name": "agent-sprite-forge",
+    "url": "https://github.com/0x0funky/agent-sprite-forge",
+    "description": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        0x0funky /\n\n      agent-sprite-forge  \n\n    \n      Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+    "language": "Python",
+    "stars": 8059,
+    "stars_today": 512,
+    "relevance_score": 0
+  },
+  {
+    "id": "nextlevelbuilder_ui-ux-pro-max-skill",
+    "full_name": "nextlevelbuilder/ui-ux-pro-max-skill",
+    "owner": "nextlevelbuilder",
+    "name": "ui-ux-pro-max-skill",
+    "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+    "description": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        nextlevelbuilder /\n\n      ui-ux-pro-max-skill  \n\n    \n      An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+    "language": "Python",
+    "stars": 173025,
+    "stars_today": 1299,
+    "relevance_score": 0
+  },
+  {
+    "id": "google_or-tools",
+    "full_name": "google/or-tools",
+    "owner": "google",
+    "name": "or-tools",
+    "url": "https://github.com/google/or-tools",
+    "description": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        google /\n\n      or-tools  \n\n    \n      Google's Operations Research tools:",
+    "language": "C++",
+    "stars": 15330,
+    "stars_today": 207,
+    "relevance_score": 0
+  },
+  {
+    "id": "kalil0321_reverse-api-engineer",
+    "full_name": "kalil0321/reverse-api-engineer",
+    "owner": "kalil0321",
+    "name": "reverse-api-engineer",
+    "url": "https://github.com/kalil0321/reverse-api-engineer",
+    "description": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        kalil0321 /\n\n      reverse-api-engineer  \n\n    \n      Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+    "language": "Python",
+    "stars": 12931,
+    "stars_today": 1380,
+    "relevance_score": 0
+  }
+]
