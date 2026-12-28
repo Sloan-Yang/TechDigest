@@ -313,10 +313,10 @@
     </header>
 
     <div class="page-hero">
-        <div class="page-date">📅 2026-12-27</div>
+        <div class="page-date">📅 2026-12-28</div>
         <h2>每日精选 · arXiv · Hacker News · GitHub Trending</h2>
         <p class="page-stats">
-            计算机视觉: 4 | 机器人: 1
+            计算机视觉: 5
             <a href="archive.html">归档 →</a>
         </p>
     </div>
@@ -328,15 +328,15 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge">计算机视觉</span>
-          <span class="paper-id">2612.41449</span>
+          <span class="paper-id">2612.41416</span>
         </div>
         
       </div>
       <h3 class="paper-title">
-        <a href="https://arxiv.org/abs/2612.41449" target="_blank">RGBX-SR: RGB-Guided Intrinsic Super-Resolution</a>
+        <a href="https://arxiv.org/abs/2612.41416" target="_blank">VideoGEAR: Do Video Generation and Editing Models Obey the Algebra of Their Instructions?</a>
       </h3>
       
-      <p class="paper-authors">George Z. Wei, Michael Fischer, Krishna Kumar Singh, Jae Shin Yoon</p>
+      <p class="paper-authors">Tafheem Ul Islam Malik, Iram Naseer, Tajamul Ashraf, Janibul Bashir</p>
       
       <div class="paper-summary">
         
@@ -346,12 +346,12 @@
       
       <details class="paper-abstract">
         <summary>查看原文摘要</summary>
-        <p>Intrinsic properties such as depth, surface normals, albedo, and irradiance support a range of vision and graphics tasks, yet existing prediction models often produce low-resolution outputs. We address the problem of upsampling and restoring low-resolution intrinsic maps using high-resolution RGB images as guidance. A key challenge is that boundaries in RGB images do not necessarily correspond to those in intrinsic maps, as different intrinsic properties exhibit distinct geometric, material, and illumination discontinuities. This makes it difficult to selectively transfer high-frequency details from RGB images. To address this challenge, we propose RGBX-SR, a unified intrinsic super-resolution framework trained across multiple modalities to leverage shared scene information while accounting for their distinct relationships with RGB guidance. We further introduce multi-task boundary supervision to distinguish intrinsic-specific discontinuities and support structural reconstruction. Building on a pretrained flow-based image prior, we adopt two-stage training to first adapt the model to intrinsic reconstruction through conditional flow matching, then specialize it for deterministic, single-step refinement from low-resolution predictions, eliminating iterative sampling at inference. Experiments on high-resolution benchmarks demonstrate the effectiveness of our approach in recovering fine structures and refining intrinsic predictions. The project page is available at https://gzhihongwei.github.io/rgbx-sr/.</p>
+        <p>Video generation and editing models now take text, reference images, and source videos as input, yet benchmarks still judge each output in isolation. Many instructions instead define a relation: a no-op should change nothing, a repeated edit should add nothing, an undo should restore the start, and edits to different objects should commute. We introduce VideoGEAR, which tests six algebraic laws (Identity, Idempotence, Inverse, Commutativity, Non-commutativity, and Last-write-wins) across six task families, from text-to-video generation to temporal action editing. Its 1,080 human-curated items fill every task-law cell equally, and 360 pair two calls that differ only in operation order. A two-stage judge answers neutral per-video questions, and code applies the law; we validate it on controls with known verdicts and against blinded human ratings, where it outperforms a direct-question baseline (Cohen's $κ=0.65$ vs. 0.29). Across 10 open models and 27 model-task pairs, no model follows these instructions reliably: human raters pass 10.8% of a weighted sample, and no law beyond Identity exceeds 6.4%. Visual quality is high (0.713) while operation accuracy is low (0.252), and about 94% of rated two-step paths fail first at the start or first step, before the law is tested. Editors often show the target state from the first frame without making the change. By the judge, the closed Gemini Omni 1.2 Flash does better but still fails most items, passing 44% of a 72-item subset (95% CI: 33-56%). Code and data are released at https://gaash-lab.github.io/VideoGEAR</p>
       </details>
       
       <div class="paper-links">
-        <a href="https://arxiv.org/abs/2612.41449" target="_blank" class="link-btn">📄 arXiv</a>
-        <a href="https://arxiv.org/pdf/2612.41449.pdf" target="_blank" class="link-btn">📥 PDF</a>
+        <a href="https://arxiv.org/abs/2612.41416" target="_blank" class="link-btn">📄 arXiv</a>
+        <a href="https://arxiv.org/pdf/2612.41416.pdf" target="_blank" class="link-btn">📥 PDF</a>
       </div>
     </article>
     
@@ -360,15 +360,15 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge">计算机视觉</span>
-          <span class="paper-id">2612.41447</span>
+          <span class="paper-id">2612.41410</span>
         </div>
         
       </div>
       <h3 class="paper-title">
-        <a href="https://arxiv.org/abs/2612.41447" target="_blank">Strongly Language-Centric Causal World Models</a>
+        <a href="https://arxiv.org/abs/2612.41410" target="_blank">GeoPlan: Geometric Foundation Model as a Planner</a>
       </h3>
       
-      <p class="paper-authors">Shengqu Cai, Jiuhai Chen, Zhiyang Xu, Hansheng Chen, Boyang Deng 等 (11 位作者)</p>
+      <p class="paper-authors">Zanming Huang, Zixun Huang, Cho-Ying Wu, Jinsu Yoo, Hengyuan Zhang 等 (9 位作者)</p>
       
       <div class="paper-summary">
         
@@ -378,12 +378,12 @@
       
       <details class="paper-abstract">
         <summary>查看原文摘要</summary>
-        <p>World models predict how a scene progresses given actions, instructions, or goals. Much of this progression can be effectively modeled in text, yet today's video world models mostly use language as a shallow prompt or a plan written once per clip. We define language centricity along two dimensions: language granularity, measured by text tokens per frame and text update frequency, and language integration, how closely the language model and video generator work together. Arguing that language is a more effective way than pixels for a world model to handle cause and effect, we push language centricity along both dimensions: every few frames, a language model generates the next dense state, a fine-grained description that tries to capture as much as possible, and a flow-matching video generator acts only as a renderer for whatever the text leaves out. The two share attention over the interleaved history and are trained jointly, narrowing the information gap between text and video. We evaluate on the two central challenges of world models, rollout stability (drifting) and memory, and find that this strongly language-centric design greatly improves both.</p>
+        <p>We propose GeoPlan, a simple approach that directly adapts the geometric foundation model (GFM) VGGT-$Ω$ into an effective end-to-end planner. By reusing the GFM's cross-frame processing and camera-pose prediction capabilities, GeoPlan generates future trajectories without an additional planning head. Specifically, we introduce learnable prompts as placeholders for future image frames, enabling the GFM to predict the corresponding camera poses, which form a planned trajectory after scale recovery and coordinate transformation. Architectural compatibility with the original GFM further enables privileged self-distillation from its reconstructions of future frames, improving planning and enabling pre-training on unposed in-the-wild driving videos. Experiments on both open-loop and closed-loop benchmarks demonstrate competitive planning performance, strong label efficiency, and favorable scaling with video pre-training data across trajectory-label budgets.</p>
       </details>
       
       <div class="paper-links">
-        <a href="https://arxiv.org/abs/2612.41447" target="_blank" class="link-btn">📄 arXiv</a>
-        <a href="https://arxiv.org/pdf/2612.41447.pdf" target="_blank" class="link-btn">📥 PDF</a>
+        <a href="https://arxiv.org/abs/2612.41410" target="_blank" class="link-btn">📄 arXiv</a>
+        <a href="https://arxiv.org/pdf/2612.41410.pdf" target="_blank" class="link-btn">📥 PDF</a>
       </div>
     </article>
     
@@ -392,15 +392,15 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge">计算机视觉</span>
-          <span class="paper-id">2612.41443</span>
+          <span class="paper-id">2612.41409</span>
         </div>
         
       </div>
       <h3 class="paper-title">
-        <a href="https://arxiv.org/abs/2612.41443" target="_blank">PixRenderer: VAE-Free Streaming Generative Reference Rendering</a>
+        <a href="https://arxiv.org/abs/2612.41409" target="_blank">DaCapo: Unified Real-Time Character Replacement for Minute-Scale Videos</a>
       </h3>
       
-      <p class="paper-authors">Guian Fang, Dongyue Lu, Shengju Qian, Hanlin Chen, Dixuan Lin 等 (10 位作者)</p>
+      <p class="paper-authors">Shengrong Gu, Peiyan Guan, Yequan Bie, Duo Li, Quande Liu 等 (7 位作者)</p>
       
       <div class="paper-summary">
         
@@ -410,12 +410,12 @@
       
       <details class="paper-abstract">
         <summary>查看原文摘要</summary>
-        <p>Generative reference renderers turn the rough output of a game engine or simulator into photorealistic video. Interactive use asks for efficiency, since each chunk must appear with little delay, and for controllability, since a reference can be anything from a precise depth map to a few coarse boxes. The 3D VAE in current renderers works against both: it slows down the input, tints the output with the colours of the reference, and takes longer to decode a chunk than few-step denoising takes to generate it. We present PixRenderer, a 5B VAE-free streaming generative renderer that runs entirely without one at inference. For the input, VAE-Free In-Context Structure Conditioning learns geometry from references with randomly changed colours and reuses the encoded structure across denoising steps, while a user-set adherence strength decides how closely each reference is followed, even after distillation to four steps. For the output, a Feature-Coupled Streaming Decoder maps the internal features of the frozen backbone straight to pixels with 2D convolutions and fuses them over time to keep motion smooth. At the same overall quality as an otherwise identical model with the 3D VAE, PixRenderer runs twice as fast on a single GPU, needs nearly half the peak memory, and responds 2.3x sooner. On two workstation GPUs, it reaches real time at 25.65 FPS. It also outperforms streaming renderers of similar size in general rendering, long-horizon rollouts, and geometry-conflict control, showing that speed need not come at the expense of quality or control.</p>
+        <p>Video character replacement swaps people in a source video for reference identities while preserving motion, lighting, bystanders, and lip sync. Existing methods typically operate on short clips of 5-10 s and struggle to scale due to costly bidirectional attention, scarce paired long-video training data, and exposure bias in autoregressive generation. To address these challenges, we present DaCapo, an end-to-end, mask-free, and pose-free framework built around sparse anchoring and streaming synthesis, achieving minute-scale replacement from short-clip training. Within a single DiT adapted by one unified IC-LoRA, reference-guided anchoring establishes target identity anchors on keyframes, while source-guided temporal synthesis propagates the edit across successive video chunks conditioned on the anchor, the unmasked source stream, and its own history. Task-specific 3D RoPE layouts support this decoupled design, allowing target identity editing and background preservation to be coordinated without masks or pose skeletons. To bridge short-clip training and long-horizon inference, we combine reverse-paired real supervision, history corruption, and periodic anchor refresh to improve supervision quality and alleviate exposure bias. Finally, we pair four-step DMD with stage-aligned history conditioning and wavefront scheduling to emit one chunk per concurrent forward round after pipeline fill, reaching real-time 768p generation.</p>
       </details>
       
       <div class="paper-links">
-        <a href="https://arxiv.org/abs/2612.41443" target="_blank" class="link-btn">📄 arXiv</a>
-        <a href="https://arxiv.org/pdf/2612.41443.pdf" target="_blank" class="link-btn">📥 PDF</a>
+        <a href="https://arxiv.org/abs/2612.41409" target="_blank" class="link-btn">📄 arXiv</a>
+        <a href="https://arxiv.org/pdf/2612.41409.pdf" target="_blank" class="link-btn">📥 PDF</a>
       </div>
     </article>
     
@@ -424,15 +424,15 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge">计算机视觉</span>
-          <span class="paper-id">2612.41441</span>
+          <span class="paper-id">2612.41405</span>
         </div>
         
       </div>
       <h3 class="paper-title">
-        <a href="https://arxiv.org/abs/2612.41441" target="_blank">Can Video Models Retake Dynamic Scenes from Extreme Viewpoints?</a>
+        <a href="https://arxiv.org/abs/2612.41405" target="_blank">Discriminative Flow Matching: A Teacher-Guided Feature Regularize</a>
       </h3>
       
-      <p class="paper-authors">Wei Cao, Hao Zhang, Jiapeng Tang, Yuxuan Xue, Yulun Wu 等 (8 位作者)</p>
+      <p class="paper-authors">Om Govind Jha, Manoj Bamniya, Ayon Borthakur</p>
       
       <div class="paper-summary">
         
@@ -442,12 +442,12 @@
       
       <details class="paper-abstract">
         <summary>查看原文摘要</summary>
-        <p>Camera redirection aims to replay a monocular source video along a target trajectory. Recent video models generate plausible redirected videos, but evaluations miss clear failures. A generated video may ignore the trajectory, distort the moving subject, or misplace it in the target view. Reliable evaluation needs references along the trajectory, yet existing sources are limited. Synthetic data has a domain gap, multi-camera capture covers only recorded views, and most internet videos come from a single camera. As a result, evaluations on real videos rely on realism or semantic metrics, which do not measure camera following or subject preservation. To tackle this, we introduce RetakeBench, an object-centric benchmark for evaluating camera redirection of real dynamic videos under extreme viewpoint changes. Its training-free pipeline builds pseudo-4D ground truth by reconstructing each source video as a 4D scene and completing the moving subject, so the same dynamics can be retaken along multiple trajectories. Based on this ground truth, we measure camera accuracy and propose object fidelity. On 83 cases and seven models, CLIP, FID/FVD, and VBench often reward videos that miss the trajectory or break the subject, whereas our metrics agree with human judgment.</p>
+        <p>We investigate whether a teacher-guided latent vector field can serve as a feature-space regularizer for discriminative visual representation learning. We introduce Discriminative Flow Matching (DFM), pairing a strongly augmented student representation with a weakly augmented exponential-moving-average (EMA) teacher representation. A conditional vector field is trained along linear interpolations between the two representations, while a sample-dependent scalar gate scales the predicted residual and an endpoint constraint couples the refined representation to the teacher target. The EMA teacher is used only during training, and on standard CIFAR-100 classification the auxiliary modules can be discarded at inference with minimal accuracy change (our compression, retrieval, and CIFAR-100 pruning evaluations retain the one-step refined feature). Across evaluations on CIFAR-100, CUB-200, FGVC-Aircraft, and Stanford Cars and in ViT-Base scaling, DFM improves over the baseline on most benchmarks, lowers expected calibration error (ECE) on pretrained fine-grained benchmarks, and degrades more gently than Mixup-CutMix, label smoothing, and the baseline under zero-shot structured MLP-channel pruning on CUB-200, FGVC-Aircraft, and CIFAR-100. Furthermore, after recovery fine-tuning under quantization and structured pruning without re-indexing existing database embeddings, DFM achieves $55.67\pm0.70\%$ mean un-reindexed top-1 retrieval accuracy ($67.00\pm0.79\%$ with 4-bit weights and 8-bit activations) across a 50/50 mixed database, preserving higher mean-centered cosine alignment (0.82) and lower cross-model bias ($34.54\pm0.80\%$) than standard regularizers. Finally, training DFM and Mixup-CutMix separately and averaging their predicted probabilities avoids the interference seen under joint training, outperforming both standalone models and joint training on all three tested benchmarks.</p>
       </details>
       
       <div class="paper-links">
-        <a href="https://arxiv.org/abs/2612.41441" target="_blank" class="link-btn">📄 arXiv</a>
-        <a href="https://arxiv.org/pdf/2612.41441.pdf" target="_blank" class="link-btn">📥 PDF</a>
+        <a href="https://arxiv.org/abs/2612.41405" target="_blank" class="link-btn">📄 arXiv</a>
+        <a href="https://arxiv.org/pdf/2612.41405.pdf" target="_blank" class="link-btn">📥 PDF</a>
       </div>
     </article>
     
@@ -455,16 +455,16 @@
     <article class="paper-card">
       <div class="paper-header">
         <div class="left-header">
-          <span class="category-badge">机器人</span>
-          <span class="paper-id">2612.41439</span>
+          <span class="category-badge">计算机视觉</span>
+          <span class="paper-id">2612.41394</span>
         </div>
         
       </div>
       <h3 class="paper-title">
-        <a href="https://arxiv.org/abs/2612.41439" target="_blank">Seasoned Place: Benchmarking Spatial Understanding for Seasoned Robots</a>
+        <a href="https://arxiv.org/abs/2612.41394" target="_blank">Every Sign Counts: Human-in-the-Loop Mining for Sign Spotting in News Videos</a>
       </h3>
       
-      <p class="paper-authors">Jonguk Cheon, Jeonghwa Heo, Seokjin Park, Yeonsoo Park, Gyeongrak Choe 等 (7 位作者)</p>
+      <p class="paper-authors">Sumit Chaturvedi, Suvrat Chaturvedi, Julie Dorsey</p>
       
       <div class="paper-summary">
         
@@ -474,12 +474,12 @@
       
       <details class="paper-abstract">
         <summary>查看原文摘要</summary>
-        <p>Robots that repeatedly operate in one place should become seasoned, learning how users' activities change object arrangements. Studying this ability requires long histories linking object states to the activities behind their changes. We introduce Seasoned Place, a real-world benchmark spanning two rooms, 180 chronologically ordered sessions, and 362 object instances. It provides RGB-D, LiDAR, and IMU observations, persistent instance identities, per-session 6DoF poses and complete meshes, and event annotations explaining object changes. Five tasks evaluate both the construction of place histories and their use for mapping, prediction, and event inference. Experiments show that time supports prediction within familiar routines, while events become important when timestamp-event correspondence is disrupted. Under this condition, adding events to an LLM baseline using history and time raises receptacle accuracy on changed objects from 39.5% to 79.9%. These findings establish the importance of evaluating temporal regularities and activity context separately when developing seasoned robots.</p>
+        <p>Progress in sign language translation has been driven by large corpora of subtitled continuous signing, most prominently for British Sign Language (BSL), where sign-spotting has further turned subtitles into sign-level annotations. Such co-articulated annotations, needed to train large-vocabulary sign recognition and shown to improve translation, do not exist for Indian Sign Language (ISL). We build the first, mining a subtitled news channel over several rounds. In each round, a backbone, initially pretrained on BSL, proposes candidate exemplars of every sign in a sign bank from subtitle cues, by similarity to its dictionary clip. An annotator verifies them, accepted ones join the sign's reference set, and the backbone is finetuned on them for the next round. This works as (i) the BSL backbone bootstraps the loop without any ISL training, and (ii) in-domain exemplars improve proposals. We collect ISL-5K, 33.5K verified exemplars over 5.5K signs, and release two benchmarks. ISL-Spot provides the first dense sign-level annotations of ISL, for sign-spotting, isolated recognition of co-articulated signs, continuous recognition, and gloss-to-English translation. ISL-Live is a set of isolated signs recorded in the wild. On ISL-Spot, adding the collected exemplars as references improves sign-spotting by +9.4 pp. We provide baselines and release data to stimulate future research. Project page: https://vrroom.github.io/everysigncounts/</p>
       </details>
       
       <div class="paper-links">
-        <a href="https://arxiv.org/abs/2612.41439" target="_blank" class="link-btn">📄 arXiv</a>
-        <a href="https://arxiv.org/pdf/2612.41439.pdf" target="_blank" class="link-btn">📥 PDF</a>
+        <a href="https://arxiv.org/abs/2612.41394" target="_blank" class="link-btn">📄 arXiv</a>
+        <a href="https://arxiv.org/pdf/2612.41394.pdf" target="_blank" class="link-btn">📥 PDF</a>
       </div>
     </article>
     
@@ -488,18 +488,18 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge hn-badge">HN</span>
-          <span class="paper-id">▲ 764 &nbsp;💬 322</span>
+          <span class="paper-id">▲ 89 &nbsp;💬 35</span>
         </div>
         <span class="score-badge">推荐度 0/100</span>
       </div>
       <h3 class="paper-title">
-        <a href="https://news.ycombinator.com/item?id=51062875" target="_blank">Frontier AI arrives in laptop-sized open models approximately 11 months later</a>
+        <a href="https://news.ycombinator.com/item?id=51080048" target="_blank">M4 Max on Linux: up to 2.8× the battery life</a>
       </h3>
-      <p class="paper-authors">by ksec</p>
+      <p class="paper-authors">by cwaffles</p>
       
       <div class="paper-links">
-        <a href="https://news.ycombinator.com/item?id=51062875" target="_blank" class="link-btn">💬 HN 讨论</a>
-        <a href="https://epoch.ai/data-insights/laptop-open-models-eci-gap" target="_blank" class="link-btn">🔗 原文</a>
+        <a href="https://news.ycombinator.com/item?id=51080048" target="_blank" class="link-btn">💬 HN 讨论</a>
+        <a href="https://axxzywastaken.github.io/aurora-feed/" target="_blank" class="link-btn">🔗 原文</a>
       </div>
     </article>
     
@@ -507,18 +507,18 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge hn-badge">HN</span>
-          <span class="paper-id">▲ 111 &nbsp;💬 21</span>
+          <span class="paper-id">▲ 45 &nbsp;💬 7</span>
         </div>
         <span class="score-badge">推荐度 0/100</span>
       </div>
       <h3 class="paper-title">
-        <a href="https://news.ycombinator.com/item?id=51066798" target="_blank">Is buffer overflow detection already clean in Qwen3-32B?</a>
+        <a href="https://news.ycombinator.com/item?id=51079983" target="_blank">Ansible Galaxy down over 24 hours, no ETA for recovery</a>
       </h3>
-      <p class="paper-authors">by dguard</p>
+      <p class="paper-authors">by geerlingguy</p>
       
       <div class="paper-links">
-        <a href="https://news.ycombinator.com/item?id=51066798" target="_blank" class="link-btn">💬 HN 讨论</a>
-        <a href="https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b" target="_blank" class="link-btn">🔗 原文</a>
+        <a href="https://news.ycombinator.com/item?id=51079983" target="_blank" class="link-btn">💬 HN 讨论</a>
+        <a href="https://status.ansible.community" target="_blank" class="link-btn">🔗 原文</a>
       </div>
     </article>
     
@@ -526,18 +526,18 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge hn-badge">HN</span>
-          <span class="paper-id">▲ 127 &nbsp;💬 36</span>
+          <span class="paper-id">▲ 1066 &nbsp;💬 488</span>
         </div>
         <span class="score-badge">推荐度 0/100</span>
       </div>
       <h3 class="paper-title">
-        <a href="https://news.ycombinator.com/item?id=51066416" target="_blank">UK Pirate Radio – Archive of British pirate radio stations</a>
+        <a href="https://news.ycombinator.com/item?id=51074546" target="_blank">Pulling up the ladder, locking down the future</a>
       </h3>
-      <p class="paper-authors">by rdmuser</p>
+      <p class="paper-authors">by joshstrange</p>
       
       <div class="paper-links">
-        <a href="https://news.ycombinator.com/item?id=51066416" target="_blank" class="link-btn">💬 HN 讨论</a>
-        <a href="https://ukpirateradio.co.uk/" target="_blank" class="link-btn">🔗 原文</a>
+        <a href="https://news.ycombinator.com/item?id=51074546" target="_blank" class="link-btn">💬 HN 讨论</a>
+        <a href="https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/" target="_blank" class="link-btn">🔗 原文</a>
       </div>
     </article>
     
@@ -545,18 +545,18 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge hn-badge">HN</span>
-          <span class="paper-id">▲ 1269 &nbsp;💬 928</span>
+          <span class="paper-id">▲ 466 &nbsp;💬 87</span>
         </div>
         <span class="score-badge">推荐度 0/100</span>
       </div>
       <h3 class="paper-title">
-        <a href="https://news.ycombinator.com/item?id=51061881" target="_blank">Tell HN: Everyone is building something and no one is using anything</a>
+        <a href="https://news.ycombinator.com/item?id=51075712" target="_blank">JSON Huang: an algorithm for parsing JSON on GPUs</a>
       </h3>
-      <p class="paper-authors">by thelamer</p>
+      <p class="paper-authors">by matthewmatthew</p>
       
       <div class="paper-links">
-        <a href="https://news.ycombinator.com/item?id=51061881" target="_blank" class="link-btn">💬 HN 讨论</a>
-        
+        <a href="https://news.ycombinator.com/item?id=51075712" target="_blank" class="link-btn">💬 HN 讨论</a>
+        <a href="http://chunkofcoal.com/posts/gpu-json/" target="_blank" class="link-btn">🔗 原文</a>
       </div>
     </article>
     
@@ -564,18 +564,18 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge hn-badge">HN</span>
-          <span class="paper-id">▲ 249 &nbsp;💬 57</span>
+          <span class="paper-id">▲ 14 &nbsp;💬 1</span>
         </div>
         <span class="score-badge">推荐度 0/100</span>
       </div>
       <h3 class="paper-title">
-        <a href="https://news.ycombinator.com/item?id=51055663" target="_blank">Pill designed to remove radioactive metals well tolerated in first human trial</a>
+        <a href="https://news.ycombinator.com/item?id=51079811" target="_blank">Running neural nets in Super Mario Bros. via arbitrary code execution</a>
       </h3>
-      <p class="paper-authors">by geox</p>
+      <p class="paper-authors">by maplet</p>
       
       <div class="paper-links">
-        <a href="https://news.ycombinator.com/item?id=51055663" target="_blank" class="link-btn">💬 HN 讨论</a>
-        <a href="https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial" target="_blank" class="link-btn">🔗 原文</a>
+        <a href="https://news.ycombinator.com/item?id=51079811" target="_blank" class="link-btn">💬 HN 讨论</a>
+        <a href="https://echo.ls/smb1-ace/" target="_blank" class="link-btn">🔗 原文</a>
       </div>
     </article>
     
@@ -583,18 +583,18 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge hn-badge">HN</span>
-          <span class="paper-id">▲ 23 &nbsp;💬 4</span>
+          <span class="paper-id">▲ 552 &nbsp;💬 170</span>
         </div>
         <span class="score-badge">推荐度 0/100</span>
       </div>
       <h3 class="paper-title">
-        <a href="https://news.ycombinator.com/item?id=51068052" target="_blank">The Art of the Holzhausen</a>
+        <a href="https://news.ycombinator.com/item?id=51072633" target="_blank">New Collision Attacks on SHA-512</a>
       </h3>
-      <p class="paper-authors">by flannery</p>
+      <p class="paper-authors">by quantumauditlab</p>
       
       <div class="paper-links">
-        <a href="https://news.ycombinator.com/item?id=51068052" target="_blank" class="link-btn">💬 HN 讨论</a>
-        <a href="https://slate.com/life/2026/01/holzhausen-woodpile-stack-house-german-scandinavian.html" target="_blank" class="link-btn">🔗 原文</a>
+        <a href="https://news.ycombinator.com/item?id=51072633" target="_blank" class="link-btn">💬 HN 讨论</a>
+        <a href="https://eprint.iacr.org/2026/3595" target="_blank" class="link-btn">🔗 原文</a>
       </div>
     </article>
     
@@ -602,18 +602,18 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge hn-badge">HN</span>
-          <span class="paper-id">▲ 111 &nbsp;💬 75</span>
+          <span class="paper-id">▲ 129 &nbsp;💬 35</span>
         </div>
         <span class="score-badge">推荐度 0/100</span>
       </div>
       <h3 class="paper-title">
-        <a href="https://news.ycombinator.com/item?id=51066178" target="_blank">C/C++: Faster Than Light Compiler</a>
+        <a href="https://news.ycombinator.com/item?id=51045308" target="_blank">Everything I know about arithmetic tensor geometry</a>
       </h3>
-      <p class="paper-authors">by magoghm</p>
+      <p class="paper-authors">by u1hcw9nx</p>
       
       <div class="paper-links">
-        <a href="https://news.ycombinator.com/item?id=51066178" target="_blank" class="link-btn">💬 HN 讨论</a>
-        <a href="https://rysana.com/ftlc" target="_blank" class="link-btn">🔗 原文</a>
+        <a href="https://news.ycombinator.com/item?id=51045308" target="_blank" class="link-btn">💬 HN 讨论</a>
+        <a href="http://blog.sigfpe.com/2026/12/everything-i-know-about-arithmetic.html" target="_blank" class="link-btn">🔗 原文</a>
       </div>
     </article>
     
@@ -621,18 +621,18 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge hn-badge">HN</span>
-          <span class="paper-id">▲ 160 &nbsp;💬 40</span>
+          <span class="paper-id">▲ 14 &nbsp;💬 1</span>
         </div>
         <span class="score-badge">推荐度 0/100</span>
       </div>
       <h3 class="paper-title">
-        <a href="https://news.ycombinator.com/item?id=51057952" target="_blank">Pebble mosaic found at the school where Aristotle taught Alexander the Great</a>
+        <a href="https://news.ycombinator.com/item?id=51079804" target="_blank">AI in 2050: Three obsessions and a utopia</a>
       </h3>
-      <p class="paper-authors">by geox</p>
+      <p class="paper-authors">by andsoitis</p>
       
       <div class="paper-links">
-        <a href="https://news.ycombinator.com/item?id=51057952" target="_blank" class="link-btn">💬 HN 讨论</a>
-        <a href="https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/" target="_blank" class="link-btn">🔗 原文</a>
+        <a href="https://news.ycombinator.com/item?id=51079804" target="_blank" class="link-btn">💬 HN 讨论</a>
+        <a href="https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/" target="_blank" class="link-btn">🔗 原文</a>
       </div>
     </article>
     
@@ -640,13 +640,13 @@
     <article class="paper-card gh-card" style="border-left: 3px solid var(--gh-color);">
       <div class="paper-header">
         <div class="left-header">
-          <span class="category-badge gh-badge">Go</span>
-          <span class="paper-id">⭐ 61,902 &nbsp;+433 today</span>
+          <span class="category-badge gh-badge">Python</span>
+          <span class="paper-id">⭐ 116,344 &nbsp;+204 today</span>
         </div>
         <span class="score-badge">推荐度 85/100</span>
       </div>
       <h3 class="paper-title">
-        <a href="https://github.com/alibaba/open-code-review" target="_blank">alibaba/open-code-review</a>
+        <a href="https://github.com/openai/whisper" target="_blank">openai/whisper</a>
       </h3>
       <p class="paper-authors">Star
 
@@ -659,15 +659,15 @@
 
 
       
-        alibaba /
+        openai /
 
-      open-code-review  
+      whisper  
 
     
-      Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI &amp; Anthropic compatible.</p>
+      Robust Speech Recognition via Large-Scale Weak Supervision</p>
       
       <div class="paper-links">
-        <a href="https://github.com/alibaba/open-code-review" target="_blank" class="link-btn">⭐ GitHub</a>
+        <a href="https://github.com/openai/whisper" target="_blank" class="link-btn">⭐ GitHub</a>
       </div>
     </article>
     
@@ -675,7 +675,7 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge gh-badge">TypeScript</span>
-          <span class="paper-id">⭐ 9,309 &nbsp;+157 today</span>
+          <span class="paper-id">⭐ 9,553 &nbsp;+200 today</span>
         </div>
         <span class="score-badge">推荐度 85/100</span>
       </div>
@@ -709,7 +709,41 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge gh-badge">Python</span>
-          <span class="paper-id">⭐ 86,342 &nbsp;+71 today</span>
+          <span class="paper-id">⭐ 126,884 &nbsp;+1913 today</span>
+        </div>
+        <span class="score-badge">推荐度 75/100</span>
+      </div>
+      <h3 class="paper-title">
+        <a href="https://github.com/Panniantong/Agent-Reach" target="_blank">Panniantong/Agent-Reach</a>
+      </h3>
+      <p class="paper-authors">Star
+
+
+  
+
+  
+    
+    
+
+
+      
+        Panniantong /
+
+      Agent-Reach  
+
+    
+      Give your AI agent eyes to see the entire internet. Read &amp; search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.</p>
+      
+      <div class="paper-links">
+        <a href="https://github.com/Panniantong/Agent-Reach" target="_blank" class="link-btn">⭐ GitHub</a>
+      </div>
+    </article>
+    
+    <article class="paper-card gh-card" style="border-left: 3px solid var(--gh-color);">
+      <div class="paper-header">
+        <div class="left-header">
+          <span class="category-badge gh-badge">Python</span>
+          <span class="paper-id">⭐ 87,278 &nbsp;+963 today</span>
         </div>
         <span class="score-badge">推荐度 75/100</span>
       </div>
@@ -743,7 +777,7 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge gh-badge">Python</span>
-          <span class="paper-id">⭐ 19,636 &nbsp;+1276 today</span>
+          <span class="paper-id">⭐ 21,175 &nbsp;+1579 today</span>
         </div>
         <span class="score-badge">推荐度 0/100</span>
       </div>
@@ -777,7 +811,7 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge gh-badge">Python</span>
-          <span class="paper-id">⭐ 8,059 &nbsp;+512 today</span>
+          <span class="paper-id">⭐ 9,137 &nbsp;+770 today</span>
         </div>
         <span class="score-badge">推荐度 0/100</span>
       </div>
@@ -811,12 +845,12 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge gh-badge">Python</span>
-          <span class="paper-id">⭐ 173,025 &nbsp;+1299 today</span>
+          <span class="paper-id">⭐ 8,121 &nbsp;+675 today</span>
         </div>
         <span class="score-badge">推荐度 0/100</span>
       </div>
       <h3 class="paper-title">
-        <a href="https://github.com/nextlevelbuilder/ui-ux-pro-max-skill" target="_blank">nextlevelbuilder/ui-ux-pro-max-skill</a>
+        <a href="https://github.com/sergebulaev/linkedin-skills" target="_blank">sergebulaev/linkedin-skills</a>
       </h3>
       <p class="paper-authors">Star
 
@@ -829,15 +863,15 @@
 
 
       
-        nextlevelbuilder /
+        sergebulaev /
 
-      ui-ux-pro-max-skill  
+      linkedin-skills  
 
     
-      An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.</p>
+      Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.</p>
       
       <div class="paper-links">
-        <a href="https://github.com/nextlevelbuilder/ui-ux-pro-max-skill" target="_blank" class="link-btn">⭐ GitHub</a>
+        <a href="https://github.com/sergebulaev/linkedin-skills" target="_blank" class="link-btn">⭐ GitHub</a>
       </div>
     </article>
     
@@ -845,7 +879,7 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge gh-badge">C++</span>
-          <span class="paper-id">⭐ 15,330 &nbsp;+207 today</span>
+          <span class="paper-id">⭐ 16,005 &nbsp;+649 today</span>
         </div>
         <span class="score-badge">推荐度 0/100</span>
       </div>
@@ -872,40 +906,6 @@
       
       <div class="paper-links">
         <a href="https://github.com/google/or-tools" target="_blank" class="link-btn">⭐ GitHub</a>
-      </div>
-    </article>
-    
-    <article class="paper-card gh-card" style="border-left: 3px solid var(--gh-color);">
-      <div class="paper-header">
-        <div class="left-header">
-          <span class="category-badge gh-badge">Python</span>
-          <span class="paper-id">⭐ 12,931 &nbsp;+1380 today</span>
-        </div>
-        <span class="score-badge">推荐度 0/100</span>
-      </div>
-      <h3 class="paper-title">
-        <a href="https://github.com/kalil0321/reverse-api-engineer" target="_blank">kalil0321/reverse-api-engineer</a>
-      </h3>
-      <p class="paper-authors">Star
-
-
-  
-
-  
-    
-    
-
-
-      
-        kalil0321 /
-
-      reverse-api-engineer  
-
-    
-      Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.</p>
-      
-      <div class="paper-links">
-        <a href="https://github.com/kalil0321/reverse-api-engineer" target="_blank" class="link-btn">⭐ GitHub</a>
       </div>
     </article>
     
