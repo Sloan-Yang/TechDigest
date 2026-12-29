@@ -313,7 +313,7 @@
     </header>
 
     <div class="page-hero">
-        <div class="page-date">📅 2026-12-28</div>
+        <div class="page-date">📅 2026-12-29</div>
         <h2>每日精选 · arXiv · Hacker News · GitHub Trending</h2>
         <p class="page-stats">
             计算机视觉: 5
@@ -328,15 +328,15 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge">计算机视觉</span>
-          <span class="paper-id">2612.41416</span>
+          <span class="paper-id">2612.43013</span>
         </div>
         
       </div>
       <h3 class="paper-title">
-        <a href="https://arxiv.org/abs/2612.41416" target="_blank">VideoGEAR: Do Video Generation and Editing Models Obey the Algebra of Their Instructions?</a>
+        <a href="https://arxiv.org/abs/2612.43013" target="_blank">Spatio-Temporal Transformers For Long Term NDVI Prediction</a>
       </h3>
       
-      <p class="paper-authors">Tafheem Ul Islam Malik, Iram Naseer, Tajamul Ashraf, Janibul Bashir</p>
+      <p class="paper-authors">Ido Faran, Nathan S. Netanyahu, Elena Roitberg, Maxim Shoshany, Fadi Kizel</p>
       
       <div class="paper-summary">
         
@@ -346,12 +346,12 @@
       
       <details class="paper-abstract">
         <summary>查看原文摘要</summary>
-        <p>Video generation and editing models now take text, reference images, and source videos as input, yet benchmarks still judge each output in isolation. Many instructions instead define a relation: a no-op should change nothing, a repeated edit should add nothing, an undo should restore the start, and edits to different objects should commute. We introduce VideoGEAR, which tests six algebraic laws (Identity, Idempotence, Inverse, Commutativity, Non-commutativity, and Last-write-wins) across six task families, from text-to-video generation to temporal action editing. Its 1,080 human-curated items fill every task-law cell equally, and 360 pair two calls that differ only in operation order. A two-stage judge answers neutral per-video questions, and code applies the law; we validate it on controls with known verdicts and against blinded human ratings, where it outperforms a direct-question baseline (Cohen's $κ=0.65$ vs. 0.29). Across 10 open models and 27 model-task pairs, no model follows these instructions reliably: human raters pass 10.8% of a weighted sample, and no law beyond Identity exceeds 6.4%. Visual quality is high (0.713) while operation accuracy is low (0.252), and about 94% of rated two-step paths fail first at the start or first step, before the law is tested. Editors often show the target state from the first frame without making the change. By the judge, the closed Gemini Omni 1.2 Flash does better but still fails most items, passing 44% of a 72-item subset (95% CI: 33-56%). Code and data are released at https://gaash-lab.github.io/VideoGEAR</p>
+        <p>Satellite Image Time Series (SITS) analysis is essential for understanding environmental dynamics and forecasting future trends. This study introduces a novel spatio-temporal transformer-based model for long-term Normalized Difference Vegetation Index (NDVI) prediction, leveraging Landsat data to address the challenges of modeling complex spatial and temporal dependencies in remote sensing. The proposed framework integrates spatial, temporal, and location-specific embeddings with a transformer architecture, enabling accurate predictions across diverse temporal horizons and spatial scales. By combining a scalable embedding framework with self-supervised learning using both spatial and temporal masking, the model effectively learns robust representations without the need for extensive labeled datasets. A comprehensive evaluation on Mediterranean landscapes demonstrates the model's ability to capture intricate spatio-temporal dependencies and predict NDVI trends effectively. This work bridges a critical gap in remote sensing by offering a unified approach for capturing intricate spatio-temporal and long-term dependencies, providing valuable insights into environmental change, and improving the analysis of dynamic ecosystems.</p>
       </details>
       
       <div class="paper-links">
-        <a href="https://arxiv.org/abs/2612.41416" target="_blank" class="link-btn">📄 arXiv</a>
-        <a href="https://arxiv.org/pdf/2612.41416.pdf" target="_blank" class="link-btn">📥 PDF</a>
+        <a href="https://arxiv.org/abs/2612.43013" target="_blank" class="link-btn">📄 arXiv</a>
+        <a href="https://arxiv.org/pdf/2612.43013.pdf" target="_blank" class="link-btn">📥 PDF</a>
       </div>
     </article>
     
@@ -360,15 +360,15 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge">计算机视觉</span>
-          <span class="paper-id">2612.41410</span>
+          <span class="paper-id">2612.43007</span>
         </div>
         
       </div>
       <h3 class="paper-title">
-        <a href="https://arxiv.org/abs/2612.41410" target="_blank">GeoPlan: Geometric Foundation Model as a Planner</a>
+        <a href="https://arxiv.org/abs/2612.43007" target="_blank">TLK-Edit: Efficient Ultra-Resolution Video Editing Beyond Training Resolution</a>
       </h3>
       
-      <p class="paper-authors">Zanming Huang, Zixun Huang, Cho-Ying Wu, Jinsu Yoo, Hengyuan Zhang 等 (9 位作者)</p>
+      <p class="paper-authors">Ziyang Mai, Yijun Li, Yifan Gong, Soo Ye Kim, Chongjian Ge 等 (10 位作者)</p>
       
       <div class="paper-summary">
         
@@ -378,12 +378,12 @@
       
       <details class="paper-abstract">
         <summary>查看原文摘要</summary>
-        <p>We propose GeoPlan, a simple approach that directly adapts the geometric foundation model (GFM) VGGT-$Ω$ into an effective end-to-end planner. By reusing the GFM's cross-frame processing and camera-pose prediction capabilities, GeoPlan generates future trajectories without an additional planning head. Specifically, we introduce learnable prompts as placeholders for future image frames, enabling the GFM to predict the corresponding camera poses, which form a planned trajectory after scale recovery and coordinate transformation. Architectural compatibility with the original GFM further enables privileged self-distillation from its reconstructions of future frames, improving planning and enabling pre-training on unposed in-the-wild driving videos. Experiments on both open-loop and closed-loop benchmarks demonstrate competitive planning performance, strong label efficiency, and favorable scaling with video pre-training data across trajectory-label budgets.</p>
+        <p>Instruction-based video editing remains difficult to scale beyond training resolutions. High-resolution paired editing data are scarce, while directly applying existing editors to 4K videos incurs substantial computation and can degrade editing quality. We introduce TLK-Edit, a video editor that transfers editing capabilities learned at conventional resolutions to native 4K videos. Our design combines resolution-consistent local interactions with low-resolution editing guidance to support transfer beyond the training resolution. Built on a predominantly linear-attention diffusion transformer, TLK-Edit introduces a Transferable Locality Kernel (TLK). TLK constrains interactions within the target and with its aligned source to fixed spatiotemporal neighborhoods, keeping the per-token interaction range and attention cost constant across resolutions. To coordinate changes across the video, a shared-weight, two-pass procedure first generates a low-resolution edited preview and then uses it as global guidance for full-resolution editing. Trained only on 540p and 1080p editing pairs, TLK-Edit outperforms existing editors in editing quality on our native 4K benchmark, TLK-4K Bench. On a single NVIDIA B200 GPU, TLK-Edit edits a 49-frame 4K video in 111.87 seconds, achieving a 37.9x speedup over the full-attention Wan 2.2-5B baseline. Project page: https://ziyang1106.github.io/TLK-Edit/.</p>
       </details>
       
       <div class="paper-links">
-        <a href="https://arxiv.org/abs/2612.41410" target="_blank" class="link-btn">📄 arXiv</a>
-        <a href="https://arxiv.org/pdf/2612.41410.pdf" target="_blank" class="link-btn">📥 PDF</a>
+        <a href="https://arxiv.org/abs/2612.43007" target="_blank" class="link-btn">📄 arXiv</a>
+        <a href="https://arxiv.org/pdf/2612.43007.pdf" target="_blank" class="link-btn">📥 PDF</a>
       </div>
     </article>
     
@@ -392,15 +392,15 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge">计算机视觉</span>
-          <span class="paper-id">2612.41409</span>
+          <span class="paper-id">2612.42992</span>
         </div>
         
       </div>
       <h3 class="paper-title">
-        <a href="https://arxiv.org/abs/2612.41409" target="_blank">DaCapo: Unified Real-Time Character Replacement for Minute-Scale Videos</a>
+        <a href="https://arxiv.org/abs/2612.42992" target="_blank">ViT-TDA: Topology-Aware Token Fusion in Vision Transformers for Retinal Disease Classification</a>
       </h3>
       
-      <p class="paper-authors">Shengrong Gu, Peiyan Guan, Yequan Bie, Duo Li, Quande Liu 等 (7 位作者)</p>
+      <p class="paper-authors">Faisal Ahmed</p>
       
       <div class="paper-summary">
         
@@ -410,12 +410,12 @@
       
       <details class="paper-abstract">
         <summary>查看原文摘要</summary>
-        <p>Video character replacement swaps people in a source video for reference identities while preserving motion, lighting, bystanders, and lip sync. Existing methods typically operate on short clips of 5-10 s and struggle to scale due to costly bidirectional attention, scarce paired long-video training data, and exposure bias in autoregressive generation. To address these challenges, we present DaCapo, an end-to-end, mask-free, and pose-free framework built around sparse anchoring and streaming synthesis, achieving minute-scale replacement from short-clip training. Within a single DiT adapted by one unified IC-LoRA, reference-guided anchoring establishes target identity anchors on keyframes, while source-guided temporal synthesis propagates the edit across successive video chunks conditioned on the anchor, the unmasked source stream, and its own history. Task-specific 3D RoPE layouts support this decoupled design, allowing target identity editing and background preservation to be coordinated without masks or pose skeletons. To bridge short-clip training and long-horizon inference, we combine reverse-paired real supervision, history corruption, and periodic anchor refresh to improve supervision quality and alleviate exposure bias. Finally, we pair four-step DMD with stage-aligned history conditioning and wavefront scheduling to emit one chunk per concurrent forward round after pipeline fill, reaching real-time 768p generation.</p>
+        <p>Retinal diseases such as diabetic retinopathy (DR) and age-related macular degeneration (AMD) are major causes of visual impairment, highlighting the need for accurate and reliable automated diagnostic systems. Although Vision Transformers (ViTs) capture global image representations, they may not fully exploit complementary structural information encoded by topological descriptors. To address this limitation, we propose ViT-TDA, a topology-aware Vision Transformer framework that integrates Topological Data Analysis (TDA) features through token-level fusion. The standardized TDA feature vector is divided into eight segments, each projected into a 768-dimensional token representation and augmented with positional embeddings. These topological tokens are jointly processed with all 197 ViT tokens, including the class and patch tokens, through a transformer encoder to enable interactions between visual and topological representations. The final prediction combines the fused class token, the original ViT class token, and the average TDA token representation. Gradient clipping and differential learning rates are also employed to stabilize training. We evaluate ViT-TDA on the APTOS 2019 dataset for binary and five-class diabetic retinopathy classification and the IChallenge-AMD dataset for binary AMD classification. The framework achieves accuracies of 99.18\%, 88.28\%, and 94.25\%, with corresponding AUC scores of 99.52\%, 94.61\%, and 95.78\%, respectively. Ablation studies demonstrate consistent improvements over the standalone ViT baseline, while comparative evaluations show competitive performance against existing approaches. These results highlight the effectiveness of token-level topological fusion in enhancing transformer-based retinal image classification through complementary visual and structural representations.</p>
       </details>
       
       <div class="paper-links">
-        <a href="https://arxiv.org/abs/2612.41409" target="_blank" class="link-btn">📄 arXiv</a>
-        <a href="https://arxiv.org/pdf/2612.41409.pdf" target="_blank" class="link-btn">📥 PDF</a>
+        <a href="https://arxiv.org/abs/2612.42992" target="_blank" class="link-btn">📄 arXiv</a>
+        <a href="https://arxiv.org/pdf/2612.42992.pdf" target="_blank" class="link-btn">📥 PDF</a>
       </div>
     </article>
     
@@ -424,15 +424,15 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge">计算机视觉</span>
-          <span class="paper-id">2612.41405</span>
+          <span class="paper-id">2612.42974</span>
         </div>
         
       </div>
       <h3 class="paper-title">
-        <a href="https://arxiv.org/abs/2612.41405" target="_blank">Discriminative Flow Matching: A Teacher-Guided Feature Regularize</a>
+        <a href="https://arxiv.org/abs/2612.42974" target="_blank">MedF$^2$Route: Evidence-Routed Graph Verification for Hallucination Detection in Clinical LVLMs</a>
       </h3>
       
-      <p class="paper-authors">Om Govind Jha, Manoj Bamniya, Ayon Borthakur</p>
+      <p class="paper-authors">Xiao Song, Ruiying Chen, Haonan Qin, Jianyuan Huang, Yuqi Fang 等 (6 位作者)</p>
       
       <div class="paper-summary">
         
@@ -442,12 +442,12 @@
       
       <details class="paper-abstract">
         <summary>查看原文摘要</summary>
-        <p>We investigate whether a teacher-guided latent vector field can serve as a feature-space regularizer for discriminative visual representation learning. We introduce Discriminative Flow Matching (DFM), pairing a strongly augmented student representation with a weakly augmented exponential-moving-average (EMA) teacher representation. A conditional vector field is trained along linear interpolations between the two representations, while a sample-dependent scalar gate scales the predicted residual and an endpoint constraint couples the refined representation to the teacher target. The EMA teacher is used only during training, and on standard CIFAR-100 classification the auxiliary modules can be discarded at inference with minimal accuracy change (our compression, retrieval, and CIFAR-100 pruning evaluations retain the one-step refined feature). Across evaluations on CIFAR-100, CUB-200, FGVC-Aircraft, and Stanford Cars and in ViT-Base scaling, DFM improves over the baseline on most benchmarks, lowers expected calibration error (ECE) on pretrained fine-grained benchmarks, and degrades more gently than Mixup-CutMix, label smoothing, and the baseline under zero-shot structured MLP-channel pruning on CUB-200, FGVC-Aircraft, and CIFAR-100. Furthermore, after recovery fine-tuning under quantization and structured pruning without re-indexing existing database embeddings, DFM achieves $55.67\pm0.70\%$ mean un-reindexed top-1 retrieval accuracy ($67.00\pm0.79\%$ with 4-bit weights and 8-bit activations) across a 50/50 mixed database, preserving higher mean-centered cosine alignment (0.82) and lower cross-model bias ($34.54\pm0.80\%$) than standard regularizers. Finally, training DFM and Mixup-CutMix separately and averaging their predicted probabilities avoids the interference seen under joint training, outperforming both standalone models and joint training on all three tested benchmarks.</p>
+        <p>Hallucination detection in clinical large vision-language models requires cross-verifying heterogeneous evidence, including patient text and images for faithfulness, and medical knowledge for factuality. However, existing pipelines either verify these dimensions in isolation or conflate them into a uniform process, potentially causing evidence misalignment that limits detection precision. Consequently, we posit that the essence of black-box hallucination detection is an evidence routing problem and propose \textbf{MedF$^2$Route}, an Evidence-Routed Graph Verification Framework for both Faithfulness and Factuality hallucination detection. Specifically, it first transforms free-text clinical queries and model responses into structured graphs, partitioning the response graph into independent subgraphs to separate patient-specific grounding from knowledge-based diagnostic inference. An evidence-aware routing and verification mechanism then dynamically dispatches response triplets in these subgraphs to their dedicated heterogeneous evidence sources for targeted verification. Experiments on our MedF$^2$Bench diagnostic benchmark show that our framework outperforms state-of-the-art baselines, notably improving detection precision. Overall, MedF$^2$Route enables professional and precise detection of clinical hallucinations, underpinning the trustworthiness of clinical LVLMs. The code and data are available at https://github.com/Agentic-CliniAI/MedF2Route.</p>
       </details>
       
       <div class="paper-links">
-        <a href="https://arxiv.org/abs/2612.41405" target="_blank" class="link-btn">📄 arXiv</a>
-        <a href="https://arxiv.org/pdf/2612.41405.pdf" target="_blank" class="link-btn">📥 PDF</a>
+        <a href="https://arxiv.org/abs/2612.42974" target="_blank" class="link-btn">📄 arXiv</a>
+        <a href="https://arxiv.org/pdf/2612.42974.pdf" target="_blank" class="link-btn">📥 PDF</a>
       </div>
     </article>
     
@@ -456,15 +456,15 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge">计算机视觉</span>
-          <span class="paper-id">2612.41394</span>
+          <span class="paper-id">2612.42952</span>
         </div>
         
       </div>
       <h3 class="paper-title">
-        <a href="https://arxiv.org/abs/2612.41394" target="_blank">Every Sign Counts: Human-in-the-Loop Mining for Sign Spotting in News Videos</a>
+        <a href="https://arxiv.org/abs/2612.42952" target="_blank">OrthoSpin-GS: Non-Coaxial Event-RGB 3D Reconstruction and Conditional Color Recovery under Fast Rotation</a>
       </h3>
       
-      <p class="paper-authors">Sumit Chaturvedi, Suvrat Chaturvedi, Julie Dorsey</p>
+      <p class="paper-authors">Shizheng Zhou, Zixun Gao, Qingyin Wang, Yitong Chen, Yanke Jiang 等 (6 位作者)</p>
       
       <div class="paper-summary">
         
@@ -474,12 +474,12 @@
       
       <details class="paper-abstract">
         <summary>查看原文摘要</summary>
-        <p>Progress in sign language translation has been driven by large corpora of subtitled continuous signing, most prominently for British Sign Language (BSL), where sign-spotting has further turned subtitles into sign-level annotations. Such co-articulated annotations, needed to train large-vocabulary sign recognition and shown to improve translation, do not exist for Indian Sign Language (ISL). We build the first, mining a subtitled news channel over several rounds. In each round, a backbone, initially pretrained on BSL, proposes candidate exemplars of every sign in a sign bank from subtitle cues, by similarity to its dictionary clip. An annotator verifies them, accepted ones join the sign's reference set, and the backbone is finetuned on them for the next round. This works as (i) the BSL backbone bootstraps the loop without any ISL training, and (ii) in-domain exemplars improve proposals. We collect ISL-5K, 33.5K verified exemplars over 5.5K signs, and release two benchmarks. ISL-Spot provides the first dense sign-level annotations of ISL, for sign-spotting, isolated recognition of co-articulated signs, continuous recognition, and gloss-to-English translation. ISL-Live is a set of isolated signs recorded in the wild. On ISL-Spot, adding the collected exemplars as references improves sign-spotting by +9.4 pp. We provide baselines and release data to stimulate future research. Project page: https://vrroom.github.io/everysigncounts/</p>
+        <p>Under fast rotation without a shaft encoder, finite RGB exposures blur motion and create transfer zeros that erase periodic textures. Prior methods rely on frame-only deblurring, coaxial beam splitters, or 2D alignment and generative priors to fuse monochrome events. Yet frame-only methods cannot invert nulled frequencies, and coaxial optics lose light and demand tight alignment. Separating cameras introduces depth parallax that breaks 2D warps on non-convex surfaces, and monochrome events leave color order ambiguous at exposure zeros. We present OrthoSpin-GS, an encoder-free non-coaxial framework that separates cross-orbit 3D reconstruction from conditional color recovery. It recovers rotation from swept silhouettes and event timing, then fits a shared 3D Gaussian field on native rays with analytic streaks and scale-free event-ray supervision. We further characterize the joint null space, infer missing colors from low-frequency color lines, and apply luminance-preserving chroma updates after screening and two-view phase checks. On 6 unseen simulated objects, our joint backbone attains 31.08 dB PSNR (5.12 dB over RGB-only, 56.7% lower LPIPS) and outperforms EDI+3DGS, BAD-Gaussians, EvDeblurNeRF, and E-D3DGS. On a controlled cylinder with independently flipped material slope and event phase, conditional recovery restores erased stripe color order with +9.74/+10.17 dB upper-band gains.</p>
       </details>
       
       <div class="paper-links">
-        <a href="https://arxiv.org/abs/2612.41394" target="_blank" class="link-btn">📄 arXiv</a>
-        <a href="https://arxiv.org/pdf/2612.41394.pdf" target="_blank" class="link-btn">📥 PDF</a>
+        <a href="https://arxiv.org/abs/2612.42952" target="_blank" class="link-btn">📄 arXiv</a>
+        <a href="https://arxiv.org/pdf/2612.42952.pdf" target="_blank" class="link-btn">📥 PDF</a>
       </div>
     </article>
     
@@ -488,18 +488,18 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge hn-badge">HN</span>
-          <span class="paper-id">▲ 89 &nbsp;💬 35</span>
+          <span class="paper-id">▲ 710 &nbsp;💬 120</span>
         </div>
         <span class="score-badge">推荐度 0/100</span>
       </div>
       <h3 class="paper-title">
-        <a href="https://news.ycombinator.com/item?id=51080048" target="_blank">M4 Max on Linux: up to 2.8× the battery life</a>
+        <a href="https://news.ycombinator.com/item?id=51090336" target="_blank">Claymation with Three.js</a>
       </h3>
-      <p class="paper-authors">by cwaffles</p>
+      <p class="paper-authors">by _doctor_love</p>
       
       <div class="paper-links">
-        <a href="https://news.ycombinator.com/item?id=51080048" target="_blank" class="link-btn">💬 HN 讨论</a>
-        <a href="https://axxzywastaken.github.io/aurora-feed/" target="_blank" class="link-btn">🔗 原文</a>
+        <a href="https://news.ycombinator.com/item?id=51090336" target="_blank" class="link-btn">💬 HN 讨论</a>
+        <a href="https://github.com/fournarin/claymation" target="_blank" class="link-btn">🔗 原文</a>
       </div>
     </article>
     
@@ -507,18 +507,56 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge hn-badge">HN</span>
-          <span class="paper-id">▲ 45 &nbsp;💬 7</span>
+          <span class="paper-id">▲ 74 &nbsp;💬 24</span>
         </div>
         <span class="score-badge">推荐度 0/100</span>
       </div>
       <h3 class="paper-title">
-        <a href="https://news.ycombinator.com/item?id=51079983" target="_blank">Ansible Galaxy down over 24 hours, no ETA for recovery</a>
+        <a href="https://news.ycombinator.com/item?id=51097400" target="_blank">Humane</a>
+      </h3>
+      <p class="paper-authors">by jxmorris12</p>
+      
+      <div class="paper-links">
+        <a href="https://news.ycombinator.com/item?id=51097400" target="_blank" class="link-btn">💬 HN 讨论</a>
+        <a href="https://www.yanirnulman.com/humane" target="_blank" class="link-btn">🔗 原文</a>
+      </div>
+    </article>
+    
+    <article class="paper-card hn-card" style="border-left: 3px solid var(--hn-color);">
+      <div class="paper-header">
+        <div class="left-header">
+          <span class="category-badge hn-badge">HN</span>
+          <span class="paper-id">▲ 350 &nbsp;💬 113</span>
+        </div>
+        <span class="score-badge">推荐度 0/100</span>
+      </div>
+      <h3 class="paper-title">
+        <a href="https://news.ycombinator.com/item?id=51092981" target="_blank">What will enter the public domain in 2027?</a>
+      </h3>
+      <p class="paper-authors">by ChrisArchitect</p>
+      
+      <div class="paper-links">
+        <a href="https://news.ycombinator.com/item?id=51092981" target="_blank" class="link-btn">💬 HN 讨论</a>
+        <a href="https://publicdomainreview.org/features/entering-the-public-domain/2027/" target="_blank" class="link-btn">🔗 原文</a>
+      </div>
+    </article>
+    
+    <article class="paper-card hn-card" style="border-left: 3px solid var(--hn-color);">
+      <div class="paper-header">
+        <div class="left-header">
+          <span class="category-badge hn-badge">HN</span>
+          <span class="paper-id">▲ 491 &nbsp;💬 123</span>
+        </div>
+        <span class="score-badge">推荐度 0/100</span>
+      </div>
+      <h3 class="paper-title">
+        <a href="https://news.ycombinator.com/item?id=51090466" target="_blank">Major breach of Ansible's official registry</a>
       </h3>
       <p class="paper-authors">by geerlingguy</p>
       
       <div class="paper-links">
-        <a href="https://news.ycombinator.com/item?id=51079983" target="_blank" class="link-btn">💬 HN 讨论</a>
-        <a href="https://status.ansible.community" target="_blank" class="link-btn">🔗 原文</a>
+        <a href="https://news.ycombinator.com/item?id=51090466" target="_blank" class="link-btn">💬 HN 讨论</a>
+        <a href="https://lava.security/blog/ansible-galaxy-compromise" target="_blank" class="link-btn">🔗 原文</a>
       </div>
     </article>
     
@@ -526,18 +564,18 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge hn-badge">HN</span>
-          <span class="paper-id">▲ 1066 &nbsp;💬 488</span>
+          <span class="paper-id">▲ 149 &nbsp;💬 26</span>
         </div>
         <span class="score-badge">推荐度 0/100</span>
       </div>
       <h3 class="paper-title">
-        <a href="https://news.ycombinator.com/item?id=51074546" target="_blank">Pulling up the ladder, locking down the future</a>
+        <a href="https://news.ycombinator.com/item?id=51095312" target="_blank">The recovery of the Morris Worm's original source code, after 38 years</a>
       </h3>
-      <p class="paper-authors">by joshstrange</p>
+      <p class="paper-authors">by WaluigiBSOD</p>
       
       <div class="paper-links">
-        <a href="https://news.ycombinator.com/item?id=51074546" target="_blank" class="link-btn">💬 HN 讨论</a>
-        <a href="https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/" target="_blank" class="link-btn">🔗 原文</a>
+        <a href="https://news.ycombinator.com/item?id=51095312" target="_blank" class="link-btn">💬 HN 讨论</a>
+        <a href="https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm" target="_blank" class="link-btn">🔗 原文</a>
       </div>
     </article>
     
@@ -545,18 +583,18 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge hn-badge">HN</span>
-          <span class="paper-id">▲ 466 &nbsp;💬 87</span>
+          <span class="paper-id">▲ 368 &nbsp;💬 198</span>
         </div>
         <span class="score-badge">推荐度 0/100</span>
       </div>
       <h3 class="paper-title">
-        <a href="https://news.ycombinator.com/item?id=51075712" target="_blank">JSON Huang: an algorithm for parsing JSON on GPUs</a>
+        <a href="https://news.ycombinator.com/item?id=51093131" target="_blank">The Mind of a DeepSeek Engineer</a>
       </h3>
-      <p class="paper-authors">by matthewmatthew</p>
+      <p class="paper-authors">by airhangerf15</p>
       
       <div class="paper-links">
-        <a href="https://news.ycombinator.com/item?id=51075712" target="_blank" class="link-btn">💬 HN 讨论</a>
-        <a href="http://chunkofcoal.com/posts/gpu-json/" target="_blank" class="link-btn">🔗 原文</a>
+        <a href="https://news.ycombinator.com/item?id=51093131" target="_blank" class="link-btn">💬 HN 讨论</a>
+        <a href="https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer" target="_blank" class="link-btn">🔗 原文</a>
       </div>
     </article>
     
@@ -564,18 +602,18 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge hn-badge">HN</span>
-          <span class="paper-id">▲ 14 &nbsp;💬 1</span>
+          <span class="paper-id">▲ 1403 &nbsp;💬 312</span>
         </div>
         <span class="score-badge">推荐度 0/100</span>
       </div>
       <h3 class="paper-title">
-        <a href="https://news.ycombinator.com/item?id=51079811" target="_blank">Running neural nets in Super Mario Bros. via arbitrary code execution</a>
+        <a href="https://news.ycombinator.com/item?id=51093837" target="_blank">Time to DeClaude</a>
       </h3>
-      <p class="paper-authors">by maplet</p>
+      <p class="paper-authors">by hdjY28</p>
       
       <div class="paper-links">
-        <a href="https://news.ycombinator.com/item?id=51079811" target="_blank" class="link-btn">💬 HN 讨论</a>
-        <a href="https://echo.ls/smb1-ace/" target="_blank" class="link-btn">🔗 原文</a>
+        <a href="https://news.ycombinator.com/item?id=51093837" target="_blank" class="link-btn">💬 HN 讨论</a>
+        <a href="https://de-claude.net/" target="_blank" class="link-btn">🔗 原文</a>
       </div>
     </article>
     
@@ -583,56 +621,18 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge hn-badge">HN</span>
-          <span class="paper-id">▲ 552 &nbsp;💬 170</span>
+          <span class="paper-id">▲ 39 &nbsp;💬 21</span>
         </div>
         <span class="score-badge">推荐度 0/100</span>
       </div>
       <h3 class="paper-title">
-        <a href="https://news.ycombinator.com/item?id=51072633" target="_blank">New Collision Attacks on SHA-512</a>
+        <a href="https://news.ycombinator.com/item?id=51097527" target="_blank">OpenRouter for Uncensored Models</a>
       </h3>
-      <p class="paper-authors">by quantumauditlab</p>
+      <p class="paper-authors">by mmh0000</p>
       
       <div class="paper-links">
-        <a href="https://news.ycombinator.com/item?id=51072633" target="_blank" class="link-btn">💬 HN 讨论</a>
-        <a href="https://eprint.iacr.org/2026/3595" target="_blank" class="link-btn">🔗 原文</a>
-      </div>
-    </article>
-    
-    <article class="paper-card hn-card" style="border-left: 3px solid var(--hn-color);">
-      <div class="paper-header">
-        <div class="left-header">
-          <span class="category-badge hn-badge">HN</span>
-          <span class="paper-id">▲ 129 &nbsp;💬 35</span>
-        </div>
-        <span class="score-badge">推荐度 0/100</span>
-      </div>
-      <h3 class="paper-title">
-        <a href="https://news.ycombinator.com/item?id=51045308" target="_blank">Everything I know about arithmetic tensor geometry</a>
-      </h3>
-      <p class="paper-authors">by u1hcw9nx</p>
-      
-      <div class="paper-links">
-        <a href="https://news.ycombinator.com/item?id=51045308" target="_blank" class="link-btn">💬 HN 讨论</a>
-        <a href="http://blog.sigfpe.com/2026/12/everything-i-know-about-arithmetic.html" target="_blank" class="link-btn">🔗 原文</a>
-      </div>
-    </article>
-    
-    <article class="paper-card hn-card" style="border-left: 3px solid var(--hn-color);">
-      <div class="paper-header">
-        <div class="left-header">
-          <span class="category-badge hn-badge">HN</span>
-          <span class="paper-id">▲ 14 &nbsp;💬 1</span>
-        </div>
-        <span class="score-badge">推荐度 0/100</span>
-      </div>
-      <h3 class="paper-title">
-        <a href="https://news.ycombinator.com/item?id=51079804" target="_blank">AI in 2050: Three obsessions and a utopia</a>
-      </h3>
-      <p class="paper-authors">by andsoitis</p>
-      
-      <div class="paper-links">
-        <a href="https://news.ycombinator.com/item?id=51079804" target="_blank" class="link-btn">💬 HN 讨论</a>
-        <a href="https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/" target="_blank" class="link-btn">🔗 原文</a>
+        <a href="https://news.ycombinator.com/item?id=51097527" target="_blank" class="link-btn">💬 HN 讨论</a>
+        <a href="https://openuncensored.com" target="_blank" class="link-btn">🔗 原文</a>
       </div>
     </article>
     
@@ -641,75 +641,7 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge gh-badge">Python</span>
-          <span class="paper-id">⭐ 116,344 &nbsp;+204 today</span>
-        </div>
-        <span class="score-badge">推荐度 85/100</span>
-      </div>
-      <h3 class="paper-title">
-        <a href="https://github.com/openai/whisper" target="_blank">openai/whisper</a>
-      </h3>
-      <p class="paper-authors">Star
-
-
-  
-
-  
-    
-    
-
-
-      
-        openai /
-
-      whisper  
-
-    
-      Robust Speech Recognition via Large-Scale Weak Supervision</p>
-      
-      <div class="paper-links">
-        <a href="https://github.com/openai/whisper" target="_blank" class="link-btn">⭐ GitHub</a>
-      </div>
-    </article>
-    
-    <article class="paper-card gh-card" style="border-left: 3px solid var(--gh-color);">
-      <div class="paper-header">
-        <div class="left-header">
-          <span class="category-badge gh-badge">TypeScript</span>
-          <span class="paper-id">⭐ 9,553 &nbsp;+200 today</span>
-        </div>
-        <span class="score-badge">推荐度 85/100</span>
-      </div>
-      <h3 class="paper-title">
-        <a href="https://github.com/agegr/pi-web" target="_blank">agegr/pi-web</a>
-      </h3>
-      <p class="paper-authors">Star
-
-
-  
-
-  
-    
-    
-
-
-      
-        agegr /
-
-      pi-web  
-
-    
-      Web UI for the pi coding agent</p>
-      
-      <div class="paper-links">
-        <a href="https://github.com/agegr/pi-web" target="_blank" class="link-btn">⭐ GitHub</a>
-      </div>
-    </article>
-    
-    <article class="paper-card gh-card" style="border-left: 3px solid var(--gh-color);">
-      <div class="paper-header">
-        <div class="left-header">
-          <span class="category-badge gh-badge">Python</span>
-          <span class="paper-id">⭐ 126,884 &nbsp;+1913 today</span>
+          <span class="paper-id">⭐ 128,938 &nbsp;+2232 today</span>
         </div>
         <span class="score-badge">推荐度 75/100</span>
       </div>
@@ -743,7 +675,7 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge gh-badge">Python</span>
-          <span class="paper-id">⭐ 87,278 &nbsp;+963 today</span>
+          <span class="paper-id">⭐ 88,518 &nbsp;+1071 today</span>
         </div>
         <span class="score-badge">推荐度 75/100</span>
       </div>
@@ -777,41 +709,7 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge gh-badge">Python</span>
-          <span class="paper-id">⭐ 21,175 &nbsp;+1579 today</span>
-        </div>
-        <span class="score-badge">推荐度 0/100</span>
-      </div>
-      <h3 class="paper-title">
-        <a href="https://github.com/Thysrael/Horizon" target="_blank">Thysrael/Horizon</a>
-      </h3>
-      <p class="paper-authors">Star
-
-
-  
-
-  
-    
-    
-
-
-      
-        Thysrael /
-
-      Horizon  
-
-    
-      📡 Your own AI-powered news radar. Generates daily briefings in English &amp; Chinese. | 用 AI 构建你专属的新闻雷达</p>
-      
-      <div class="paper-links">
-        <a href="https://github.com/Thysrael/Horizon" target="_blank" class="link-btn">⭐ GitHub</a>
-      </div>
-    </article>
-    
-    <article class="paper-card gh-card" style="border-left: 3px solid var(--gh-color);">
-      <div class="paper-header">
-        <div class="left-header">
-          <span class="category-badge gh-badge">Python</span>
-          <span class="paper-id">⭐ 9,137 &nbsp;+770 today</span>
+          <span class="paper-id">⭐ 11,231 &nbsp;+1492 today</span>
         </div>
         <span class="score-badge">推荐度 0/100</span>
       </div>
@@ -845,12 +743,12 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge gh-badge">Python</span>
-          <span class="paper-id">⭐ 8,121 &nbsp;+675 today</span>
+          <span class="paper-id">⭐ 22,881 &nbsp;+1853 today</span>
         </div>
         <span class="score-badge">推荐度 0/100</span>
       </div>
       <h3 class="paper-title">
-        <a href="https://github.com/sergebulaev/linkedin-skills" target="_blank">sergebulaev/linkedin-skills</a>
+        <a href="https://github.com/Thysrael/Horizon" target="_blank">Thysrael/Horizon</a>
       </h3>
       <p class="paper-authors">Star
 
@@ -863,28 +761,28 @@
 
 
       
-        sergebulaev /
+        Thysrael /
 
-      linkedin-skills  
+      Horizon  
 
     
-      Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.</p>
+      📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达</p>
       
       <div class="paper-links">
-        <a href="https://github.com/sergebulaev/linkedin-skills" target="_blank" class="link-btn">⭐ GitHub</a>
+        <a href="https://github.com/Thysrael/Horizon" target="_blank" class="link-btn">⭐ GitHub</a>
       </div>
     </article>
     
     <article class="paper-card gh-card" style="border-left: 3px solid var(--gh-color);">
       <div class="paper-header">
         <div class="left-header">
-          <span class="category-badge gh-badge">C++</span>
-          <span class="paper-id">⭐ 16,005 &nbsp;+649 today</span>
+          <span class="category-badge gh-badge">Rust</span>
+          <span class="paper-id">⭐ 4,014 &nbsp;+841 today</span>
         </div>
         <span class="score-badge">推荐度 0/100</span>
       </div>
       <h3 class="paper-title">
-        <a href="https://github.com/google/or-tools" target="_blank">google/or-tools</a>
+        <a href="https://github.com/thisnick/agent-wechat" target="_blank">thisnick/agent-wechat</a>
       </h3>
       <p class="paper-authors">Star
 
@@ -897,15 +795,117 @@
 
 
       
-        google /
+        thisnick /
 
-      or-tools  
+      agent-wechat  
 
     
-      Google's Operations Research tools:</p>
+      Open source WeChat client alternative for desktop, CLI, API &amp; AI agents (OpenClaw) · 开源微信客户端</p>
       
       <div class="paper-links">
-        <a href="https://github.com/google/or-tools" target="_blank" class="link-btn">⭐ GitHub</a>
+        <a href="https://github.com/thisnick/agent-wechat" target="_blank" class="link-btn">⭐ GitHub</a>
+      </div>
+    </article>
+    
+    <article class="paper-card gh-card" style="border-left: 3px solid var(--gh-color);">
+      <div class="paper-header">
+        <div class="left-header">
+          <span class="category-badge gh-badge">Python</span>
+          <span class="paper-id">⭐ 28,572 &nbsp;+1546 today</span>
+        </div>
+        <span class="score-badge">推荐度 0/100</span>
+      </div>
+      <h3 class="paper-title">
+        <a href="https://github.com/BitterSecurity/Decepticon" target="_blank">BitterSecurity/Decepticon</a>
+      </h3>
+      <p class="paper-authors">Star
+
+
+  
+
+  
+    
+    
+
+
+      
+        BitterSecurity /
+
+      Decepticon  
+
+    
+      Autonomous Hacking Agent for Red Team</p>
+      
+      <div class="paper-links">
+        <a href="https://github.com/BitterSecurity/Decepticon" target="_blank" class="link-btn">⭐ GitHub</a>
+      </div>
+    </article>
+    
+    <article class="paper-card gh-card" style="border-left: 3px solid var(--gh-color);">
+      <div class="paper-header">
+        <div class="left-header">
+          <span class="category-badge gh-badge">Python</span>
+          <span class="paper-id">⭐ 8,782 &nbsp;+680 today</span>
+        </div>
+        <span class="score-badge">推荐度 0/100</span>
+      </div>
+      <h3 class="paper-title">
+        <a href="https://github.com/NVIDIA/warp" target="_blank">NVIDIA/warp</a>
+      </h3>
+      <p class="paper-authors">Star
+
+
+  
+
+  
+    
+    
+
+
+      
+        NVIDIA /
+
+      warp  
+
+    
+      A Python framework for GPU-accelerated simulation, robotics, and machine learning.</p>
+      
+      <div class="paper-links">
+        <a href="https://github.com/NVIDIA/warp" target="_blank" class="link-btn">⭐ GitHub</a>
+      </div>
+    </article>
+    
+    <article class="paper-card gh-card" style="border-left: 3px solid var(--gh-color);">
+      <div class="paper-header">
+        <div class="left-header">
+          <span class="category-badge gh-badge">TypeScript</span>
+          <span class="paper-id">⭐ 2,737 &nbsp;+920 today</span>
+        </div>
+        <span class="score-badge">推荐度 0/100</span>
+      </div>
+      <h3 class="paper-title">
+        <a href="https://github.com/lusor-ai/lusor" target="_blank">lusor-ai/lusor</a>
+      </h3>
+      <p class="paper-authors">Star
+
+
+  
+
+  
+    
+    
+
+
+      
+        lusor-ai /
+
+      lusor  
+
+    
+      Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.</p>
+      
+      <div class="paper-links">
+        <a href="https://github.com/lusor-ai/lusor" target="_blank" class="link-btn">⭐ GitHub</a>
       </div>
     </article>
     
