@@ -1,0 +1,141 @@
+[
+  {
+    "id": "2612.45908",
+    "title": "ReKey: Benchmarking and Learning Agentic Keyframe Reflection for Video Generation",
+    "abstract": "Recent video generation models have advanced substantially in visual fidelity and motion modeling, yet generated videos still suffer from semantic and temporal inconsistencies. This limitation has motivated Reflective Video Generation (RVG), a paradigm that introduces explicit reflection and correction into the generation process. We introduce ReKey-Bench to evaluate RVG. It comprises 400 video cases and 784 keyframe evaluation samples, covering keyframe verification, rectification, and downstream video improvement. Evaluation of existing vision-language models (VLMs) on ReKey-Bench reveals that they may overlook visual errors or produce rectifications that violate the keyframe plan. To address these limitations, we propose ReKey, an agent framework for evidence-grounded keyframe reflection. We train its reflection agent through on-policy self-distillation, providing a frozen teacher with question-answer-evidence (QAE) as privileged context. ReKey achieves gains of 13.3 points in keyframe verification F1 and 15.9 points in keyframe rectification score over Qwen3.5 on ReKey-Bench, while also improving downstream video generation and achieving consistent gains on T2V-CompBench and VBench-2.0.",
+    "authors": [
+      "Xinghua Lou",
+      "Junjie Wang",
+      "Yitong Hong",
+      "Gezhong Pan",
+      "Yifan Yang",
+      "Yunxin Li",
+      "Xin Tao",
+      "Baotian Hu",
+      "Zhuotao Tian"
+    ],
+    "published": "2026-12-29",
+    "updated": "2026-12-29",
+    "categories": [
+      "cs.CV",
+      "cs.AI",
+      "cs.LG"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.45908.pdf",
+    "abs_url": "https://arxiv.org/abs/2612.45908",
+    "primary_category": "cs.CV"
+  },
+  {
+    "id": "2612.45907",
+    "title": "MedRule: Rethinking rule-based medical image analysis in the era of large language models",
+    "abstract": "Classical medical image classifiers typically learn from a fixed set of measurements. We investigated whether large language models (LLMs) could design the measurements themselves and produce classical predictors competitive with modern neural networks. In MedRule, agents use whole images and class labels to revise both feature extraction code and statistical classifiers. The resulting programs run without an LLM or a neural feature extractor. We compared open-ended and hypothesis-driven searches, with separate sessions at limits of 5, 12 and 50 rounds of development feedback. We locked 190 prediction sets across seven source and three external cohorts before scoring. On two new internal holdouts, the 50-round open-ended programs achieved areas under the receiver operating characteristic curve (AUROCs) of 0.882 for melanoma on dermoscopy and 0.770 for SARS-CoV-2 PCR positivity on chest CT. The highest test AUROCs among networks trained from scratch were 0.874 and 0.763, respectively. The best average precision (AP) among these networks exceeded that of the corresponding program on both tasks. The five-round open-ended programs exceeded the development-selected fixed-feature classifiers on both AUROC and AP in all seven source cohorts. On external chest CT, the five-round open-ended and hypothesis-driven programs achieved AUROCs of 0.783 and 0.792, whereas transfer was weak for cardiac MRI. MedRule shows that LLMs can design competitive classical predictors while giving researchers explicit procedures for comparing color, spatial structure and motion.",
+    "authors": [
+      "Chulong Zhang",
+      "Chenghao Qiu",
+      "Feiyang Du",
+      "Zhenyu Yang"
+    ],
+    "published": "2026-12-29",
+    "updated": "2026-12-29",
+    "categories": [
+      "cs.CV",
+      "cs.AI"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.45907.pdf",
+    "abs_url": "https://arxiv.org/abs/2612.45907",
+    "primary_category": "cs.CV"
+  },
+  {
+    "id": "2612.45904",
+    "title": "Adversarial-Only Super-Resolution Can Be Faithful to the Input",
+    "abstract": "In unconditional generation, generative adversarial networks (GANs) are trained with the adversarial loss alone. In tasks with a ground-truth image such as super-resolution (SR), however, L1 has been relied on for faithfulness to the input and the perceptual loss for perceptual quality, with the adversarial loss as an auxiliary term that adds realism. Indeed, when we remove the L1 and perceptual losses from an ESRGAN-style recipe, leaving only the adversarial loss, the output values of the generator (G) blow up and training diverges. In our experiments, this divergence is not a limitation of the adversarial loss: it occurs when the discriminator (D) cannot see G's output magnitude and nothing else constrains it. Since normalization erases feature magnitude, a D with normalization in its body, like that of ESRGAN, is insensitive to G's output magnitude. With L1 or the perceptual loss, the output does not grow even with the same D, so this problem stays masked behind them. When we let D see G's output magnitude, or constrain the output on the G side, models for four 64x64 tasks (unconditional generation, SR, semantic image synthesis, and inpainting) are trained with the adversarial loss alone without diverging. In SR, we let D also see the low-resolution (LR) input and leave it to D to keep the output consistent with it. In 4x natural-image SR trained on 256x256 crops, a G trained in this way with the adversarial loss alone is as consistent with the input as one trained with L1 alone. Its perceptual quality metrics still fall short of those of the ESRGAN-style recipe, which uses the perceptual loss, but are far better than those of the L1-only recipe.",
+    "authors": [
+      "Dong-Wook Kim",
+      "Seung-Won Jung"
+    ],
+    "published": "2026-12-29",
+    "updated": "2026-12-29",
+    "categories": [
+      "cs.CV",
+      "eess.IV"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.45904.pdf",
+    "abs_url": "https://arxiv.org/abs/2612.45904",
+    "primary_category": "cs.CV"
+  },
+  {
+    "id": "2612.45903",
+    "title": "Realtime-Venus-Omni-1.5: Faster Responses, Enhanced Streaming Understanding, and Native Tool Use in Full-Duplex Interaction",
+    "abstract": "Full-duplex multimodal models allow users and assistants to speak and listen concurrently. Our previous model, Realtime-Venus-Omni, could sustain a conversation during task execution, yet its performance was limited by interaction latency and gaps in streaming audiovisual understanding. Interaction latency arose from one-second input chunks, natural-language delegation of every tool request to the backend, and delays between video frame arrival and sampling. Streaming audiovisual understanding remained challenging when recalling earlier sounds, timing alerts, or distinguishing acknowledgments from interruptions. Realtime-Venus-Omni-1.5 is a 9B model that retains the dual-loop architecture of Realtime-Venus-Omni. We shorten input chunks from 1 s to 500 ms and synchronize speech synthesis with turn-taking decisions. Native tool calling lets the frontend invoke available tools without an extra round of backend inference. At the system level, OmniBus optimizes transport to ensure timely delivery of audiovisual inputs, further reducing interaction latency. A unified data pipeline covers offline, streaming, and proactive QA, full-duplex dialogue, and asynchronous task delegation. Duplex State Transition Learning (Duplex-STL) teaches when to speak, continue, or yield. OmniStream Memory extends vision-driven memory by retaining audio and visual tokens independently. On Full-Duplex-Bench v1, Realtime-Venus-Omni-1.5 reduces mean turn-taking latency from 1.87 to 0.82 s relative to its predecessor. On Full-Duplex-Bench v3, it ranks first among evaluated open-source models with 69.0% Pass@1 for tool use with streaming speech. Realtime-Venus-Omni-1.5 outperforms Qwen3-Omni on seven of eight video understanding benchmarks and GPT-Realtime-2 on all five online video interaction benchmarks.",
+    "authors": [
+      "Enzhi Zhou",
+      "Jiayi Zhou",
+      "Ruixiang Zhao",
+      "Yuandong Yang",
+      "Jiangkai Wu",
+      "Jincenzi Wu",
+      "Hualei Wang",
+      "Renhe Sun",
+      "Wuxuan Shi",
+      "Zihang Liu",
+      "Junan Lin",
+      "Changhao Zhang",
+      "Yongshuo Zhang",
+      "Nanjun Yu",
+      "Yuqian Ying",
+      "Yongxiang Xie",
+      "Zitong Wang",
+      "Bowen Sun",
+      "Kexin Shi",
+      "Chenfan Qu",
+      "Tong Niu",
+      "Jingjing Liu",
+      "Jinzhen Lin",
+      "Dong Fan",
+      "Hengshuo Chu",
+      "Yuhui Chen",
+      "Jian Liu",
+      "Yuge Huang",
+      "Junliang Xing",
+      "Yuntao Wang",
+      "Weiqiang Wang",
+      "Yanmei Liu",
+      "Chun Yu",
+      "Yuanchun Shi"
+    ],
+    "published": "2026-12-29",
+    "updated": "2026-12-29",
+    "categories": [
+      "cs.CV"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.45903.pdf",
+    "abs_url": "https://arxiv.org/abs/2612.45903",
+    "primary_category": "cs.CV"
+  },
+  {
+    "id": "2612.45889",
+    "title": "RobotEQ 4.0: Towards Counterfactual Social Proactive Intelligence in Embodied Agents",
+    "abstract": "Social Proactive Intelligence (SPI) extends embodied assistance beyond task completion to socially appropriate action selection across diverse embodied contexts and agent roles. However, previous SPI studies predominantly evaluated models in isolated scenarios, and whether embodied agents can fully mine details in complex and dynamic environments remains insufficiently studied. This question is crucial to determine whether model judgments are grounded in decision-relevant aspects of the scene. To address this limitation, we introduce RobotEQ 4.0, a benchmark for evaluating whether multimodal models appropriately respond to decision-relevant counterfactual changes across diverse embodied scenarios by examining their ability to perceive and reason about subtle scene variations through diverse counterfactual element substitutions. To systematically characterize counterfactual factors, we design a taxonomy comprising 20 types of counterfactual intervention categories encompassing visual changes that may affect SPI judgments. We also develop a high-quality counterfactual image generation pipeline, where each counterfactual image undergoes rigorous reality validation. RobotEQ 4.0 comprises 4K+ images, 63K+ annotations, and 14K+ action labels, spanning 1.7K+ embodied scenarios. Finally, we evaluate the 4.0 dataset across multiple dimensions on 20 models. Experiments demonstrate that current embodied agents still struggle with SPI. Our code is included in the supplementary material and will be publicly released.",
+    "authors": [
+      "Xuehao Wang",
+      "Kuofei Fang",
+      "Xinyi Che",
+      "Shufan Zhang",
+      "Chengji Li",
+      "Junqing Wu",
+      "Ziang Song",
+      "Mengze Yang",
+      "ZhongShuHan Sun",
+      "Hanjun Ying",
+      "Zheng Lian"
+    ],
+    "published": "2026-12-29",
+    "updated": "2026-12-29",
+    "categories": [
+      "cs.CV"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.45889.pdf",
+    "abs_url": "https://arxiv.org/abs/2612.45889",
+    "primary_category": "cs.CV"
+  }
+]
