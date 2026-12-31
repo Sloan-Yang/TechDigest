@@ -1,0 +1,107 @@
+[
+  {
+    "id": "2612.47764",
+    "title": "Fine-grained Safety-Critical Event Generation via a Vision-as-Inverse Graphics pipeline with Verifiable Feedback",
+    "abstract": "Deployment of physical AI in settings like autonomous driving, warehouse automation and surgical robotics, face safety-critical scenarios that manifest in the long-tail and are rarely encountered, yet incredibly costly when they occur. Synthesizing such rare, out-of-distribution data is one way to mitigate failure modes that arise when models meet them. Towards that end, we present a novel rare-event synthesis technique that preserves fine-grained features via a novel 2D-to-3D video generation pipeline, reconstructing scene geometry and key features in a domain-agnostic manner. Further, building on recent advances in fine-grained segmentation and Vision-as-Inverse-Graphics (VIG) via coding agents with verifiable feedback as code and physics engine simulations, we construct realistic, controllable rare events that match or outperform state-of-the-art baselines including zero-shot/fine-tuned text-to video diffusion and vanilla VIG approaches at qualitative macro (e.g. FVD) and micro-level (e.g. DINOv3 patch-MMD) visual metrics whilst retaining realism in terms of physics constraint violations and outperforming downstream classifiers trained on these synthetic data.",
+    "authors": [
+      "Raahim Arbaz",
+      "Walid Khalid",
+      "Muhammad Ibrahim Khalid",
+      "Daneyal Rafique",
+      "Irtaza Khalid"
+    ],
+    "published": "2026-12-30",
+    "updated": "2026-12-30",
+    "categories": [
+      "cs.CV"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.47764.pdf",
+    "abs_url": "https://arxiv.org/abs/2612.47764",
+    "primary_category": "cs.CV"
+  },
+  {
+    "id": "2612.47762",
+    "title": "DofiAvatar: Towards Cost-Efficient and Deployable Real-Time Avatar Generation",
+    "abstract": "Recent advances in avatar generation have improved visual quality and motion control, but real-time deployment remains computationally expensive. To solve this problem, we present DofiAvatar, a multimodal framework that combines strong generation quality with low deployment cost. It supports audio-driven animation and text-guided motion across real humans, virtual characters, and animals, with a 4-step 14B model for offline generation and a 5B model for real-time streaming. Our training pipeline combines curated data, progressive fine-tuning, and preference optimization to improve visual fidelity and motion quality before distillation. For streaming generation, Diffusion Forcing adaptation followed by Rolling Forcing distillation enables few-step generation with self-generated history. In addition, hardware-specific training and inference optimizations on Huawei Ascend accelerators further reduce resource requirements. On a single Ascend 910B4, DofiAvatar-5B generates 832x480 video at 24 FPS with a real-time factor of 0.85 and an estimated cost of $0.005 per generated video minute. This cost is 6-34 times lower than those of the evaluated real-time configurations. Automatic and human evaluations on public and in-house datasets demonstrate strong visual quality, natural motion, and instruction following.",
+    "authors": [
+      "Xulu Zhang",
+      "Yuanhang Li",
+      "Taiheng Zhang",
+      "Shujie Luo",
+      "Huaxin Zhang",
+      "Yizhen Shao",
+      "Min Chen",
+      "Longtao Wang",
+      "Junze Yu",
+      "Han Zhang"
+    ],
+    "published": "2026-12-30",
+    "updated": "2026-12-30",
+    "categories": [
+      "cs.CV"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.47762.pdf",
+    "abs_url": "https://arxiv.org/abs/2612.47762",
+    "primary_category": "cs.CV"
+  },
+  {
+    "id": "2612.47753",
+    "title": "Predictive Energy-Based Attractors for Open-Ended Streaming Visual Memory",
+    "abstract": "Long-horizon perception from monocular RGB streams requires organizing observations online into persistent, content-addressable scene memories--without 3D sensors, camera pose, segmentation masks, or a preset scene count. Existing memory mechanisms face three structural bottlenecks: (i) competitive slot models fix the slot count under zero-sum softmax, diluting co-visible scenes and preventing quiescence on unseen places; (ii) flat key-value and Hopfield stores grow linearly as $O(T)$ without scene-level grouping or explaining away shared objects across scenes; and (iii) binding distinct co-occurring landmarks into a shared representation averages retrieved features into blurred \"feature soup.\" We introduce Predictive Energy-Based Attractors (PEBA), an $O(1)$-state streaming visual memory atop frozen backbone patches. Online, PEBA infers non-exclusive scene activations via gradient-free, closed-form relaxation of a Noisy-OR Predictive Energy and spawns new scene registers when unexplained visual surprise remains high. By decoupling learned contextual place keys and foreground weights from frozen appearance values, PEBA routes memory writes across multi-facet registers by visual similarity--preventing feature soup while waking dormant memories across long excursions--and trains its lightweight adapter self-supervised across video streams. Across indoor (ScanNet, HM3D, ScanNet++), egocentric (EPIC-KITCHENS), and urban driving (KITTI) streams, diverse frozen visual backbones, and plug-and-play memory routing for SAM 2.1 and StreamVGGT, PEBA consistently improves long-horizon revisit recall and downstream tracking and 3D consistency.",
+    "authors": [
+      "Qing Su",
+      "Jiaxin Yuan",
+      "Shihao Ji"
+    ],
+    "published": "2026-12-30",
+    "updated": "2026-12-30",
+    "categories": [
+      "cs.CV",
+      "cs.AI",
+      "cs.LG",
+      "cs.RO"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.47753.pdf",
+    "abs_url": "https://arxiv.org/abs/2612.47753",
+    "primary_category": "cs.CV"
+  },
+  {
+    "id": "2612.47751",
+    "title": "Stratified Pixel Supervision for Adapting Pretrained Semantic Segmentation Models",
+    "abstract": "A pretrained segmentation model can assign several different incorrect labels to pixels of the same class. When only a small sample of pixels contributes to the loss, stratifying by ground-truth class alone can leave rare errors unsampled. We propose Pretrained Decision-Guided Stratified Supervision (PreDSS), which allocates samples to pairs of ground-truth and initial predicted classes. The total weight of each stratum is proportional to its area. Within each stratum, we order local groups by their initial classification margins and rotate the sampled locations across visits. To compute the loss, we add the change in scores at each sampled pixel to the mean initial scores of nearby pixels in the same stratum. We adapt the Encoder-only Mask Transformer (EoMT) on 16 fully annotated CamVid frames per run, using 256 loss terms per image. After 192 updates, mean intersection over union (mIoU) reaches 78.52% on the validation video and 69.81% on a held-out video, exceeding class stratification by 0.27 and 0.34 percentage points, respectively. With sample locations and weights fixed, changing the scores used in the loss improves mIoU by about 0.12 percentage points on each video.",
+    "authors": [
+      "Yi Liu",
+      "Delin Qu",
+      "Taofei Jiang",
+      "Jing Jin",
+      "Jie Liu"
+    ],
+    "published": "2026-12-30",
+    "updated": "2026-12-30",
+    "categories": [
+      "cs.CV"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.47751.pdf",
+    "abs_url": "https://arxiv.org/abs/2612.47751",
+    "primary_category": "cs.CV"
+  },
+  {
+    "id": "2612.47746",
+    "title": "PATCH: Patch Attacks, Transfer, Controls, and Hardening",
+    "abstract": "Adversarial patches are a form of attack that changes a small portion of an image, which can cause a classifier to misclassify it. Prior work on printed patches motivates this study. We reproduce and extend patch attacks across architectures and defenses in digital experiments on CIFAR-10 and Imagenette. On CIFAR-10, untargeted patches reach 90% attack success when patches are 16x16 px, and targeted patches jump from about 9% at 5x5 to about 100% at 16x16. On Imagenette, targeted transfer collapses to about 0% despite 100% white-box success. Ensemble training favors VGG with inconsistent gains on held-out MobileNetV2. Against a fixed set of CIFAR-10 patches, random-patch augmentation cuts untargeted attack success from 30% to 5% versus plain retraining. 4-bit quantization performs almost identically to full precision, 2-bit reduces targeted success from 35% to 14% at an 8.9-point clean-accuracy cost, and 95% pruning with finetuning gives a similar trade-off. Rotation of the patch by 45 degrees reduces targeted success (69% to 6%). On six matched runs, EoT retraining raises ASR at this angle from 7.8% to 11.8%.",
+    "authors": [
+      "Nathanael Ren",
+      "Mathew Chu"
+    ],
+    "published": "2026-12-30",
+    "updated": "2026-12-30",
+    "categories": [
+      "cs.CV",
+      "cs.CR",
+      "cs.LG"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.47746.pdf",
+    "abs_url": "https://arxiv.org/abs/2612.47746",
+    "primary_category": "cs.CV"
+  }
+]

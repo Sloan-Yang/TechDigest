@@ -313,7 +313,7 @@
     </header>
 
     <div class="page-hero">
-        <div class="page-date">📅 2026-12-30</div>
+        <div class="page-date">📅 2026-12-31</div>
         <h2>每日精选 · arXiv · Hacker News · GitHub Trending</h2>
         <p class="page-stats">
             计算机视觉: 5
@@ -328,15 +328,15 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge">计算机视觉</span>
-          <span class="paper-id">2612.45908</span>
+          <span class="paper-id">2612.47764</span>
         </div>
         
       </div>
       <h3 class="paper-title">
-        <a href="https://arxiv.org/abs/2612.45908" target="_blank">ReKey: Benchmarking and Learning Agentic Keyframe Reflection for Video Generation</a>
+        <a href="https://arxiv.org/abs/2612.47764" target="_blank">Fine-grained Safety-Critical Event Generation via a Vision-as-Inverse Graphics pipeline with Verifiable Feedback</a>
       </h3>
       
-      <p class="paper-authors">Xinghua Lou, Junjie Wang, Yitong Hong, Gezhong Pan, Yifan Yang 等 (9 位作者)</p>
+      <p class="paper-authors">Raahim Arbaz, Walid Khalid, Muhammad Ibrahim Khalid, Daneyal Rafique, Irtaza Khalid</p>
       
       <div class="paper-summary">
         
@@ -346,12 +346,12 @@
       
       <details class="paper-abstract">
         <summary>查看原文摘要</summary>
-        <p>Recent video generation models have advanced substantially in visual fidelity and motion modeling, yet generated videos still suffer from semantic and temporal inconsistencies. This limitation has motivated Reflective Video Generation (RVG), a paradigm that introduces explicit reflection and correction into the generation process. We introduce ReKey-Bench to evaluate RVG. It comprises 400 video cases and 784 keyframe evaluation samples, covering keyframe verification, rectification, and downstream video improvement. Evaluation of existing vision-language models (VLMs) on ReKey-Bench reveals that they may overlook visual errors or produce rectifications that violate the keyframe plan. To address these limitations, we propose ReKey, an agent framework for evidence-grounded keyframe reflection. We train its reflection agent through on-policy self-distillation, providing a frozen teacher with question-answer-evidence (QAE) as privileged context. ReKey achieves gains of 13.3 points in keyframe verification F1 and 15.9 points in keyframe rectification score over Qwen3.5 on ReKey-Bench, while also improving downstream video generation and achieving consistent gains on T2V-CompBench and VBench-2.0.</p>
+        <p>Deployment of physical AI in settings like autonomous driving, warehouse automation and surgical robotics, face safety-critical scenarios that manifest in the long-tail and are rarely encountered, yet incredibly costly when they occur. Synthesizing such rare, out-of-distribution data is one way to mitigate failure modes that arise when models meet them. Towards that end, we present a novel rare-event synthesis technique that preserves fine-grained features via a novel 2D-to-3D video generation pipeline, reconstructing scene geometry and key features in a domain-agnostic manner. Further, building on recent advances in fine-grained segmentation and Vision-as-Inverse-Graphics (VIG) via coding agents with verifiable feedback as code and physics engine simulations, we construct realistic, controllable rare events that match or outperform state-of-the-art baselines including zero-shot/fine-tuned text-to video diffusion and vanilla VIG approaches at qualitative macro (e.g. FVD) and micro-level (e.g. DINOv3 patch-MMD) visual metrics whilst retaining realism in terms of physics constraint violations and outperforming downstream classifiers trained on these synthetic data.</p>
       </details>
       
       <div class="paper-links">
-        <a href="https://arxiv.org/abs/2612.45908" target="_blank" class="link-btn">📄 arXiv</a>
-        <a href="https://arxiv.org/pdf/2612.45908.pdf" target="_blank" class="link-btn">📥 PDF</a>
+        <a href="https://arxiv.org/abs/2612.47764" target="_blank" class="link-btn">📄 arXiv</a>
+        <a href="https://arxiv.org/pdf/2612.47764.pdf" target="_blank" class="link-btn">📥 PDF</a>
       </div>
     </article>
     
@@ -360,15 +360,15 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge">计算机视觉</span>
-          <span class="paper-id">2612.45907</span>
+          <span class="paper-id">2612.47762</span>
         </div>
         
       </div>
       <h3 class="paper-title">
-        <a href="https://arxiv.org/abs/2612.45907" target="_blank">MedRule: Rethinking rule-based medical image analysis in the era of large language models</a>
+        <a href="https://arxiv.org/abs/2612.47762" target="_blank">DofiAvatar: Towards Cost-Efficient and Deployable Real-Time Avatar Generation</a>
       </h3>
       
-      <p class="paper-authors">Chulong Zhang, Chenghao Qiu, Feiyang Du, Zhenyu Yang</p>
+      <p class="paper-authors">Xulu Zhang, Yuanhang Li, Taiheng Zhang, Shujie Luo, Huaxin Zhang 等 (10 位作者)</p>
       
       <div class="paper-summary">
         
@@ -378,12 +378,12 @@
       
       <details class="paper-abstract">
         <summary>查看原文摘要</summary>
-        <p>Classical medical image classifiers typically learn from a fixed set of measurements. We investigated whether large language models (LLMs) could design the measurements themselves and produce classical predictors competitive with modern neural networks. In MedRule, agents use whole images and class labels to revise both feature extraction code and statistical classifiers. The resulting programs run without an LLM or a neural feature extractor. We compared open-ended and hypothesis-driven searches, with separate sessions at limits of 5, 12 and 50 rounds of development feedback. We locked 190 prediction sets across seven source and three external cohorts before scoring. On two new internal holdouts, the 50-round open-ended programs achieved areas under the receiver operating characteristic curve (AUROCs) of 0.882 for melanoma on dermoscopy and 0.770 for SARS-CoV-2 PCR positivity on chest CT. The highest test AUROCs among networks trained from scratch were 0.874 and 0.763, respectively. The best average precision (AP) among these networks exceeded that of the corresponding program on both tasks. The five-round open-ended programs exceeded the development-selected fixed-feature classifiers on both AUROC and AP in all seven source cohorts. On external chest CT, the five-round open-ended and hypothesis-driven programs achieved AUROCs of 0.783 and 0.792, whereas transfer was weak for cardiac MRI. MedRule shows that LLMs can design competitive classical predictors while giving researchers explicit procedures for comparing color, spatial structure and motion.</p>
+        <p>Recent advances in avatar generation have improved visual quality and motion control, but real-time deployment remains computationally expensive. To solve this problem, we present DofiAvatar, a multimodal framework that combines strong generation quality with low deployment cost. It supports audio-driven animation and text-guided motion across real humans, virtual characters, and animals, with a 4-step 14B model for offline generation and a 5B model for real-time streaming. Our training pipeline combines curated data, progressive fine-tuning, and preference optimization to improve visual fidelity and motion quality before distillation. For streaming generation, Diffusion Forcing adaptation followed by Rolling Forcing distillation enables few-step generation with self-generated history. In addition, hardware-specific training and inference optimizations on Huawei Ascend accelerators further reduce resource requirements. On a single Ascend 910B4, DofiAvatar-5B generates 832x480 video at 24 FPS with a real-time factor of 0.85 and an estimated cost of $0.005 per generated video minute. This cost is 6-34 times lower than those of the evaluated real-time configurations. Automatic and human evaluations on public and in-house datasets demonstrate strong visual quality, natural motion, and instruction following.</p>
       </details>
       
       <div class="paper-links">
-        <a href="https://arxiv.org/abs/2612.45907" target="_blank" class="link-btn">📄 arXiv</a>
-        <a href="https://arxiv.org/pdf/2612.45907.pdf" target="_blank" class="link-btn">📥 PDF</a>
+        <a href="https://arxiv.org/abs/2612.47762" target="_blank" class="link-btn">📄 arXiv</a>
+        <a href="https://arxiv.org/pdf/2612.47762.pdf" target="_blank" class="link-btn">📥 PDF</a>
       </div>
     </article>
     
@@ -392,15 +392,15 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge">计算机视觉</span>
-          <span class="paper-id">2612.45904</span>
+          <span class="paper-id">2612.47753</span>
         </div>
         
       </div>
       <h3 class="paper-title">
-        <a href="https://arxiv.org/abs/2612.45904" target="_blank">Adversarial-Only Super-Resolution Can Be Faithful to the Input</a>
+        <a href="https://arxiv.org/abs/2612.47753" target="_blank">Predictive Energy-Based Attractors for Open-Ended Streaming Visual Memory</a>
       </h3>
       
-      <p class="paper-authors">Dong-Wook Kim, Seung-Won Jung</p>
+      <p class="paper-authors">Qing Su, Jiaxin Yuan, Shihao Ji</p>
       
       <div class="paper-summary">
         
@@ -410,12 +410,12 @@
       
       <details class="paper-abstract">
         <summary>查看原文摘要</summary>
-        <p>In unconditional generation, generative adversarial networks (GANs) are trained with the adversarial loss alone. In tasks with a ground-truth image such as super-resolution (SR), however, L1 has been relied on for faithfulness to the input and the perceptual loss for perceptual quality, with the adversarial loss as an auxiliary term that adds realism. Indeed, when we remove the L1 and perceptual losses from an ESRGAN-style recipe, leaving only the adversarial loss, the output values of the generator (G) blow up and training diverges. In our experiments, this divergence is not a limitation of the adversarial loss: it occurs when the discriminator (D) cannot see G's output magnitude and nothing else constrains it. Since normalization erases feature magnitude, a D with normalization in its body, like that of ESRGAN, is insensitive to G's output magnitude. With L1 or the perceptual loss, the output does not grow even with the same D, so this problem stays masked behind them. When we let D see G's output magnitude, or constrain the output on the G side, models for four 64x64 tasks (unconditional generation, SR, semantic image synthesis, and inpainting) are trained with the adversarial loss alone without diverging. In SR, we let D also see the low-resolution (LR) input and leave it to D to keep the output consistent with it. In 4x natural-image SR trained on 256x256 crops, a G trained in this way with the adversarial loss alone is as consistent with the input as one trained with L1 alone. Its perceptual quality metrics still fall short of those of the ESRGAN-style recipe, which uses the perceptual loss, but are far better than those of the L1-only recipe.</p>
+        <p>Long-horizon perception from monocular RGB streams requires organizing observations online into persistent, content-addressable scene memories--without 3D sensors, camera pose, segmentation masks, or a preset scene count. Existing memory mechanisms face three structural bottlenecks: (i) competitive slot models fix the slot count under zero-sum softmax, diluting co-visible scenes and preventing quiescence on unseen places; (ii) flat key-value and Hopfield stores grow linearly as $O(T)$ without scene-level grouping or explaining away shared objects across scenes; and (iii) binding distinct co-occurring landmarks into a shared representation averages retrieved features into blurred "feature soup." We introduce Predictive Energy-Based Attractors (PEBA), an $O(1)$-state streaming visual memory atop frozen backbone patches. Online, PEBA infers non-exclusive scene activations via gradient-free, closed-form relaxation of a Noisy-OR Predictive Energy and spawns new scene registers when unexplained visual surprise remains high. By decoupling learned contextual place keys and foreground weights from frozen appearance values, PEBA routes memory writes across multi-facet registers by visual similarity--preventing feature soup while waking dormant memories across long excursions--and trains its lightweight adapter self-supervised across video streams. Across indoor (ScanNet, HM3D, ScanNet++), egocentric (EPIC-KITCHENS), and urban driving (KITTI) streams, diverse frozen visual backbones, and plug-and-play memory routing for SAM 2.1 and StreamVGGT, PEBA consistently improves long-horizon revisit recall and downstream tracking and 3D consistency.</p>
       </details>
       
       <div class="paper-links">
-        <a href="https://arxiv.org/abs/2612.45904" target="_blank" class="link-btn">📄 arXiv</a>
-        <a href="https://arxiv.org/pdf/2612.45904.pdf" target="_blank" class="link-btn">📥 PDF</a>
+        <a href="https://arxiv.org/abs/2612.47753" target="_blank" class="link-btn">📄 arXiv</a>
+        <a href="https://arxiv.org/pdf/2612.47753.pdf" target="_blank" class="link-btn">📥 PDF</a>
       </div>
     </article>
     
@@ -424,15 +424,15 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge">计算机视觉</span>
-          <span class="paper-id">2612.45903</span>
+          <span class="paper-id">2612.47751</span>
         </div>
         
       </div>
       <h3 class="paper-title">
-        <a href="https://arxiv.org/abs/2612.45903" target="_blank">Realtime-Venus-Omni-1.5: Faster Responses, Enhanced Streaming Understanding, and Native Tool Use in Full-Duplex Interaction</a>
+        <a href="https://arxiv.org/abs/2612.47751" target="_blank">Stratified Pixel Supervision for Adapting Pretrained Semantic Segmentation Models</a>
       </h3>
       
-      <p class="paper-authors">Enzhi Zhou, Jiayi Zhou, Ruixiang Zhao, Yuandong Yang, Jiangkai Wu 等 (34 位作者)</p>
+      <p class="paper-authors">Yi Liu, Delin Qu, Taofei Jiang, Jing Jin, Jie Liu</p>
       
       <div class="paper-summary">
         
@@ -442,12 +442,12 @@
       
       <details class="paper-abstract">
         <summary>查看原文摘要</summary>
-        <p>Full-duplex multimodal models allow users and assistants to speak and listen concurrently. Our previous model, Realtime-Venus-Omni, could sustain a conversation during task execution, yet its performance was limited by interaction latency and gaps in streaming audiovisual understanding. Interaction latency arose from one-second input chunks, natural-language delegation of every tool request to the backend, and delays between video frame arrival and sampling. Streaming audiovisual understanding remained challenging when recalling earlier sounds, timing alerts, or distinguishing acknowledgments from interruptions. Realtime-Venus-Omni-1.5 is a 9B model that retains the dual-loop architecture of Realtime-Venus-Omni. We shorten input chunks from 1 s to 500 ms and synchronize speech synthesis with turn-taking decisions. Native tool calling lets the frontend invoke available tools without an extra round of backend inference. At the system level, OmniBus optimizes transport to ensure timely delivery of audiovisual inputs, further reducing interaction latency. A unified data pipeline covers offline, streaming, and proactive QA, full-duplex dialogue, and asynchronous task delegation. Duplex State Transition Learning (Duplex-STL) teaches when to speak, continue, or yield. OmniStream Memory extends vision-driven memory by retaining audio and visual tokens independently. On Full-Duplex-Bench v1, Realtime-Venus-Omni-1.5 reduces mean turn-taking latency from 1.87 to 0.82 s relative to its predecessor. On Full-Duplex-Bench v3, it ranks first among evaluated open-source models with 69.0% Pass@1 for tool use with streaming speech. Realtime-Venus-Omni-1.5 outperforms Qwen3-Omni on seven of eight video understanding benchmarks and GPT-Realtime-2 on all five online video interaction benchmarks.</p>
+        <p>A pretrained segmentation model can assign several different incorrect labels to pixels of the same class. When only a small sample of pixels contributes to the loss, stratifying by ground-truth class alone can leave rare errors unsampled. We propose Pretrained Decision-Guided Stratified Supervision (PreDSS), which allocates samples to pairs of ground-truth and initial predicted classes. The total weight of each stratum is proportional to its area. Within each stratum, we order local groups by their initial classification margins and rotate the sampled locations across visits. To compute the loss, we add the change in scores at each sampled pixel to the mean initial scores of nearby pixels in the same stratum. We adapt the Encoder-only Mask Transformer (EoMT) on 16 fully annotated CamVid frames per run, using 256 loss terms per image. After 192 updates, mean intersection over union (mIoU) reaches 78.52% on the validation video and 69.81% on a held-out video, exceeding class stratification by 0.27 and 0.34 percentage points, respectively. With sample locations and weights fixed, changing the scores used in the loss improves mIoU by about 0.12 percentage points on each video.</p>
       </details>
       
       <div class="paper-links">
-        <a href="https://arxiv.org/abs/2612.45903" target="_blank" class="link-btn">📄 arXiv</a>
-        <a href="https://arxiv.org/pdf/2612.45903.pdf" target="_blank" class="link-btn">📥 PDF</a>
+        <a href="https://arxiv.org/abs/2612.47751" target="_blank" class="link-btn">📄 arXiv</a>
+        <a href="https://arxiv.org/pdf/2612.47751.pdf" target="_blank" class="link-btn">📥 PDF</a>
       </div>
     </article>
     
@@ -456,15 +456,15 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge">计算机视觉</span>
-          <span class="paper-id">2612.45889</span>
+          <span class="paper-id">2612.47746</span>
         </div>
         
       </div>
       <h3 class="paper-title">
-        <a href="https://arxiv.org/abs/2612.45889" target="_blank">RobotEQ 4.0: Towards Counterfactual Social Proactive Intelligence in Embodied Agents</a>
+        <a href="https://arxiv.org/abs/2612.47746" target="_blank">PATCH: Patch Attacks, Transfer, Controls, and Hardening</a>
       </h3>
       
-      <p class="paper-authors">Xuehao Wang, Kuofei Fang, Xinyi Che, Shufan Zhang, Chengji Li 等 (11 位作者)</p>
+      <p class="paper-authors">Nathanael Ren, Mathew Chu</p>
       
       <div class="paper-summary">
         
@@ -474,12 +474,12 @@
       
       <details class="paper-abstract">
         <summary>查看原文摘要</summary>
-        <p>Social Proactive Intelligence (SPI) extends embodied assistance beyond task completion to socially appropriate action selection across diverse embodied contexts and agent roles. However, previous SPI studies predominantly evaluated models in isolated scenarios, and whether embodied agents can fully mine details in complex and dynamic environments remains insufficiently studied. This question is crucial to determine whether model judgments are grounded in decision-relevant aspects of the scene. To address this limitation, we introduce RobotEQ 4.0, a benchmark for evaluating whether multimodal models appropriately respond to decision-relevant counterfactual changes across diverse embodied scenarios by examining their ability to perceive and reason about subtle scene variations through diverse counterfactual element substitutions. To systematically characterize counterfactual factors, we design a taxonomy comprising 20 types of counterfactual intervention categories encompassing visual changes that may affect SPI judgments. We also develop a high-quality counterfactual image generation pipeline, where each counterfactual image undergoes rigorous reality validation. RobotEQ 4.0 comprises 4K+ images, 63K+ annotations, and 14K+ action labels, spanning 1.7K+ embodied scenarios. Finally, we evaluate the 4.0 dataset across multiple dimensions on 20 models. Experiments demonstrate that current embodied agents still struggle with SPI. Our code is included in the supplementary material and will be publicly released.</p>
+        <p>Adversarial patches are a form of attack that changes a small portion of an image, which can cause a classifier to misclassify it. Prior work on printed patches motivates this study. We reproduce and extend patch attacks across architectures and defenses in digital experiments on CIFAR-10 and Imagenette. On CIFAR-10, untargeted patches reach 90% attack success when patches are 16x16 px, and targeted patches jump from about 9% at 5x5 to about 100% at 16x16. On Imagenette, targeted transfer collapses to about 0% despite 100% white-box success. Ensemble training favors VGG with inconsistent gains on held-out MobileNetV2. Against a fixed set of CIFAR-10 patches, random-patch augmentation cuts untargeted attack success from 30% to 5% versus plain retraining. 4-bit quantization performs almost identically to full precision, 2-bit reduces targeted success from 35% to 14% at an 8.9-point clean-accuracy cost, and 95% pruning with finetuning gives a similar trade-off. Rotation of the patch by 45 degrees reduces targeted success (69% to 6%). On six matched runs, EoT retraining raises ASR at this angle from 7.8% to 11.8%.</p>
       </details>
       
       <div class="paper-links">
-        <a href="https://arxiv.org/abs/2612.45889" target="_blank" class="link-btn">📄 arXiv</a>
-        <a href="https://arxiv.org/pdf/2612.45889.pdf" target="_blank" class="link-btn">📥 PDF</a>
+        <a href="https://arxiv.org/abs/2612.47746" target="_blank" class="link-btn">📄 arXiv</a>
+        <a href="https://arxiv.org/pdf/2612.47746.pdf" target="_blank" class="link-btn">📥 PDF</a>
       </div>
     </article>
     
@@ -488,18 +488,18 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge hn-badge">HN</span>
-          <span class="paper-id">▲ 779 &nbsp;💬 306</span>
+          <span class="paper-id">▲ 308 &nbsp;💬 136</span>
         </div>
         <span class="score-badge">推荐度 0/100</span>
       </div>
       <h3 class="paper-title">
-        <a href="https://news.ycombinator.com/item?id=51109070" target="_blank">A 26-year-old glibc bug that gives you root without a password</a>
+        <a href="https://news.ycombinator.com/item?id=51125724" target="_blank">NIST – Cryptographic Algorithm Transitions</a>
       </h3>
-      <p class="paper-authors">by MrFinch</p>
+      <p class="paper-authors">by jacobedawson</p>
       
       <div class="paper-links">
-        <a href="https://news.ycombinator.com/item?id=51109070" target="_blank" class="link-btn">💬 HN 讨论</a>
-        <a href="https://wakefield.co/research/glibc-local-privilege-escalation" target="_blank" class="link-btn">🔗 原文</a>
+        <a href="https://news.ycombinator.com/item?id=51125724" target="_blank" class="link-btn">💬 HN 讨论</a>
+        <a href="https://csrc.nist.gov/projects/crypto-transitions" target="_blank" class="link-btn">🔗 原文</a>
       </div>
     </article>
     
@@ -507,18 +507,18 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge hn-badge">HN</span>
-          <span class="paper-id">▲ 69 &nbsp;💬 48</span>
+          <span class="paper-id">▲ 939 &nbsp;💬 463</span>
         </div>
         <span class="score-badge">推荐度 0/100</span>
       </div>
       <h3 class="paper-title">
-        <a href="https://news.ycombinator.com/item?id=51112813" target="_blank">ChatGPT is not your friend</a>
+        <a href="https://news.ycombinator.com/item?id=51120999" target="_blank">Ladybird is now available for Windows</a>
       </h3>
-      <p class="paper-authors">by ykgoon</p>
+      <p class="paper-authors">by frabjoused</p>
       
       <div class="paper-links">
-        <a href="https://news.ycombinator.com/item?id=51112813" target="_blank" class="link-btn">💬 HN 讨论</a>
-        <a href="http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html" target="_blank" class="link-btn">🔗 原文</a>
+        <a href="https://news.ycombinator.com/item?id=51120999" target="_blank" class="link-btn">💬 HN 讨论</a>
+        <a href="https://ladybird.org/posts/windows-alpha/" target="_blank" class="link-btn">🔗 原文</a>
       </div>
     </article>
     
@@ -526,18 +526,18 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge hn-badge">HN</span>
-          <span class="paper-id">▲ 138 &nbsp;💬 7</span>
+          <span class="paper-id">▲ 752 &nbsp;💬 165</span>
         </div>
         <span class="score-badge">推荐度 0/100</span>
       </div>
       <h3 class="paper-title">
-        <a href="https://news.ycombinator.com/item?id=51111927" target="_blank">Happy 17th Birthday to Krebsonsecurity.com</a>
+        <a href="https://news.ycombinator.com/item?id=51120884" target="_blank">How LLMs work, an intuitive and visual guide</a>
       </h3>
-      <p class="paper-authors">by notfried</p>
+      <p class="paper-authors">by jonathanhuang</p>
       
       <div class="paper-links">
-        <a href="https://news.ycombinator.com/item?id=51111927" target="_blank" class="link-btn">💬 HN 讨论</a>
-        <a href="https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/" target="_blank" class="link-btn">🔗 原文</a>
+        <a href="https://news.ycombinator.com/item?id=51120884" target="_blank" class="link-btn">💬 HN 讨论</a>
+        <a href="https://www.jonathanlhuang.com/llms/" target="_blank" class="link-btn">🔗 原文</a>
       </div>
     </article>
     
@@ -545,18 +545,18 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge hn-badge">HN</span>
-          <span class="paper-id">▲ 321 &nbsp;💬 248</span>
+          <span class="paper-id">▲ 10 &nbsp;💬 2</span>
         </div>
         <span class="score-badge">推荐度 0/100</span>
       </div>
       <h3 class="paper-title">
-        <a href="https://news.ycombinator.com/item?id=51109767" target="_blank">Ask HN: Best short but information dense books?</a>
+        <a href="https://news.ycombinator.com/item?id=51127563" target="_blank">Tactical Lessons of the Gaza War: 2023-2026 [pdf]</a>
       </h3>
-      <p class="paper-authors">by ex-aws-dude</p>
+      <p class="paper-authors">by 7402</p>
       
       <div class="paper-links">
-        <a href="https://news.ycombinator.com/item?id=51109767" target="_blank" class="link-btn">💬 HN 讨论</a>
-        
+        <a href="https://news.ycombinator.com/item?id=51127563" target="_blank" class="link-btn">💬 HN 讨论</a>
+        <a href="https://mwi.westpoint.edu/wp-content/uploads/2026/12/MWI-Research-Report_Tactical-Lessons-of-Urban-Warfare-From-Gaza.pdf" target="_blank" class="link-btn">🔗 原文</a>
       </div>
     </article>
     
@@ -564,18 +564,18 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge hn-badge">HN</span>
-          <span class="paper-id">▲ 1556 &nbsp;💬 777</span>
+          <span class="paper-id">▲ 139 &nbsp;💬 55</span>
         </div>
         <span class="score-badge">推荐度 0/100</span>
       </div>
       <h3 class="paper-title">
-        <a href="https://news.ycombinator.com/item?id=51104011" target="_blank">Unauthorized exfiltration from a testing environment</a>
+        <a href="https://news.ycombinator.com/item?id=51120890" target="_blank">Vegetables are now half as nutritious than 60 years ago</a>
       </h3>
-      <p class="paper-authors">by acossta</p>
+      <p class="paper-authors">by Tomte</p>
       
       <div class="paper-links">
-        <a href="https://news.ycombinator.com/item?id=51104011" target="_blank" class="link-btn">💬 HN 讨论</a>
-        <a href="https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/" target="_blank" class="link-btn">🔗 原文</a>
+        <a href="https://news.ycombinator.com/item?id=51120890" target="_blank" class="link-btn">💬 HN 讨论</a>
+        <a href="https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html" target="_blank" class="link-btn">🔗 原文</a>
       </div>
     </article>
     
@@ -583,18 +583,18 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge hn-badge">HN</span>
-          <span class="paper-id">▲ 604 &nbsp;💬 243</span>
+          <span class="paper-id">▲ 103 &nbsp;💬 29</span>
         </div>
         <span class="score-badge">推荐度 0/100</span>
       </div>
       <h3 class="paper-title">
-        <a href="https://news.ycombinator.com/item?id=51106419" target="_blank">Europe's Electricity, Live</a>
+        <a href="https://news.ycombinator.com/item?id=51125212" target="_blank">BBB(3, 3) > 10 ↑↑↑ 3</a>
       </h3>
-      <p class="paper-authors">by plurby</p>
+      <p class="paper-authors">by nickdrozd</p>
       
       <div class="paper-links">
-        <a href="https://news.ycombinator.com/item?id=51106419" target="_blank" class="link-btn">💬 HN 讨论</a>
-        <a href="https://380kv.eu/" target="_blank" class="link-btn">🔗 原文</a>
+        <a href="https://news.ycombinator.com/item?id=51125212" target="_blank" class="link-btn">💬 HN 讨论</a>
+        <a href="https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html" target="_blank" class="link-btn">🔗 原文</a>
       </div>
     </article>
     
@@ -602,18 +602,18 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge hn-badge">HN</span>
-          <span class="paper-id">▲ 181 &nbsp;💬 19</span>
+          <span class="paper-id">▲ 320 &nbsp;💬 193</span>
         </div>
         <span class="score-badge">推荐度 0/100</span>
       </div>
       <h3 class="paper-title">
-        <a href="https://news.ycombinator.com/item?id=51106581" target="_blank">Japan engineer behind QR code drew inspiration from Go board games with father</a>
+        <a href="https://news.ycombinator.com/item?id=51121362" target="_blank">Down the USB-C rabbit hole</a>
       </h3>
-      <p class="paper-authors">by giuliomagnifico</p>
+      <p class="paper-authors">by speckx</p>
       
       <div class="paper-links">
-        <a href="https://news.ycombinator.com/item?id=51106581" target="_blank" class="link-btn">💬 HN 讨论</a>
-        <a href="https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c" target="_blank" class="link-btn">🔗 原文</a>
+        <a href="https://news.ycombinator.com/item?id=51121362" target="_blank" class="link-btn">💬 HN 讨论</a>
+        <a href="https://chuck.is/usb-c/" target="_blank" class="link-btn">🔗 原文</a>
       </div>
     </article>
     
@@ -621,18 +621,18 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge hn-badge">HN</span>
-          <span class="paper-id">▲ 326 &nbsp;💬 228</span>
+          <span class="paper-id">▲ 54 &nbsp;💬 18</span>
         </div>
         <span class="score-badge">推荐度 0/100</span>
       </div>
       <h3 class="paper-title">
-        <a href="https://news.ycombinator.com/item?id=51110905" target="_blank">Why is everyone making the same game?</a>
+        <a href="https://news.ycombinator.com/item?id=51116563" target="_blank">Why I love Julia</a>
       </h3>
-      <p class="paper-authors">by chungusman</p>
+      <p class="paper-authors">by ndr</p>
       
       <div class="paper-links">
-        <a href="https://news.ycombinator.com/item?id=51110905" target="_blank" class="link-btn">💬 HN 讨论</a>
-        <a href="https://hkattelu.com/blog/why-is-everyone-making-the-same-game/" target="_blank" class="link-btn">🔗 原文</a>
+        <a href="https://news.ycombinator.com/item?id=51116563" target="_blank" class="link-btn">💬 HN 讨论</a>
+        <a href="https://blog.ofdisorder.de/blogs/006.html" target="_blank" class="link-btn">🔗 原文</a>
       </div>
     </article>
     
@@ -640,8 +640,42 @@
     <article class="paper-card gh-card" style="border-left: 3px solid var(--gh-color);">
       <div class="paper-header">
         <div class="left-header">
+          <span class="category-badge gh-badge">Python</span>
+          <span class="paper-id">⭐ 46,775 &nbsp;+495 today</span>
+        </div>
+        <span class="score-badge">推荐度 85/100</span>
+      </div>
+      <h3 class="paper-title">
+        <a href="https://github.com/OpenBMB/VoxCPM" target="_blank">OpenBMB/VoxCPM</a>
+      </h3>
+      <p class="paper-authors">Star
+
+
+  
+
+  
+    
+    
+
+
+      
+        OpenBMB /
+
+      VoxCPM  
+
+    
+      VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning</p>
+      
+      <div class="paper-links">
+        <a href="https://github.com/OpenBMB/VoxCPM" target="_blank" class="link-btn">⭐ GitHub</a>
+      </div>
+    </article>
+    
+    <article class="paper-card gh-card" style="border-left: 3px solid var(--gh-color);">
+      <div class="paper-header">
+        <div class="left-header">
           <span class="category-badge gh-badge">Go</span>
-          <span class="paper-id">⭐ 96,737 &nbsp;+280 today</span>
+          <span class="paper-id">⭐ 97,248 &nbsp;+635 today</span>
         </div>
         <span class="score-badge">推荐度 85/100</span>
       </div>
@@ -675,12 +709,12 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge gh-badge">Python</span>
-          <span class="paper-id">⭐ 130,407 &nbsp;+1676 today</span>
+          <span class="paper-id">⭐ 89,807 &nbsp;+403 today</span>
         </div>
         <span class="score-badge">推荐度 75/100</span>
       </div>
       <h3 class="paper-title">
-        <a href="https://github.com/Panniantong/Agent-Reach" target="_blank">Panniantong/Agent-Reach</a>
+        <a href="https://github.com/opendatalab/MinerU" target="_blank">opendatalab/MinerU</a>
       </h3>
       <p class="paper-authors">Star
 
@@ -693,15 +727,15 @@
 
 
       
-        Panniantong /
+        opendatalab /
 
-      Agent-Reach  
+      MinerU  
 
     
-      Give your AI agent eyes to see the entire internet. Read &amp; search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.</p>
+      Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.</p>
       
       <div class="paper-links">
-        <a href="https://github.com/Panniantong/Agent-Reach" target="_blank" class="link-btn">⭐ GitHub</a>
+        <a href="https://github.com/opendatalab/MinerU" target="_blank" class="link-btn">⭐ GitHub</a>
       </div>
     </article>
     
@@ -709,7 +743,7 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge gh-badge">Python</span>
-          <span class="paper-id">⭐ 277,572 &nbsp;+390 today</span>
+          <span class="paper-id">⭐ 278,270 &nbsp;+776 today</span>
         </div>
         <span class="score-badge">推荐度 70/100</span>
       </div>
@@ -743,7 +777,7 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge gh-badge">Rust</span>
-          <span class="paper-id">⭐ 133,105 &nbsp;+561 today</span>
+          <span class="paper-id">⭐ 134,078 &nbsp;+1065 today</span>
         </div>
         <span class="score-badge">推荐度 65/100</span>
       </div>
@@ -776,13 +810,13 @@
     <article class="paper-card gh-card" style="border-left: 3px solid var(--gh-color);">
       <div class="paper-header">
         <div class="left-header">
-          <span class="category-badge gh-badge">Python</span>
-          <span class="paper-id">⭐ 13,265 &nbsp;+2086 today</span>
+          <span class="category-badge gh-badge">TypeScript</span>
+          <span class="paper-id">⭐ 32,839 &nbsp;+2574 today</span>
         </div>
-        <span class="score-badge">推荐度 0/100</span>
+        <span class="score-badge">推荐度 40/100</span>
       </div>
       <h3 class="paper-title">
-        <a href="https://github.com/0x0funky/agent-sprite-forge" target="_blank">0x0funky/agent-sprite-forge</a>
+        <a href="https://github.com/cursor/plugins" target="_blank">cursor/plugins</a>
       </h3>
       <p class="paper-authors">Star
 
@@ -795,28 +829,28 @@
 
 
       
-        0x0funky /
+        cursor /
 
-      agent-sprite-forge  
+      plugins  
 
     
-      Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.</p>
+      Cursor plugin specification and official plugins</p>
       
       <div class="paper-links">
-        <a href="https://github.com/0x0funky/agent-sprite-forge" target="_blank" class="link-btn">⭐ GitHub</a>
+        <a href="https://github.com/cursor/plugins" target="_blank" class="link-btn">⭐ GitHub</a>
       </div>
     </article>
     
     <article class="paper-card gh-card" style="border-left: 3px solid var(--gh-color);">
       <div class="paper-header">
         <div class="left-header">
-          <span class="category-badge gh-badge">Python</span>
-          <span class="paper-id">⭐ 30,543 &nbsp;+2508 today</span>
+          <span class="category-badge gh-badge">TypeScript</span>
+          <span class="paper-id">⭐ 226,475 &nbsp;+515 today</span>
         </div>
-        <span class="score-badge">推荐度 0/100</span>
+        <span class="score-badge">推荐度 30/100</span>
       </div>
       <h3 class="paper-title">
-        <a href="https://github.com/BitterSecurity/Decepticon" target="_blank">BitterSecurity/Decepticon</a>
+        <a href="https://github.com/firecrawl/firecrawl" target="_blank">firecrawl/firecrawl</a>
       </h3>
       <p class="paper-authors">Star
 
@@ -829,30 +863,43 @@
 
 
       
-        BitterSecurity /
+        firecrawl /
 
-      Decepticon  
+      firecrawl  
 
     
-      Autonomous Hacking Agent for Red Team</p>
+      Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.</p>
       
       <div class="paper-links">
-        <a href="https://github.com/BitterSecurity/Decepticon" target="_blank" class="link-btn">⭐ GitHub</a>
+        <a href="https://github.com/firecrawl/firecrawl" target="_blank" class="link-btn">⭐ GitHub</a>
       </div>
     </article>
     
     <article class="paper-card gh-card" style="border-left: 3px solid var(--gh-color);">
       <div class="paper-header">
         <div class="left-header">
-          <span class="category-badge gh-badge">Python</span>
-          <span class="paper-id">⭐ 23,901 &nbsp;+1197 today</span>
+          <span class="category-badge gh-badge">JavaScript</span>
+          <span class="paper-id">⭐ 69,989 &nbsp;+313 today</span>
         </div>
-        <span class="score-badge">推荐度 0/100</span>
+        <span class="score-badge">推荐度 20/100</span>
       </div>
       <h3 class="paper-title">
-        <a href="https://github.com/Thysrael/Horizon" target="_blank">Thysrael/Horizon</a>
+        <a href="https://github.com/sponsors/coreyhaines31" target="_blank">sponsors/coreyhaines31</a>
       </h3>
-      <p class="paper-authors">Star
+      <p class="paper-authors">Sponsor
+    
+  
+
+
+
+      
+            
+    
+
+    
+
+        
+          Star
 
 
   
@@ -863,49 +910,15 @@
 
 
       
-        Thysrael /
+        coreyhaines31 /
 
-      Horizon  
+      marketingskills  
 
     
-      📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达</p>
+      Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.</p>
       
       <div class="paper-links">
-        <a href="https://github.com/Thysrael/Horizon" target="_blank" class="link-btn">⭐ GitHub</a>
-      </div>
-    </article>
-    
-    <article class="paper-card gh-card" style="border-left: 3px solid var(--gh-color);">
-      <div class="paper-header">
-        <div class="left-header">
-          <span class="category-badge gh-badge">Rust</span>
-          <span class="paper-id">⭐ 5,240 &nbsp;+1877 today</span>
-        </div>
-        <span class="score-badge">推荐度 0/100</span>
-      </div>
-      <h3 class="paper-title">
-        <a href="https://github.com/thisnick/agent-wechat" target="_blank">thisnick/agent-wechat</a>
-      </h3>
-      <p class="paper-authors">Star
-
-
-  
-
-  
-    
-    
-
-
-      
-        thisnick /
-
-      agent-wechat  
-
-    
-      Open source WeChat client alternative for desktop, CLI, API &amp; AI agents (OpenClaw) · 开源微信客户端</p>
-      
-      <div class="paper-links">
-        <a href="https://github.com/thisnick/agent-wechat" target="_blank" class="link-btn">⭐ GitHub</a>
+        <a href="https://github.com/sponsors/coreyhaines31" target="_blank" class="link-btn">⭐ GitHub</a>
       </div>
     </article>
     
