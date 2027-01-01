@@ -1,0 +1,112 @@
+[
+  {
+    "id": "2612.49669",
+    "title": "PoseCue: Beyond the Snapshot with Intent-Grounded Human Pose Editing",
+    "abstract": "Portrait photographs may capture incomplete or awkward poses that do not fully express the intended action, yet existing methods offer limited support for autonomously identifying and correcting such deficiencies. We introduce Autonomous Pose Improvement (API) to enhance pose expressiveness after capture while preserving the intended action, subject identity, and scene content. By automating pose analysis and refinement, API allows users to improve a single photograph without providing editing instructions, region annotations, or target poses. Specifically, we propose PoseCue, which decouples autonomous pose planning from image editing through explicit skeleton conditioning. Its coarse-to-fine planner coordinates global posture and local joint adjustments. To mitigate the ambiguity caused by missing temporal context, PoseCue distills spatiotemporal pose-evolution priors from real-world action sequences into a single-image predictor and then integrates the predicted priors into the planner through stage-wise injection. We further establish the API benchmark from real-world videos by forming temporally ordered refinement groups that pair frames requiring refinement with peak frames depicting more complete and natural poses of the same intended action, supporting the learning of pose evolution. Extensive experiments demonstrate that PoseCue outperforms state-of-the-art methods in pose improvement and intent preservation. The code, benchmark, and pretrained models will be publicly released.",
+    "authors": [
+      "Shichen Huang",
+      "Renlong Wu",
+      "Bobin Liu",
+      "Hanming Yin",
+      "Shenghao Lin",
+      "Qi Du",
+      "Libo Hao",
+      "Hongzhi Zhang",
+      "Wangmeng Zuo"
+    ],
+    "published": "2026-12-31",
+    "updated": "2026-12-31",
+    "categories": [
+      "cs.CV"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.49669.pdf",
+    "abs_url": "https://arxiv.org/abs/2612.49669",
+    "primary_category": "cs.CV"
+  },
+  {
+    "id": "2612.49667",
+    "title": "Keypoint Matching on Multispectral Images with Rotation Equivariant Feature Representation",
+    "abstract": "This paper proposes an approach to learning rotation equivariant features and constructing rotation invariant feature descriptors for building keypoint matches. In recent years, a variety of deep-learning based methods have been proposed to achieve robust keypoint matching on multispectral images. However, they mostly do not model the rotation invariance of feature representation and perform poorly on image pairs undergoing large rotation change. In this paper, we propose an approach, Rotation-equivariance based Feature Representation (ReFR), to construct rotation invariant descriptors for multispectral images. The ReFR approach is composed of three major parts: 1) a joint detection and description network architecture, ReFR-Net; 2) a Rotation-equivariance Magnifying (ReM) loss; and 3) a Quantized Global Orientation Estimation (QGOE) scheme. In ReFR-Net, we employed E(2)-CNNs in a spectral-adaptive architecture to jointly learn rotation equivariant feature representation and detect keypoints on multispectral images. The ReM loss introduces an extra rotated image sample during training and applies separate constraints to individual sub-features of the rotation equivariant features. It enhances the distinctiveness and equivariance of the learned features and reduces the influence of supporting region variation (SRV) noise caused by the change in the sampling area when the image is rotated. The QGOE scheme estimates the global rotation change from the coarse descriptor matching and converts the descriptors to be rotation invariant. Experiments demonstrate that the proposed ReFR achieved state-of-the-art performance for most rotation angles on multiple datasets.",
+    "authors": [
+      "Heming Chang",
+      "Tao Zhu",
+      "Yong Li",
+      "Guohan Zhang",
+      "Bohan Li"
+    ],
+    "published": "2026-12-31",
+    "updated": "2026-12-31",
+    "categories": [
+      "cs.CV"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.49667.pdf",
+    "abs_url": "https://arxiv.org/abs/2612.49667",
+    "primary_category": "cs.CV"
+  },
+  {
+    "id": "2612.49648",
+    "title": "Improving Neural Rendering in Distractor-Corrupted Scenes via Uncertainty-Guided Diffusion",
+    "abstract": "Diffusion-based generative restoration can further improve rendering quality, but typically requires clean, distractor-free supervision, which is unavailable in distractor-corrupted scenes; directly applying frozen generative priors avoids this requirement but limits adaptation to scene-specific degradations. We propose UG-Diff, an uncertainty-guided diffusion restoration framework that learns static structure restoration directly from observations containing transient distractors, without requiring clean supervision or additional annotations. Our key insight is to use uncertainty as a conditioning signal to modulate the diffusion input, enabling the model to jointly learn static structure restoration and transient distractor fitting within a unified framework to match the training targets, thereby preventing distractors in the supervision from contaminating the generative prior. Specifically, we design an Uncertainty Mixing Strategy that adaptively modulates the diffusion input with uncertainty characterizing distractors, allowing the model to learn an uncertainty-conditioned mapping directly from distractor-corrupted supervision: in low-uncertainty regions, it draws more on the original rendering to restore static structures; as uncertainty increases, the perturbation progressively intensifies, shifting reliance toward generative priors to fit distractors; at inference, setting the uncertainty to zero reduces the learned behavior to static structure restoration. We further introduce Multi-view Condition Injection, which aggregates complementary cues from multiple reference views to compensate for insufficient single-view information, effectively supporting both static structure restoration and distractor fitting. Experiments on diverse distractor-corrupted datasets demonstrate that UG-Diff consistently outperforms existing baselines.",
+    "authors": [
+      "Zhan Li",
+      "Wenjie Mu",
+      "Jingxiao Han",
+      "Tong Wu",
+      "Ziniu Liu",
+      "Chuanzhou Su",
+      "Xuanyi Shen",
+      "Fan Lu",
+      "Junqiao Zhao",
+      "Tiantian Feng",
+      "Chen Ye",
+      "Guang Chen"
+    ],
+    "published": "2026-12-31",
+    "updated": "2026-12-31",
+    "categories": [
+      "cs.CV"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.49648.pdf",
+    "abs_url": "https://arxiv.org/abs/2612.49648",
+    "primary_category": "cs.CV"
+  },
+  {
+    "id": "2612.49642",
+    "title": "When Identity-Discriminative Features Hurt Vehicle Retrieval:Subspace Calibration Without Target Labels",
+    "abstract": "A feature that helps distinguish vehicles in isolation can push a look-alike ahead of the correct match when combined with other features. At a new camera site, operators often lack the vehicle identity labels needed to diagnose such ranking errors. Concatenating multiple branch outputs increases storage, while principal component analysis (PCA) measures overall variation without distinguishing changes among close neighbors from differences between distant vehicles. We propose IDS-Net, which calibrates a frozen vehicle descriptor using images from the target site without requiring identity labels during fitting. Offline, IDS-Net weights reciprocal neighbors by their mutual ranks and, when available, agreement across branches. It removes four directions of greatest variation among these neighbors, then amplifies 16 directions that emphasize differences between distant images relative to local variation. Online, only one branch and the fixed transformation are needed. In 53 of 54 diagnostic comparisons, the removed subspace supported above-chance retrieval alone but reduced mean average precision (mAP) when restored. Across nine retrospective splits with calibration images grouped by identity, IDS-Net achieved 57.094\\% mAP with a single 2048-dimensional descriptor, outperforming four-head concatenation by 0.813 percentage points while reducing vector storage by 75\\%. Calibration before PCA improved 64-dimensional mAP by 2.068 points over PCA alone. In a separate evaluation with the rule frozen before scoring, IDS-Net improved mAP over uncalibrated features by 2.071 points on RoundaboutHD and 0.132 on VRU. Removing four leading principal components performed better on VRU.",
+    "authors": [
+      "Yu Wang",
+      "Hongyu Yang"
+    ],
+    "published": "2026-12-31",
+    "updated": "2026-12-31",
+    "categories": [
+      "cs.CV",
+      "cs.LG"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.49642.pdf",
+    "abs_url": "https://arxiv.org/abs/2612.49642",
+    "primary_category": "cs.CV"
+  },
+  {
+    "id": "2612.49638",
+    "title": "Should I Drill or Should I Scan? Optimal Visual Search Strategies in Volumetric Medical Images",
+    "abstract": "Radiologists search through volumetric stacks of image slices for signs of disease. Because reading time is limited, radiologists develop efficient strategies. They scroll through slices while maintaining gaze (drilling), make multiple eye movements within a slice before advancing (scanning), or combine both. In breast images, they fixate more often on regions with higher contrast and low-spatial-frequency content. Unknown is what gives rise to these strategies and whether they optimize accuracy given the interaction between target/background properties and human peripheral visual processing. We assess the causal influence of search strategy on 3D target localization accuracy by instructing human observers to drill or scan (verified with eye-tracking) while searching with different targets and backgrounds. For explanation, we compare human accuracy to image-computable foveated models constrained to drill or scan. Critically, we develop a 3D Foveated Ideal Searcher (3D-FIS) and analyze its emergent strategies. Two experiments show drilling outperforms scanning for large (mass-like) targets and low-contrast (fatty) backgrounds, in which the target is detectable in the periphery. Scanning outperforms drilling for small (microcalcification-like) targets and high-contrast (dense) backgrounds. The third experiment shows drilling in dense regions outperforms drilling in fatty regions in the mixed-density images. These interactions are predicted by foveated models matched to human peripheral visibility. The 3D-FIS shows an emergent strategy of predominant drilling with high peripheral visibility, mixed drilling and scanning with low peripheral visibility, and predominant drilling in dense regions of mixed-density images. Together, these findings suggest that radiologists' 3D search strategies may reflect a rational attempt to optimize search accuracy.",
+    "authors": [
+      "Anqi Zhang",
+      "Miguel P. Eckstein"
+    ],
+    "published": "2026-12-31",
+    "updated": "2026-12-31",
+    "categories": [
+      "q-bio.NC",
+      "cs.CV",
+      "eess.IV",
+      "eess.SP",
+      "physics.med-ph"
+    ],
+    "pdf_url": "https://arxiv.org/pdf/2612.49638.pdf",
+    "abs_url": "https://arxiv.org/abs/2612.49638",
+    "primary_category": "q-bio.NC"
+  }
+]

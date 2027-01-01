@@ -1,0 +1,98 @@
+[
+  {
+    "id": 51136885,
+    "title": "River-1-Base: 2.66T-parameter open-weight model",
+    "url": "https://river.ai/river-1-base",
+    "text": "",
+    "score": 609,
+    "comments": 149,
+    "by": "jasondavies",
+    "time": 1798742142,
+    "hn_url": "https://news.ycombinator.com/item?id=51136885",
+    "relevance_score": 0
+  },
+  {
+    "id": 51134890,
+    "title": "Claude Sift Beacon Evidence",
+    "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+    "text": "<a href=\"https:&#x2F;&#x2F;x.com&#x2F;DavidRBellamy&#x2F;status&#x2F;2138458339247833340\" rel=\"nofollow\">https:&#x2F;&#x2F;x.com&#x2F;DavidRBellamy&#x2F;status&#x2F;2138458339247833340</a><p><i>Claude Desktop sent plaintext chat titles to third-party tracker Sift through a cloaked subdomain</i>:<p><a href=\"https:&#x2F;&#x2F;www.tomshardware.com&#x2F;tech-industry&#x2F;cyber-security&#x2F;claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers\" rel=\"nofollow\">https:&#x2F;&#x2F;www.tomshardware.com&#x2F;tech-industry&#x2F;cyber-security&#x2F;cl...</a>",
+    "score": 684,
+    "comments": 539,
+    "by": "saaaaaam",
+    "time": 1798734144,
+    "hn_url": "https://news.ycombinator.com/item?id=51134890",
+    "relevance_score": 0
+  },
+  {
+    "id": 51140829,
+    "title": "The $25B Eigenvector [pdf]",
+    "url": "https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf",
+    "text": "",
+    "score": 44,
+    "comments": 13,
+    "by": "jxmorris12",
+    "time": 1798763629,
+    "hn_url": "https://news.ycombinator.com/item?id=51140829",
+    "relevance_score": 0
+  },
+  {
+    "id": 51139671,
+    "title": "Tattle HN: Opus 5.5 is aggressivly checking licenses",
+    "url": "",
+    "text": "Suddenly Opus 5.5 is aggressively checking licenses and refuses to violate any licenses. For example it refuses to touch minimax h3 since its license states its not allowed in the USA.<p>I removed any potential steering that might be causing this but it still happens and code and steering (AGENTS.md &#x2F; CLAUDE.md) is being written that causes other agents to enforce this.<p>I didn&#x27;t ask for these updates to steering or code but it aggressively makes them. I use Kiro and I have it set to opus-5.5 NOT opus-5.6<p>Pretty much untrustable now... Maybe I&#x27;ll switch to codex.",
+    "score": 289,
+    "comments": 205,
+    "by": "matt3210",
+    "time": 1798756382,
+    "hn_url": "https://news.ycombinator.com/item?id=51139671",
+    "relevance_score": 0
+  },
+  {
+    "id": 51140320,
+    "title": "Grok 5 and River-1-Base",
+    "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+    "text": "",
+    "score": 74,
+    "comments": 13,
+    "by": "acossta",
+    "time": 1798760431,
+    "hn_url": "https://news.ycombinator.com/item?id=51140320",
+    "relevance_score": 0
+  },
+  {
+    "id": 51139625,
+    "title": "Open Problems in History",
+    "url": "https://historyproblems.com/about",
+    "text": "The list is at <a href=\"https:&#x2F;&#x2F;historyproblems.com&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;historyproblems.com&#x2F;</a>",
+    "score": 90,
+    "comments": 33,
+    "by": "whythismatters",
+    "time": 1798756114,
+    "hn_url": "https://news.ycombinator.com/item?id=51139625",
+    "relevance_score": 0
+  },
+  {
+    "id": 51140369,
+    "title": "What Do People Do All Day?",
+    "url": "https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day/",
+    "text": "",
+    "score": 208,
+    "comments": 165,
+    "by": "todsacerdoti",
+    "time": 1798760718,
+    "hn_url": "https://news.ycombinator.com/item?id=51140369",
+    "relevance_score": 0
+  },
+  {
+    "id": 51139415,
+    "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+    "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+    "text": "",
+    "score": 136,
+    "comments": 98,
+    "by": "EA-3167",
+    "time": 1798754710,
+    "hn_url": "https://news.ycombinator.com/item?id=51139415",
+    "relevance_score": 0
+  }
+]

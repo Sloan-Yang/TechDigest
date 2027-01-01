@@ -313,10 +313,10 @@
     </header>
 
     <div class="page-hero">
-        <div class="page-date">📅 2026-12-31</div>
+        <div class="page-date">📅 2027-01-01</div>
         <h2>每日精选 · arXiv · Hacker News · GitHub Trending</h2>
         <p class="page-stats">
-            计算机视觉: 5
+            计算机视觉: 4 | q-bio.NC: 1
             <a href="archive.html">归档 →</a>
         </p>
     </div>
@@ -328,15 +328,15 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge">计算机视觉</span>
-          <span class="paper-id">2612.47764</span>
+          <span class="paper-id">2612.49669</span>
         </div>
         
       </div>
       <h3 class="paper-title">
-        <a href="https://arxiv.org/abs/2612.47764" target="_blank">Fine-grained Safety-Critical Event Generation via a Vision-as-Inverse Graphics pipeline with Verifiable Feedback</a>
+        <a href="https://arxiv.org/abs/2612.49669" target="_blank">PoseCue: Beyond the Snapshot with Intent-Grounded Human Pose Editing</a>
       </h3>
       
-      <p class="paper-authors">Raahim Arbaz, Walid Khalid, Muhammad Ibrahim Khalid, Daneyal Rafique, Irtaza Khalid</p>
+      <p class="paper-authors">Shichen Huang, Renlong Wu, Bobin Liu, Hanming Yin, Shenghao Lin 等 (9 位作者)</p>
       
       <div class="paper-summary">
         
@@ -346,12 +346,12 @@
       
       <details class="paper-abstract">
         <summary>查看原文摘要</summary>
-        <p>Deployment of physical AI in settings like autonomous driving, warehouse automation and surgical robotics, face safety-critical scenarios that manifest in the long-tail and are rarely encountered, yet incredibly costly when they occur. Synthesizing such rare, out-of-distribution data is one way to mitigate failure modes that arise when models meet them. Towards that end, we present a novel rare-event synthesis technique that preserves fine-grained features via a novel 2D-to-3D video generation pipeline, reconstructing scene geometry and key features in a domain-agnostic manner. Further, building on recent advances in fine-grained segmentation and Vision-as-Inverse-Graphics (VIG) via coding agents with verifiable feedback as code and physics engine simulations, we construct realistic, controllable rare events that match or outperform state-of-the-art baselines including zero-shot/fine-tuned text-to video diffusion and vanilla VIG approaches at qualitative macro (e.g. FVD) and micro-level (e.g. DINOv3 patch-MMD) visual metrics whilst retaining realism in terms of physics constraint violations and outperforming downstream classifiers trained on these synthetic data.</p>
+        <p>Portrait photographs may capture incomplete or awkward poses that do not fully express the intended action, yet existing methods offer limited support for autonomously identifying and correcting such deficiencies. We introduce Autonomous Pose Improvement (API) to enhance pose expressiveness after capture while preserving the intended action, subject identity, and scene content. By automating pose analysis and refinement, API allows users to improve a single photograph without providing editing instructions, region annotations, or target poses. Specifically, we propose PoseCue, which decouples autonomous pose planning from image editing through explicit skeleton conditioning. Its coarse-to-fine planner coordinates global posture and local joint adjustments. To mitigate the ambiguity caused by missing temporal context, PoseCue distills spatiotemporal pose-evolution priors from real-world action sequences into a single-image predictor and then integrates the predicted priors into the planner through stage-wise injection. We further establish the API benchmark from real-world videos by forming temporally ordered refinement groups that pair frames requiring refinement with peak frames depicting more complete and natural poses of the same intended action, supporting the learning of pose evolution. Extensive experiments demonstrate that PoseCue outperforms state-of-the-art methods in pose improvement and intent preservation. The code, benchmark, and pretrained models will be publicly released.</p>
       </details>
       
       <div class="paper-links">
-        <a href="https://arxiv.org/abs/2612.47764" target="_blank" class="link-btn">📄 arXiv</a>
-        <a href="https://arxiv.org/pdf/2612.47764.pdf" target="_blank" class="link-btn">📥 PDF</a>
+        <a href="https://arxiv.org/abs/2612.49669" target="_blank" class="link-btn">📄 arXiv</a>
+        <a href="https://arxiv.org/pdf/2612.49669.pdf" target="_blank" class="link-btn">📥 PDF</a>
       </div>
     </article>
     
@@ -360,15 +360,15 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge">计算机视觉</span>
-          <span class="paper-id">2612.47762</span>
+          <span class="paper-id">2612.49667</span>
         </div>
         
       </div>
       <h3 class="paper-title">
-        <a href="https://arxiv.org/abs/2612.47762" target="_blank">DofiAvatar: Towards Cost-Efficient and Deployable Real-Time Avatar Generation</a>
+        <a href="https://arxiv.org/abs/2612.49667" target="_blank">Keypoint Matching on Multispectral Images with Rotation Equivariant Feature Representation</a>
       </h3>
       
-      <p class="paper-authors">Xulu Zhang, Yuanhang Li, Taiheng Zhang, Shujie Luo, Huaxin Zhang 等 (10 位作者)</p>
+      <p class="paper-authors">Heming Chang, Tao Zhu, Yong Li, Guohan Zhang, Bohan Li</p>
       
       <div class="paper-summary">
         
@@ -378,12 +378,12 @@
       
       <details class="paper-abstract">
         <summary>查看原文摘要</summary>
-        <p>Recent advances in avatar generation have improved visual quality and motion control, but real-time deployment remains computationally expensive. To solve this problem, we present DofiAvatar, a multimodal framework that combines strong generation quality with low deployment cost. It supports audio-driven animation and text-guided motion across real humans, virtual characters, and animals, with a 4-step 14B model for offline generation and a 5B model for real-time streaming. Our training pipeline combines curated data, progressive fine-tuning, and preference optimization to improve visual fidelity and motion quality before distillation. For streaming generation, Diffusion Forcing adaptation followed by Rolling Forcing distillation enables few-step generation with self-generated history. In addition, hardware-specific training and inference optimizations on Huawei Ascend accelerators further reduce resource requirements. On a single Ascend 910B4, DofiAvatar-5B generates 832x480 video at 24 FPS with a real-time factor of 0.85 and an estimated cost of $0.005 per generated video minute. This cost is 6-34 times lower than those of the evaluated real-time configurations. Automatic and human evaluations on public and in-house datasets demonstrate strong visual quality, natural motion, and instruction following.</p>
+        <p>This paper proposes an approach to learning rotation equivariant features and constructing rotation invariant feature descriptors for building keypoint matches. In recent years, a variety of deep-learning based methods have been proposed to achieve robust keypoint matching on multispectral images. However, they mostly do not model the rotation invariance of feature representation and perform poorly on image pairs undergoing large rotation change. In this paper, we propose an approach, Rotation-equivariance based Feature Representation (ReFR), to construct rotation invariant descriptors for multispectral images. The ReFR approach is composed of three major parts: 1) a joint detection and description network architecture, ReFR-Net; 2) a Rotation-equivariance Magnifying (ReM) loss; and 3) a Quantized Global Orientation Estimation (QGOE) scheme. In ReFR-Net, we employed E(2)-CNNs in a spectral-adaptive architecture to jointly learn rotation equivariant feature representation and detect keypoints on multispectral images. The ReM loss introduces an extra rotated image sample during training and applies separate constraints to individual sub-features of the rotation equivariant features. It enhances the distinctiveness and equivariance of the learned features and reduces the influence of supporting region variation (SRV) noise caused by the change in the sampling area when the image is rotated. The QGOE scheme estimates the global rotation change from the coarse descriptor matching and converts the descriptors to be rotation invariant. Experiments demonstrate that the proposed ReFR achieved state-of-the-art performance for most rotation angles on multiple datasets.</p>
       </details>
       
       <div class="paper-links">
-        <a href="https://arxiv.org/abs/2612.47762" target="_blank" class="link-btn">📄 arXiv</a>
-        <a href="https://arxiv.org/pdf/2612.47762.pdf" target="_blank" class="link-btn">📥 PDF</a>
+        <a href="https://arxiv.org/abs/2612.49667" target="_blank" class="link-btn">📄 arXiv</a>
+        <a href="https://arxiv.org/pdf/2612.49667.pdf" target="_blank" class="link-btn">📥 PDF</a>
       </div>
     </article>
     
@@ -392,15 +392,15 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge">计算机视觉</span>
-          <span class="paper-id">2612.47753</span>
+          <span class="paper-id">2612.49648</span>
         </div>
         
       </div>
       <h3 class="paper-title">
-        <a href="https://arxiv.org/abs/2612.47753" target="_blank">Predictive Energy-Based Attractors for Open-Ended Streaming Visual Memory</a>
+        <a href="https://arxiv.org/abs/2612.49648" target="_blank">Improving Neural Rendering in Distractor-Corrupted Scenes via Uncertainty-Guided Diffusion</a>
       </h3>
       
-      <p class="paper-authors">Qing Su, Jiaxin Yuan, Shihao Ji</p>
+      <p class="paper-authors">Zhan Li, Wenjie Mu, Jingxiao Han, Tong Wu, Ziniu Liu 等 (12 位作者)</p>
       
       <div class="paper-summary">
         
@@ -410,12 +410,12 @@
       
       <details class="paper-abstract">
         <summary>查看原文摘要</summary>
-        <p>Long-horizon perception from monocular RGB streams requires organizing observations online into persistent, content-addressable scene memories--without 3D sensors, camera pose, segmentation masks, or a preset scene count. Existing memory mechanisms face three structural bottlenecks: (i) competitive slot models fix the slot count under zero-sum softmax, diluting co-visible scenes and preventing quiescence on unseen places; (ii) flat key-value and Hopfield stores grow linearly as $O(T)$ without scene-level grouping or explaining away shared objects across scenes; and (iii) binding distinct co-occurring landmarks into a shared representation averages retrieved features into blurred "feature soup." We introduce Predictive Energy-Based Attractors (PEBA), an $O(1)$-state streaming visual memory atop frozen backbone patches. Online, PEBA infers non-exclusive scene activations via gradient-free, closed-form relaxation of a Noisy-OR Predictive Energy and spawns new scene registers when unexplained visual surprise remains high. By decoupling learned contextual place keys and foreground weights from frozen appearance values, PEBA routes memory writes across multi-facet registers by visual similarity--preventing feature soup while waking dormant memories across long excursions--and trains its lightweight adapter self-supervised across video streams. Across indoor (ScanNet, HM3D, ScanNet++), egocentric (EPIC-KITCHENS), and urban driving (KITTI) streams, diverse frozen visual backbones, and plug-and-play memory routing for SAM 2.1 and StreamVGGT, PEBA consistently improves long-horizon revisit recall and downstream tracking and 3D consistency.</p>
+        <p>Diffusion-based generative restoration can further improve rendering quality, but typically requires clean, distractor-free supervision, which is unavailable in distractor-corrupted scenes; directly applying frozen generative priors avoids this requirement but limits adaptation to scene-specific degradations. We propose UG-Diff, an uncertainty-guided diffusion restoration framework that learns static structure restoration directly from observations containing transient distractors, without requiring clean supervision or additional annotations. Our key insight is to use uncertainty as a conditioning signal to modulate the diffusion input, enabling the model to jointly learn static structure restoration and transient distractor fitting within a unified framework to match the training targets, thereby preventing distractors in the supervision from contaminating the generative prior. Specifically, we design an Uncertainty Mixing Strategy that adaptively modulates the diffusion input with uncertainty characterizing distractors, allowing the model to learn an uncertainty-conditioned mapping directly from distractor-corrupted supervision: in low-uncertainty regions, it draws more on the original rendering to restore static structures; as uncertainty increases, the perturbation progressively intensifies, shifting reliance toward generative priors to fit distractors; at inference, setting the uncertainty to zero reduces the learned behavior to static structure restoration. We further introduce Multi-view Condition Injection, which aggregates complementary cues from multiple reference views to compensate for insufficient single-view information, effectively supporting both static structure restoration and distractor fitting. Experiments on diverse distractor-corrupted datasets demonstrate that UG-Diff consistently outperforms existing baselines.</p>
       </details>
       
       <div class="paper-links">
-        <a href="https://arxiv.org/abs/2612.47753" target="_blank" class="link-btn">📄 arXiv</a>
-        <a href="https://arxiv.org/pdf/2612.47753.pdf" target="_blank" class="link-btn">📥 PDF</a>
+        <a href="https://arxiv.org/abs/2612.49648" target="_blank" class="link-btn">📄 arXiv</a>
+        <a href="https://arxiv.org/pdf/2612.49648.pdf" target="_blank" class="link-btn">📥 PDF</a>
       </div>
     </article>
     
@@ -424,15 +424,15 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge">计算机视觉</span>
-          <span class="paper-id">2612.47751</span>
+          <span class="paper-id">2612.49642</span>
         </div>
         
       </div>
       <h3 class="paper-title">
-        <a href="https://arxiv.org/abs/2612.47751" target="_blank">Stratified Pixel Supervision for Adapting Pretrained Semantic Segmentation Models</a>
+        <a href="https://arxiv.org/abs/2612.49642" target="_blank">When Identity-Discriminative Features Hurt Vehicle Retrieval:Subspace Calibration Without Target Labels</a>
       </h3>
       
-      <p class="paper-authors">Yi Liu, Delin Qu, Taofei Jiang, Jing Jin, Jie Liu</p>
+      <p class="paper-authors">Yu Wang, Hongyu Yang</p>
       
       <div class="paper-summary">
         
@@ -442,12 +442,12 @@
       
       <details class="paper-abstract">
         <summary>查看原文摘要</summary>
-        <p>A pretrained segmentation model can assign several different incorrect labels to pixels of the same class. When only a small sample of pixels contributes to the loss, stratifying by ground-truth class alone can leave rare errors unsampled. We propose Pretrained Decision-Guided Stratified Supervision (PreDSS), which allocates samples to pairs of ground-truth and initial predicted classes. The total weight of each stratum is proportional to its area. Within each stratum, we order local groups by their initial classification margins and rotate the sampled locations across visits. To compute the loss, we add the change in scores at each sampled pixel to the mean initial scores of nearby pixels in the same stratum. We adapt the Encoder-only Mask Transformer (EoMT) on 16 fully annotated CamVid frames per run, using 256 loss terms per image. After 192 updates, mean intersection over union (mIoU) reaches 78.52% on the validation video and 69.81% on a held-out video, exceeding class stratification by 0.27 and 0.34 percentage points, respectively. With sample locations and weights fixed, changing the scores used in the loss improves mIoU by about 0.12 percentage points on each video.</p>
+        <p>A feature that helps distinguish vehicles in isolation can push a look-alike ahead of the correct match when combined with other features. At a new camera site, operators often lack the vehicle identity labels needed to diagnose such ranking errors. Concatenating multiple branch outputs increases storage, while principal component analysis (PCA) measures overall variation without distinguishing changes among close neighbors from differences between distant vehicles. We propose IDS-Net, which calibrates a frozen vehicle descriptor using images from the target site without requiring identity labels during fitting. Offline, IDS-Net weights reciprocal neighbors by their mutual ranks and, when available, agreement across branches. It removes four directions of greatest variation among these neighbors, then amplifies 16 directions that emphasize differences between distant images relative to local variation. Online, only one branch and the fixed transformation are needed. In 53 of 54 diagnostic comparisons, the removed subspace supported above-chance retrieval alone but reduced mean average precision (mAP) when restored. Across nine retrospective splits with calibration images grouped by identity, IDS-Net achieved 57.094\% mAP with a single 2048-dimensional descriptor, outperforming four-head concatenation by 0.813 percentage points while reducing vector storage by 75\%. Calibration before PCA improved 64-dimensional mAP by 2.068 points over PCA alone. In a separate evaluation with the rule frozen before scoring, IDS-Net improved mAP over uncalibrated features by 2.071 points on RoundaboutHD and 0.132 on VRU. Removing four leading principal components performed better on VRU.</p>
       </details>
       
       <div class="paper-links">
-        <a href="https://arxiv.org/abs/2612.47751" target="_blank" class="link-btn">📄 arXiv</a>
-        <a href="https://arxiv.org/pdf/2612.47751.pdf" target="_blank" class="link-btn">📥 PDF</a>
+        <a href="https://arxiv.org/abs/2612.49642" target="_blank" class="link-btn">📄 arXiv</a>
+        <a href="https://arxiv.org/pdf/2612.49642.pdf" target="_blank" class="link-btn">📥 PDF</a>
       </div>
     </article>
     
@@ -455,16 +455,16 @@
     <article class="paper-card">
       <div class="paper-header">
         <div class="left-header">
-          <span class="category-badge">计算机视觉</span>
-          <span class="paper-id">2612.47746</span>
+          <span class="category-badge">q-bio.NC</span>
+          <span class="paper-id">2612.49638</span>
         </div>
         
       </div>
       <h3 class="paper-title">
-        <a href="https://arxiv.org/abs/2612.47746" target="_blank">PATCH: Patch Attacks, Transfer, Controls, and Hardening</a>
+        <a href="https://arxiv.org/abs/2612.49638" target="_blank">Should I Drill or Should I Scan? Optimal Visual Search Strategies in Volumetric Medical Images</a>
       </h3>
       
-      <p class="paper-authors">Nathanael Ren, Mathew Chu</p>
+      <p class="paper-authors">Anqi Zhang, Miguel P. Eckstein</p>
       
       <div class="paper-summary">
         
@@ -474,12 +474,12 @@
       
       <details class="paper-abstract">
         <summary>查看原文摘要</summary>
-        <p>Adversarial patches are a form of attack that changes a small portion of an image, which can cause a classifier to misclassify it. Prior work on printed patches motivates this study. We reproduce and extend patch attacks across architectures and defenses in digital experiments on CIFAR-10 and Imagenette. On CIFAR-10, untargeted patches reach 90% attack success when patches are 16x16 px, and targeted patches jump from about 9% at 5x5 to about 100% at 16x16. On Imagenette, targeted transfer collapses to about 0% despite 100% white-box success. Ensemble training favors VGG with inconsistent gains on held-out MobileNetV2. Against a fixed set of CIFAR-10 patches, random-patch augmentation cuts untargeted attack success from 30% to 5% versus plain retraining. 4-bit quantization performs almost identically to full precision, 2-bit reduces targeted success from 35% to 14% at an 8.9-point clean-accuracy cost, and 95% pruning with finetuning gives a similar trade-off. Rotation of the patch by 45 degrees reduces targeted success (69% to 6%). On six matched runs, EoT retraining raises ASR at this angle from 7.8% to 11.8%.</p>
+        <p>Radiologists search through volumetric stacks of image slices for signs of disease. Because reading time is limited, radiologists develop efficient strategies. They scroll through slices while maintaining gaze (drilling), make multiple eye movements within a slice before advancing (scanning), or combine both. In breast images, they fixate more often on regions with higher contrast and low-spatial-frequency content. Unknown is what gives rise to these strategies and whether they optimize accuracy given the interaction between target/background properties and human peripheral visual processing. We assess the causal influence of search strategy on 3D target localization accuracy by instructing human observers to drill or scan (verified with eye-tracking) while searching with different targets and backgrounds. For explanation, we compare human accuracy to image-computable foveated models constrained to drill or scan. Critically, we develop a 3D Foveated Ideal Searcher (3D-FIS) and analyze its emergent strategies. Two experiments show drilling outperforms scanning for large (mass-like) targets and low-contrast (fatty) backgrounds, in which the target is detectable in the periphery. Scanning outperforms drilling for small (microcalcification-like) targets and high-contrast (dense) backgrounds. The third experiment shows drilling in dense regions outperforms drilling in fatty regions in the mixed-density images. These interactions are predicted by foveated models matched to human peripheral visibility. The 3D-FIS shows an emergent strategy of predominant drilling with high peripheral visibility, mixed drilling and scanning with low peripheral visibility, and predominant drilling in dense regions of mixed-density images. Together, these findings suggest that radiologists' 3D search strategies may reflect a rational attempt to optimize search accuracy.</p>
       </details>
       
       <div class="paper-links">
-        <a href="https://arxiv.org/abs/2612.47746" target="_blank" class="link-btn">📄 arXiv</a>
-        <a href="https://arxiv.org/pdf/2612.47746.pdf" target="_blank" class="link-btn">📥 PDF</a>
+        <a href="https://arxiv.org/abs/2612.49638" target="_blank" class="link-btn">📄 arXiv</a>
+        <a href="https://arxiv.org/pdf/2612.49638.pdf" target="_blank" class="link-btn">📥 PDF</a>
       </div>
     </article>
     
@@ -488,18 +488,18 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge hn-badge">HN</span>
-          <span class="paper-id">▲ 308 &nbsp;💬 136</span>
+          <span class="paper-id">▲ 609 &nbsp;💬 149</span>
         </div>
         <span class="score-badge">推荐度 0/100</span>
       </div>
       <h3 class="paper-title">
-        <a href="https://news.ycombinator.com/item?id=51125724" target="_blank">NIST – Cryptographic Algorithm Transitions</a>
+        <a href="https://news.ycombinator.com/item?id=51136885" target="_blank">River-1-Base: 2.66T-parameter open-weight model</a>
       </h3>
-      <p class="paper-authors">by jacobedawson</p>
+      <p class="paper-authors">by jasondavies</p>
       
       <div class="paper-links">
-        <a href="https://news.ycombinator.com/item?id=51125724" target="_blank" class="link-btn">💬 HN 讨论</a>
-        <a href="https://csrc.nist.gov/projects/crypto-transitions" target="_blank" class="link-btn">🔗 原文</a>
+        <a href="https://news.ycombinator.com/item?id=51136885" target="_blank" class="link-btn">💬 HN 讨论</a>
+        <a href="https://river.ai/river-1-base" target="_blank" class="link-btn">🔗 原文</a>
       </div>
     </article>
     
@@ -507,18 +507,18 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge hn-badge">HN</span>
-          <span class="paper-id">▲ 939 &nbsp;💬 463</span>
+          <span class="paper-id">▲ 684 &nbsp;💬 539</span>
         </div>
         <span class="score-badge">推荐度 0/100</span>
       </div>
       <h3 class="paper-title">
-        <a href="https://news.ycombinator.com/item?id=51120999" target="_blank">Ladybird is now available for Windows</a>
+        <a href="https://news.ycombinator.com/item?id=51134890" target="_blank">Claude Sift Beacon Evidence</a>
       </h3>
-      <p class="paper-authors">by frabjoused</p>
+      <p class="paper-authors">by saaaaaam</p>
       
       <div class="paper-links">
-        <a href="https://news.ycombinator.com/item?id=51120999" target="_blank" class="link-btn">💬 HN 讨论</a>
-        <a href="https://ladybird.org/posts/windows-alpha/" target="_blank" class="link-btn">🔗 原文</a>
+        <a href="https://news.ycombinator.com/item?id=51134890" target="_blank" class="link-btn">💬 HN 讨论</a>
+        <a href="https://github.com/DavidBellamy/claude-sift-beacon-evidence" target="_blank" class="link-btn">🔗 原文</a>
       </div>
     </article>
     
@@ -526,18 +526,18 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge hn-badge">HN</span>
-          <span class="paper-id">▲ 752 &nbsp;💬 165</span>
+          <span class="paper-id">▲ 44 &nbsp;💬 13</span>
         </div>
         <span class="score-badge">推荐度 0/100</span>
       </div>
       <h3 class="paper-title">
-        <a href="https://news.ycombinator.com/item?id=51120884" target="_blank">How LLMs work, an intuitive and visual guide</a>
+        <a href="https://news.ycombinator.com/item?id=51140829" target="_blank">The $25B Eigenvector [pdf]</a>
       </h3>
-      <p class="paper-authors">by jonathanhuang</p>
+      <p class="paper-authors">by jxmorris12</p>
       
       <div class="paper-links">
-        <a href="https://news.ycombinator.com/item?id=51120884" target="_blank" class="link-btn">💬 HN 讨论</a>
-        <a href="https://www.jonathanlhuang.com/llms/" target="_blank" class="link-btn">🔗 原文</a>
+        <a href="https://news.ycombinator.com/item?id=51140829" target="_blank" class="link-btn">💬 HN 讨论</a>
+        <a href="https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf" target="_blank" class="link-btn">🔗 原文</a>
       </div>
     </article>
     
@@ -545,18 +545,18 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge hn-badge">HN</span>
-          <span class="paper-id">▲ 10 &nbsp;💬 2</span>
+          <span class="paper-id">▲ 289 &nbsp;💬 205</span>
         </div>
         <span class="score-badge">推荐度 0/100</span>
       </div>
       <h3 class="paper-title">
-        <a href="https://news.ycombinator.com/item?id=51127563" target="_blank">Tactical Lessons of the Gaza War: 2023-2026 [pdf]</a>
+        <a href="https://news.ycombinator.com/item?id=51139671" target="_blank">Tattle HN: Opus 5.5 is aggressivly checking licenses</a>
       </h3>
-      <p class="paper-authors">by 7402</p>
+      <p class="paper-authors">by matt3210</p>
       
       <div class="paper-links">
-        <a href="https://news.ycombinator.com/item?id=51127563" target="_blank" class="link-btn">💬 HN 讨论</a>
-        <a href="https://mwi.westpoint.edu/wp-content/uploads/2026/12/MWI-Research-Report_Tactical-Lessons-of-Urban-Warfare-From-Gaza.pdf" target="_blank" class="link-btn">🔗 原文</a>
+        <a href="https://news.ycombinator.com/item?id=51139671" target="_blank" class="link-btn">💬 HN 讨论</a>
+        
       </div>
     </article>
     
@@ -564,18 +564,18 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge hn-badge">HN</span>
-          <span class="paper-id">▲ 139 &nbsp;💬 55</span>
+          <span class="paper-id">▲ 74 &nbsp;💬 13</span>
         </div>
         <span class="score-badge">推荐度 0/100</span>
       </div>
       <h3 class="paper-title">
-        <a href="https://news.ycombinator.com/item?id=51120890" target="_blank">Vegetables are now half as nutritious than 60 years ago</a>
+        <a href="https://news.ycombinator.com/item?id=51140320" target="_blank">Grok 5 and River-1-Base</a>
       </h3>
-      <p class="paper-authors">by Tomte</p>
+      <p class="paper-authors">by acossta</p>
       
       <div class="paper-links">
-        <a href="https://news.ycombinator.com/item?id=51120890" target="_blank" class="link-btn">💬 HN 讨论</a>
-        <a href="https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html" target="_blank" class="link-btn">🔗 原文</a>
+        <a href="https://news.ycombinator.com/item?id=51140320" target="_blank" class="link-btn">💬 HN 讨论</a>
+        <a href="https://simonwillison.net/2026/Dec/31/grok-5-river-1/" target="_blank" class="link-btn">🔗 原文</a>
       </div>
     </article>
     
@@ -583,18 +583,18 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge hn-badge">HN</span>
-          <span class="paper-id">▲ 103 &nbsp;💬 29</span>
+          <span class="paper-id">▲ 90 &nbsp;💬 33</span>
         </div>
         <span class="score-badge">推荐度 0/100</span>
       </div>
       <h3 class="paper-title">
-        <a href="https://news.ycombinator.com/item?id=51125212" target="_blank">BBB(3, 3) > 10 ↑↑↑ 3</a>
+        <a href="https://news.ycombinator.com/item?id=51139625" target="_blank">Open Problems in History</a>
       </h3>
-      <p class="paper-authors">by nickdrozd</p>
+      <p class="paper-authors">by whythismatters</p>
       
       <div class="paper-links">
-        <a href="https://news.ycombinator.com/item?id=51125212" target="_blank" class="link-btn">💬 HN 讨论</a>
-        <a href="https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html" target="_blank" class="link-btn">🔗 原文</a>
+        <a href="https://news.ycombinator.com/item?id=51139625" target="_blank" class="link-btn">💬 HN 讨论</a>
+        <a href="https://historyproblems.com/about" target="_blank" class="link-btn">🔗 原文</a>
       </div>
     </article>
     
@@ -602,18 +602,18 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge hn-badge">HN</span>
-          <span class="paper-id">▲ 320 &nbsp;💬 193</span>
+          <span class="paper-id">▲ 208 &nbsp;💬 165</span>
         </div>
         <span class="score-badge">推荐度 0/100</span>
       </div>
       <h3 class="paper-title">
-        <a href="https://news.ycombinator.com/item?id=51121362" target="_blank">Down the USB-C rabbit hole</a>
+        <a href="https://news.ycombinator.com/item?id=51140369" target="_blank">What Do People Do All Day?</a>
       </h3>
-      <p class="paper-authors">by speckx</p>
+      <p class="paper-authors">by todsacerdoti</p>
       
       <div class="paper-links">
-        <a href="https://news.ycombinator.com/item?id=51121362" target="_blank" class="link-btn">💬 HN 讨论</a>
-        <a href="https://chuck.is/usb-c/" target="_blank" class="link-btn">🔗 原文</a>
+        <a href="https://news.ycombinator.com/item?id=51140369" target="_blank" class="link-btn">💬 HN 讨论</a>
+        <a href="https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day/" target="_blank" class="link-btn">🔗 原文</a>
       </div>
     </article>
     
@@ -621,18 +621,18 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge hn-badge">HN</span>
-          <span class="paper-id">▲ 54 &nbsp;💬 18</span>
+          <span class="paper-id">▲ 136 &nbsp;💬 98</span>
         </div>
         <span class="score-badge">推荐度 0/100</span>
       </div>
       <h3 class="paper-title">
-        <a href="https://news.ycombinator.com/item?id=51116563" target="_blank">Why I love Julia</a>
+        <a href="https://news.ycombinator.com/item?id=51139415" target="_blank">Honest errors or fraud? AI audits of scientific papers raise host of questions</a>
       </h3>
-      <p class="paper-authors">by ndr</p>
+      <p class="paper-authors">by EA-3167</p>
       
       <div class="paper-links">
-        <a href="https://news.ycombinator.com/item?id=51116563" target="_blank" class="link-btn">💬 HN 讨论</a>
-        <a href="https://blog.ofdisorder.de/blogs/006.html" target="_blank" class="link-btn">🔗 原文</a>
+        <a href="https://news.ycombinator.com/item?id=51139415" target="_blank" class="link-btn">💬 HN 讨论</a>
+        <a href="https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions" target="_blank" class="link-btn">🔗 原文</a>
       </div>
     </article>
     
@@ -641,12 +641,12 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge gh-badge">Python</span>
-          <span class="paper-id">⭐ 46,775 &nbsp;+495 today</span>
+          <span class="paper-id">⭐ 88,328 &nbsp;+376 today</span>
         </div>
         <span class="score-badge">推荐度 85/100</span>
       </div>
       <h3 class="paper-title">
-        <a href="https://github.com/OpenBMB/VoxCPM" target="_blank">OpenBMB/VoxCPM</a>
+        <a href="https://github.com/bytedance/deer-flow" target="_blank">bytedance/deer-flow</a>
       </h3>
       <p class="paper-authors">Star
 
@@ -659,49 +659,15 @@
 
 
       
-        OpenBMB /
+        bytedance /
 
-      VoxCPM  
+      deer-flow  
 
     
-      VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning</p>
+      An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.</p>
       
       <div class="paper-links">
-        <a href="https://github.com/OpenBMB/VoxCPM" target="_blank" class="link-btn">⭐ GitHub</a>
-      </div>
-    </article>
-    
-    <article class="paper-card gh-card" style="border-left: 3px solid var(--gh-color);">
-      <div class="paper-header">
-        <div class="left-header">
-          <span class="category-badge gh-badge">Go</span>
-          <span class="paper-id">⭐ 97,248 &nbsp;+635 today</span>
-        </div>
-        <span class="score-badge">推荐度 85/100</span>
-      </div>
-      <h3 class="paper-title">
-        <a href="https://github.com/infiniflow/ragflow" target="_blank">infiniflow/ragflow</a>
-      </h3>
-      <p class="paper-authors">Star
-
-
-  
-
-  
-    
-    
-
-
-      
-        infiniflow /
-
-      ragflow  
-
-    
-      RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.</p>
-      
-      <div class="paper-links">
-        <a href="https://github.com/infiniflow/ragflow" target="_blank" class="link-btn">⭐ GitHub</a>
+        <a href="https://github.com/bytedance/deer-flow" target="_blank" class="link-btn">⭐ GitHub</a>
       </div>
     </article>
     
@@ -709,7 +675,7 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge gh-badge">Python</span>
-          <span class="paper-id">⭐ 89,807 &nbsp;+403 today</span>
+          <span class="paper-id">⭐ 90,632 &nbsp;+968 today</span>
         </div>
         <span class="score-badge">推荐度 75/100</span>
       </div>
@@ -742,81 +708,13 @@
     <article class="paper-card gh-card" style="border-left: 3px solid var(--gh-color);">
       <div class="paper-header">
         <div class="left-header">
-          <span class="category-badge gh-badge">Python</span>
-          <span class="paper-id">⭐ 278,270 &nbsp;+776 today</span>
-        </div>
-        <span class="score-badge">推荐度 70/100</span>
-      </div>
-      <h3 class="paper-title">
-        <a href="https://github.com/NousResearch/hermes-agent" target="_blank">NousResearch/hermes-agent</a>
-      </h3>
-      <p class="paper-authors">Star
-
-
-  
-
-  
-    
-    
-
-
-      
-        NousResearch /
-
-      hermes-agent  
-
-    
-      The agent that grows with you</p>
-      
-      <div class="paper-links">
-        <a href="https://github.com/NousResearch/hermes-agent" target="_blank" class="link-btn">⭐ GitHub</a>
-      </div>
-    </article>
-    
-    <article class="paper-card gh-card" style="border-left: 3px solid var(--gh-color);">
-      <div class="paper-header">
-        <div class="left-header">
-          <span class="category-badge gh-badge">Rust</span>
-          <span class="paper-id">⭐ 134,078 &nbsp;+1065 today</span>
-        </div>
-        <span class="score-badge">推荐度 65/100</span>
-      </div>
-      <h3 class="paper-title">
-        <a href="https://github.com/pbakaus/impeccable" target="_blank">pbakaus/impeccable</a>
-      </h3>
-      <p class="paper-authors">Star
-
-
-  
-
-  
-    
-    
-
-
-      
-        pbakaus /
-
-      impeccable  
-
-    
-      The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.</p>
-      
-      <div class="paper-links">
-        <a href="https://github.com/pbakaus/impeccable" target="_blank" class="link-btn">⭐ GitHub</a>
-      </div>
-    </article>
-    
-    <article class="paper-card gh-card" style="border-left: 3px solid var(--gh-color);">
-      <div class="paper-header">
-        <div class="left-header">
           <span class="category-badge gh-badge">TypeScript</span>
-          <span class="paper-id">⭐ 32,839 &nbsp;+2574 today</span>
+          <span class="paper-id">⭐ 56,031 &nbsp;+207 today</span>
         </div>
         <span class="score-badge">推荐度 40/100</span>
       </div>
       <h3 class="paper-title">
-        <a href="https://github.com/cursor/plugins" target="_blank">cursor/plugins</a>
+        <a href="https://github.com/KeygraphHQ/shannon" target="_blank">KeygraphHQ/shannon</a>
       </h3>
       <p class="paper-authors">Star
 
@@ -829,15 +727,15 @@
 
 
       
-        cursor /
+        KeygraphHQ /
 
-      plugins  
+      shannon  
 
     
-      Cursor plugin specification and official plugins</p>
+      Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.</p>
       
       <div class="paper-links">
-        <a href="https://github.com/cursor/plugins" target="_blank" class="link-btn">⭐ GitHub</a>
+        <a href="https://github.com/KeygraphHQ/shannon" target="_blank" class="link-btn">⭐ GitHub</a>
       </div>
     </article>
     
@@ -845,7 +743,7 @@
       <div class="paper-header">
         <div class="left-header">
           <span class="category-badge gh-badge">TypeScript</span>
-          <span class="paper-id">⭐ 226,475 &nbsp;+515 today</span>
+          <span class="paper-id">⭐ 227,428 &nbsp;+1189 today</span>
         </div>
         <span class="score-badge">推荐度 30/100</span>
       </div>
@@ -878,13 +776,47 @@
     <article class="paper-card gh-card" style="border-left: 3px solid var(--gh-color);">
       <div class="paper-header">
         <div class="left-header">
-          <span class="category-badge gh-badge">JavaScript</span>
-          <span class="paper-id">⭐ 69,989 &nbsp;+313 today</span>
+          <span class="category-badge gh-badge">Python</span>
+          <span class="paper-id">⭐ 16,007 &nbsp;+1260 today</span>
         </div>
-        <span class="score-badge">推荐度 20/100</span>
+        <span class="score-badge">推荐度 0/100</span>
       </div>
       <h3 class="paper-title">
-        <a href="https://github.com/sponsors/coreyhaines31" target="_blank">sponsors/coreyhaines31</a>
+        <a href="https://github.com/0x0funky/agent-sprite-forge" target="_blank">0x0funky/agent-sprite-forge</a>
+      </h3>
+      <p class="paper-authors">Star
+
+
+  
+
+  
+    
+    
+
+
+      
+        0x0funky /
+
+      agent-sprite-forge  
+
+    
+      Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.</p>
+      
+      <div class="paper-links">
+        <a href="https://github.com/0x0funky/agent-sprite-forge" target="_blank" class="link-btn">⭐ GitHub</a>
+      </div>
+    </article>
+    
+    <article class="paper-card gh-card" style="border-left: 3px solid var(--gh-color);">
+      <div class="paper-header">
+        <div class="left-header">
+          <span class="category-badge gh-badge">Shell</span>
+          <span class="paper-id">⭐ 363,659 &nbsp;+1489 today</span>
+        </div>
+        <span class="score-badge">推荐度 0/100</span>
+      </div>
+      <h3 class="paper-title">
+        <a href="https://github.com/sponsors/mattpocock" target="_blank">sponsors/mattpocock</a>
       </h3>
       <p class="paper-authors">Sponsor
     
@@ -910,15 +842,96 @@
 
 
       
-        coreyhaines31 /
+        mattpocock /
 
-      marketingskills  
+      skills  
 
     
-      Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.</p>
+      Skills for Real Engineers. Straight from my .agents directory.</p>
       
       <div class="paper-links">
-        <a href="https://github.com/sponsors/coreyhaines31" target="_blank" class="link-btn">⭐ GitHub</a>
+        <a href="https://github.com/sponsors/mattpocock" target="_blank" class="link-btn">⭐ GitHub</a>
+      </div>
+    </article>
+    
+    <article class="paper-card gh-card" style="border-left: 3px solid var(--gh-color);">
+      <div class="paper-header">
+        <div class="left-header">
+          <span class="category-badge gh-badge">Python</span>
+          <span class="paper-id">⭐ 42,998 &nbsp;+152 today</span>
+        </div>
+        <span class="score-badge">推荐度 0/100</span>
+      </div>
+      <h3 class="paper-title">
+        <a href="https://github.com/sponsors/soxoj" target="_blank">sponsors/soxoj</a>
+      </h3>
+      <p class="paper-authors">Sponsor
+    
+  
+
+
+
+      
+            
+    
+
+    
+
+        
+          Star
+
+
+  
+
+  
+    
+    
+
+
+      
+        soxoj /
+
+      maigret  
+
+    
+      🕵️‍♂️ Collect a dossier on a person by username from 30K websites</p>
+      
+      <div class="paper-links">
+        <a href="https://github.com/sponsors/soxoj" target="_blank" class="link-btn">⭐ GitHub</a>
+      </div>
+    </article>
+    
+    <article class="paper-card gh-card" style="border-left: 3px solid var(--gh-color);">
+      <div class="paper-header">
+        <div class="left-header">
+          <span class="category-badge gh-badge">TypeScript</span>
+          <span class="paper-id">⭐ 9,647 &nbsp;+318 today</span>
+        </div>
+        <span class="score-badge">推荐度 0/100</span>
+      </div>
+      <h3 class="paper-title">
+        <a href="https://github.com/shinyobjectz/raea" target="_blank">shinyobjectz/raea</a>
+      </h3>
+      <p class="paper-authors">Star
+
+
+  
+
+  
+    
+    
+
+
+      
+        shinyobjectz /
+
+      raea  
+
+    
+      Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.</p>
+      
+      <div class="paper-links">
+        <a href="https://github.com/shinyobjectz/raea" target="_blank" class="link-btn">⭐ GitHub</a>
       </div>
     </article>
     
