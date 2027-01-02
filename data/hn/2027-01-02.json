@@ -1,0 +1,98 @@
+[
+  {
+    "id": 51147014,
+    "title": "Ask HN: What tools are you using to avoid AI lock in?",
+    "url": "",
+    "text": "If 2026 has taught us anything, it&#x27;s that AI coding agents have become an irreplaceable critical piece of business infrastructure and that they will only become more important moving forward. With Anthropic&#x27;s recent fall from grace people are also re-learning that relying on a single vendor for critical business functions is a recipe for disaster.<p>Furthermore, there is also a tremendous amount of volatility in the market. More capable models are being introduced every few weeks, there&#x27;s talk of banning open weight models and then there&#x27;s the omnipresent specter of a mass wave of bankruptcies if and when the bubble pops.<p>With all of that in mind, what tools and models are you using to avoid vendor lock in?",
+    "score": 296,
+    "comments": 265,
+    "by": "newswangerd",
+    "time": 1798812739,
+    "hn_url": "https://news.ycombinator.com/item?id=51147014",
+    "relevance_score": 0
+  },
+  {
+    "id": 51148915,
+    "title": "TRELLIS.3",
+    "url": "https://microsoft.github.io/TRELLIS.3/",
+    "text": "",
+    "score": 701,
+    "comments": 235,
+    "by": "lasajar",
+    "time": 1798823218,
+    "hn_url": "https://news.ycombinator.com/item?id=51148915",
+    "relevance_score": 0
+  },
+  {
+    "id": 51154626,
+    "title": "OpenAudible has been discontinued",
+    "url": "https://openaudible.org/",
+    "text": "",
+    "score": 32,
+    "comments": 15,
+    "by": "lousando",
+    "time": 1798851162,
+    "hn_url": "https://news.ycombinator.com/item?id=51154626",
+    "relevance_score": 0
+  },
+  {
+    "id": 51146566,
+    "title": "Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
+    "url": "https://ooopsie.dev/",
+    "text": "A visualiser for all the cool things that CPUs do, and a large selection of different types of CPUs to experiment with. The culmination of my &quot;retirement plan&quot; except I was able to do it before I retired...<p>AI Disclaimer: site was written with heavy AI assistance (<a href=\"https:&#x2F;&#x2F;xania.org&#x2F;202701&#x2F;introducing-ooopsie\" rel=\"nofollow\">https:&#x2F;&#x2F;xania.org&#x2F;202701&#x2F;introducing-ooopsie</a> has more details)",
+    "score": 173,
+    "comments": 99,
+    "by": "mattgodbolt",
+    "time": 1798810159,
+    "hn_url": "https://news.ycombinator.com/item?id=51146566",
+    "relevance_score": 0
+  },
+  {
+    "id": 51092557,
+    "title": "Vim flaw allows Linux, macOS command execution when opening files",
+    "url": "https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh",
+    "text": "<a href=\"https:&#x2F;&#x2F;www.bleepingcomputer.com&#x2F;news&#x2F;security&#x2F;vim-flaw-lets-a-crafted-text-file-run-commands-when-opened&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;www.bleepingcomputer.com&#x2F;news&#x2F;security&#x2F;vim-flaw-lets...</a>",
+    "score": 127,
+    "comments": 31,
+    "by": "wondersky",
+    "time": 1798484961,
+    "hn_url": "https://news.ycombinator.com/item?id=51092557",
+    "relevance_score": 0
+  },
+  {
+    "id": 51151577,
+    "title": "The 1931 Joy of Cooking’s ePub is ready for your phone or e-reader",
+    "url": "https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/",
+    "text": "",
+    "score": 165,
+    "comments": 52,
+    "by": "ChrisArchitect",
+    "time": 1798834456,
+    "hn_url": "https://news.ycombinator.com/item?id=51151577",
+    "relevance_score": 0
+  },
+  {
+    "id": 51154827,
+    "title": "2026 in LLMs: The year of tools in a loop",
+    "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+    "text": "",
+    "score": 19,
+    "comments": 2,
+    "by": "simonw",
+    "time": 1798852487,
+    "hn_url": "https://news.ycombinator.com/item?id=51154827",
+    "relevance_score": 0
+  },
+  {
+    "id": 51152038,
+    "title": "Detecting speech without AI in just 18 KiB of C",
+    "url": "https://arxiv.org/abs/2612.49265",
+    "text": "",
+    "score": 155,
+    "comments": 30,
+    "by": "freelaptops",
+    "time": 1798836843,
+    "hn_url": "https://news.ycombinator.com/item?id=51152038",
+    "relevance_score": 0
+  }
+]

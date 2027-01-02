@@ -1,0 +1,98 @@
+[
+  {
+    "id": "sponsors_unslothai",
+    "full_name": "sponsors/unslothai",
+    "owner": "sponsors",
+    "name": "unslothai",
+    "url": "https://github.com/sponsors/unslothai",
+    "description": "Sponsor\n    \n  \n\n\n\n      \n            \n    \n\n    \n\n        \n          Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        unslothai /\n\n      unsloth  \n\n    \n      Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
+    "language": "Python",
+    "stars": 86629,
+    "stars_today": 200,
+    "relevance_score": 90
+  },
+  {
+    "id": "sponsors_AlexsJones",
+    "full_name": "sponsors/AlexsJones",
+    "owner": "sponsors",
+    "name": "AlexsJones",
+    "url": "https://github.com/sponsors/AlexsJones",
+    "description": "Sponsor\n    \n  \n\n\n\n      \n            \n    \n\n    \n\n        \n          Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        AlexsJones /\n\n      llmfit  \n\n    \n      Hundreds of models &amp; providers. One command to find what runs on your hardware.",
+    "language": "Rust",
+    "stars": 42504,
+    "stars_today": 45,
+    "relevance_score": 85
+  },
+  {
+    "id": "huggingface_speech-to-speech",
+    "full_name": "huggingface/speech-to-speech",
+    "owner": "huggingface",
+    "name": "speech-to-speech",
+    "url": "https://github.com/huggingface/speech-to-speech",
+    "description": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        huggingface /\n\n      speech-to-speech  \n\n    \n      Build voice agents with open-source models",
+    "language": "Python",
+    "stars": 14788,
+    "stars_today": 195,
+    "relevance_score": 85
+  },
+  {
+    "id": "KeygraphHQ_shannon",
+    "full_name": "KeygraphHQ/shannon",
+    "owner": "KeygraphHQ",
+    "name": "shannon",
+    "url": "https://github.com/KeygraphHQ/shannon",
+    "description": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        KeygraphHQ /\n\n      shannon  \n\n    \n      Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+    "language": "TypeScript",
+    "stars": 56504,
+    "stars_today": 444,
+    "relevance_score": 40
+  },
+  {
+    "id": "LadybirdBrowser_ladybird",
+    "full_name": "LadybirdBrowser/ladybird",
+    "owner": "LadybirdBrowser",
+    "name": "ladybird",
+    "url": "https://github.com/LadybirdBrowser/ladybird",
+    "description": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        LadybirdBrowser /\n\n      ladybird  \n\n    \n      Truly independent web browser",
+    "language": "Rust",
+    "stars": 73650,
+    "stars_today": 161,
+    "relevance_score": 40
+  },
+  {
+    "id": "firecrawl_firecrawl",
+    "full_name": "firecrawl/firecrawl",
+    "owner": "firecrawl",
+    "name": "firecrawl",
+    "url": "https://github.com/firecrawl/firecrawl",
+    "description": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        firecrawl /\n\n      firecrawl  \n\n    \n      Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+    "language": "TypeScript",
+    "stars": 228419,
+    "stars_today": 909,
+    "relevance_score": 30
+  },
+  {
+    "id": "google_osv-scanner",
+    "full_name": "google/osv-scanner",
+    "owner": "google",
+    "name": "osv-scanner",
+    "url": "https://github.com/google/osv-scanner",
+    "description": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        google /\n\n      osv-scanner  \n\n    \n      Vulnerability scanner written in Go which uses the data provided by https://osv.dev",
+    "language": "Go",
+    "stars": 12676,
+    "stars_today": 144,
+    "relevance_score": 30
+  },
+  {
+    "id": "physicsdolphin_nv-uefi-unlocker",
+    "full_name": "physicsdolphin/nv-uefi-unlocker",
+    "owner": "physicsdolphin",
+    "name": "nv-uefi-unlocker",
+    "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+    "description": "Star\n\n\n  \n\n  \n    \n    \n\n\n      \n        physicsdolphin /\n\n      nv-uefi-unlocker  \n\n    \n      UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -&gt; FWSEC/WPR2 -&gt; signed Booter -&gt; general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 &amp; GTX 16 Series.",
+    "language": "Rust",
+    "stars": 9721,
+    "stars_today": 1564,
+    "relevance_score": 0
+  }
+]
